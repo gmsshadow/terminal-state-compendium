@@ -45,7 +45,7 @@ jobs:
       - name: Zip
         run: |
           rm -f packs/*/LOCK packs/*/LOG packs/*/LOG.old
-          zip -r terminal-state-compendium.zip module.json README.md LICENSE.md styles packs -x "packs/_source/*"
+          zip -r terminal-state-compendium.zip module.json chargen.json README.md LICENSE.md styles packs -x "packs/_source/*"
 
       - name: Upload
         env:
