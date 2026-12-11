@@ -1,0 +1,36 @@
+{
+  "_id": "b723b12cf487b4af",
+  "name": "Hardpoints",
+  "type": "augment",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+    "kind": "cybernetic",
+    "spec": "military",
+    "location": "arm",
+    "effects": "Fabricant or EXOSKELETON required. Your body is designed to handle more cybernetics than normal.",
+    "load": 1,
+    "shutdown": false,
+    "description": "<p class=\"ts-stats\"><strong>Location:</strong> A*/T · <strong>Spec:</strong> M · <strong>Cost:</strong> D10</p><p><em>Fabricant or EXOSKELETON required. Your body is designed to handle more cybernetics than normal.</em></p><p>FABRICANT OR EXOSKELETON REQUIRED. Your body has a military grade combat frame specially designed for augmentation. All cybernetics (other than HARDPOINTS) use half their normal Augmentation Limit slots, potentially allowing for twice as many cybernetics. However, they all must be purchased at milspec or better.</p><p class=\"ts-ref\"><em>Terminal State, p. 77-80</em></p>"
+  },
+  "effects": [],
+  "folder": "ee132e2bbce8c35a",
+  "sort": 11,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D10",
+      "location": "A*/T"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!b723b12cf487b4af"
+}

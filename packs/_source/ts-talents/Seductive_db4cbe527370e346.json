@@ -1,0 +1,28 @@
+{
+  "_id": "db4cbe527370e346",
+  "name": "Seductive",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "kind": "general",
+    "boost": "1 Style",
+    "concept": "",
+    "description": "<p class=\"ts-stats\"><strong>Summary:</strong> ↑1 Step to PERSUADE when applicable.</p><p>You have a sultry presence or charming demeanor, and get ↑1 Step to PERSUADE in any situations where attraction would be advantageous.</p><p class=\"ts-ref\"><em>Terminal State, p. 71-73</em></p>"
+  },
+  "effects": [],
+  "folder": "eccfa5e6e4b30849",
+  "sort": 19,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!db4cbe527370e346"
+}

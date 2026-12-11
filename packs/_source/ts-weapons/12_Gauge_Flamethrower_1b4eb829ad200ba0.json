@@ -1,0 +1,50 @@
+{
+  "_id": "1b4eb829ad200ba0",
+  "name": "12-Gauge Flamethrower",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "category": "ranged",
+    "type": "Shotgun",
+    "skill": "shoot",
+    "damage": 3,
+    "critThreshold": 2,
+    "accuracy": 10,
+    "accuracyMax": 10,
+    "ammo": 8,
+    "reloads": {
+      "value": 0,
+      "max": 0
+    },
+    "projectile": "Standard",
+    "range": "Medium",
+    "size": "light",
+    "grip": "1-2H",
+    "spec": "consumer",
+    "upgrades": "Sawed-off, Incendiary",
+    "features": "",
+    "equipped": true,
+    "description": "<p class=\"ts-stats\"><strong>Damage:</strong> 3 · <strong>CT:</strong> 2 · <strong>ACC/REL:</strong> D10 · <strong>Ammo:</strong> D8 · <strong>Range:</strong> Medium · <strong>Size:</strong> Light · <strong>Grip:</strong> 1-2H · <strong>Spec:</strong> C · <strong>Cost:</strong> D8</p><p class=\"ts-stats\"><strong>Upgrades:</strong> Sawed-off, Incendiary</p><p>The 12-GFT produces a cone of fire and is combined with buckshot for maximum effect. Manufacturer: Whitmart.</p><p class=\"ts-ref\"><em>Terminal State, p. 92, 96</em></p>"
+  },
+  "effects": [],
+  "folder": "d4081adc9346a858",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8",
+      "weight": "Light"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!1b4eb829ad200ba0"
+}

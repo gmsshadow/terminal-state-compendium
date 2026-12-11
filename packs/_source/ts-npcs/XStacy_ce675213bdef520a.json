@@ -1,0 +1,122 @@
+{
+  "_id": "ce675213bdef520a",
+  "name": "XStacy",
+  "type": "npc",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "attributes": {
+      "body": {
+        "max": 12
+      },
+      "flex": {
+        "max": 10
+      },
+      "tech": {
+        "max": 8
+      },
+      "cool": {
+        "max": 10
+      }
+    },
+    "skills": {
+      "endure": {
+        "value": 0
+      },
+      "force": {
+        "value": 0
+      },
+      "melee": {
+        "value": 12
+      },
+      "agility": {
+        "value": 10
+      },
+      "shoot": {
+        "value": 0
+      },
+      "stealth": {
+        "value": 10
+      },
+      "datamine": {
+        "value": 0
+      },
+      "fix": {
+        "value": 0
+      },
+      "heal": {
+        "value": 0
+      },
+      "observe": {
+        "value": 0
+      },
+      "persuade": {
+        "value": 0
+      },
+      "street": {
+        "value": 10
+      },
+      "drive": {
+        "value": 0
+      }
+    },
+    "health": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "resolve": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "firewall": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "conditions": {
+      "wounded": false,
+      "fatigued": false,
+      "confused": false,
+      "unnerved": false
+    },
+    "initiativeBonus": 0,
+    "role": "RINGER (COMMAND) / PUNK / RONIN",
+    "armor": 10,
+    "minor": false,
+    "description": "<p class=\"ts-stats\"><strong>Type:</strong> RINGER (COMMAND) / PUNK / RONIN · <strong>Talents:</strong> Hard Hitter, Melee Expert (Axe), Tactics · <strong>Augments:</strong> Artificial Muscles, Beautification, Subdermal Armor · <strong>Rep / Cred / Lifestyle:</strong> D10 / D10 / D8</p><p>XSive Force’s infamous commander and the face of their merciless empire of firepower, XStacy is equal parts general and performer. A masterpiece of engineered perfection, her skin is a ballistic sheath designed to deflect bullets and radiate dread. She leads XSive Force like a military unit built around shock tactics and maximum collateral. Her troops don’t just march into battle — they announce themselves with synchronized brutality.</p><p class=\"ts-ref\"><em>Terminal State, p. 260-266</em></p>",
+    "notes": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "35a72f79542e85f1",
+  "sort": 15,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!actors!ce675213bdef520a",
+  "prototypeToken": {
+    "name": "XStacy",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "resolve"
+    }
+  }
+}

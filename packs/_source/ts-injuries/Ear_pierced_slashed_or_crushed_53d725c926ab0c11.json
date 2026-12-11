@@ -1,0 +1,32 @@
+{
+  "_id": "53d725c926ab0c11",
+  "name": "Ear pierced, slashed, or crushed",
+  "type": "injury",
+  "img": "icons/svg/blood.svg",
+  "system": {
+    "kind": "physical",
+    "location": "head",
+    "lethal": false,
+    "timeLimit": "",
+    "effect": "↓1 Step to OBSERVE",
+    "healing": "D6 days",
+    "permanent": false,
+    "description": "<p class=\"ts-stats\"><strong>D10:</strong> P 1-3, S 1-2, B 1 · <strong>Fatal:</strong> No · <strong>Time limit:</strong> — · <strong>Recovery:</strong> D6</p><p>↓1 Step to OBSERVE</p><p class=\"ts-ref\"><em>Terminal State, p. 246-248</em></p>"
+  },
+  "effects": [],
+  "folder": "a808274f6d46ff5a",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!53d725c926ab0c11"
+}

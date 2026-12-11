@@ -1,0 +1,122 @@
+{
+  "_id": "3f5f152b1084988b",
+  "name": "Gabriel Feliz da Silva",
+  "type": "npc",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "attributes": {
+      "body": {
+        "max": 10
+      },
+      "flex": {
+        "max": 10
+      },
+      "tech": {
+        "max": 12
+      },
+      "cool": {
+        "max": 10
+      }
+    },
+    "skills": {
+      "endure": {
+        "value": 0
+      },
+      "force": {
+        "value": 0
+      },
+      "melee": {
+        "value": 0
+      },
+      "agility": {
+        "value": 0
+      },
+      "shoot": {
+        "value": 0
+      },
+      "stealth": {
+        "value": 0
+      },
+      "datamine": {
+        "value": 10
+      },
+      "fix": {
+        "value": 0
+      },
+      "heal": {
+        "value": 0
+      },
+      "observe": {
+        "value": 10
+      },
+      "persuade": {
+        "value": 12
+      },
+      "street": {
+        "value": 10
+      },
+      "drive": {
+        "value": 0
+      }
+    },
+    "health": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "resolve": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "firewall": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "conditions": {
+      "wounded": false,
+      "fatigued": false,
+      "confused": false,
+      "unnerved": false
+    },
+    "initiativeBonus": 0,
+    "role": "HUMAN / ELITE / PUPPETEER",
+    "armor": 10,
+    "minor": false,
+    "description": "<p class=\"ts-stats\"><strong>Type:</strong> HUMAN / ELITE / PUPPETEER · <strong>Talents:</strong> Pattern Recognition, Social Vampire · <strong>Augments:</strong> Datalink (R), Mental Block, Pheromones · <strong>Rep / Cred / Lifestyle:</strong> D12 / D12 / D12</p><p>SAVR feeds. Live streams. Combat-reality shows. Gabriel \"Gabby\" Feliz da Silva is a man whose empire shapes dreams, fears, and nightly obsessions. He understands that people don’t want truth, they want a good story. And Commedia tells the best ones. But Gabby’s true genius isn’t content creation: it’s audience manipulation on a mass scale. With a whisper to his engineers, he can shift public opinion overnight. With a gesture, he can bury a scandal beneath three new trending disasters.</p><p class=\"ts-ref\"><em>Terminal State, p. 260-266</em></p>",
+    "notes": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "35a72f79542e85f1",
+  "sort": 6,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!actors!3f5f152b1084988b",
+  "prototypeToken": {
+    "name": "Gabriel Feliz da Silva",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "resolve"
+    }
+  }
+}

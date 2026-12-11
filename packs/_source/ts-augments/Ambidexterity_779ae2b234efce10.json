@@ -1,0 +1,36 @@
+{
+  "_id": "779ae2b234efce10",
+  "name": "Ambidexterity",
+  "type": "augment",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+    "kind": "biomorphic",
+    "spec": "consumer",
+    "location": "arm",
+    "effects": "↑1 Step to AGILITY and attack with two weapons in the same round.",
+    "load": 1,
+    "shutdown": false,
+    "description": "<p class=\"ts-stats\"><strong>Location:</strong> A* · <strong>Cost:</strong> D12</p><p><em>↑1 Step to AGILITY and attack with two weapons in the same round.</em></p><p>You have been rewired with the ability to use each hand equally well and receive ↑1 Step to AGILITY. You can use a primary weapon in your favored hand and a secondary weapon (ranged or melee) in your other hand, effectively performing a quick attack with each weapon without the ↓1 Step. You can also draw both weapons with a single draw action.</p><p class=\"ts-ref\"><em>Terminal State, p. 80-81</em></p>"
+  },
+  "effects": [],
+  "folder": "ec4b8a0ca00e31bc",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D12",
+      "location": "A*"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!779ae2b234efce10"
+}

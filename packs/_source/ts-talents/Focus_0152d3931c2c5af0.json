@@ -1,0 +1,28 @@
+{
+  "_id": "0152d3931c2c5af0",
+  "name": "Focus",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "kind": "concept",
+    "boost": "",
+    "concept": "savant",
+    "description": "<p>Discipline. Concentration. Commitment. These are not mere words to a SAVANT. They are a way of life. Aligning mind, body, and spirit to become the best there is at what you do.</p><p><strong>Concept:</strong> Savant. PCs start with one of the three abilities below; the others can be bought with AP. Concept abilities can't be Boosted.</p><ul><li><strong>Mind Over Matter:</strong> Make a successful TECH roll, as a free action, to ignore any Conditions for that scene.</li><li><strong>Knowledge is Power:</strong> You receive a ↑2 Step on your next action after spending a round studying the situation. No other actions other than free actions can be taken when studying.</li><li><strong>Eye of the Tiger:</strong> You have an innate ability to find your opponent&#x27;s weak point. By spending a Style you can ignore armor on your next attack. This talent can be used to ignore Firewall when hacking.</li></ul><p class=\"ts-ref\"><em>Terminal State, p. 66-67</em></p>"
+  },
+  "effects": [],
+  "folder": "478bb97324f3c818",
+  "sort": 3,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!0152d3931c2c5af0"
+}

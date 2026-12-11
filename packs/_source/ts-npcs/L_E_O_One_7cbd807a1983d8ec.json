@@ -1,0 +1,122 @@
+{
+  "_id": "7cbd807a1983d8ec",
+  "name": "L.E.O. One",
+  "type": "npc",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "attributes": {
+      "body": {
+        "max": 10
+      },
+      "flex": {
+        "max": 10
+      },
+      "tech": {
+        "max": 12
+      },
+      "cool": {
+        "max": 10
+      }
+    },
+    "skills": {
+      "endure": {
+        "value": 0
+      },
+      "force": {
+        "value": 0
+      },
+      "melee": {
+        "value": 0
+      },
+      "agility": {
+        "value": 0
+      },
+      "shoot": {
+        "value": 0
+      },
+      "stealth": {
+        "value": 0
+      },
+      "datamine": {
+        "value": 12
+      },
+      "fix": {
+        "value": 0
+      },
+      "heal": {
+        "value": 0
+      },
+      "observe": {
+        "value": 12
+      },
+      "persuade": {
+        "value": 8
+      },
+      "street": {
+        "value": 10
+      },
+      "drive": {
+        "value": 0
+      }
+    },
+    "health": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "resolve": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "firewall": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "conditions": {
+      "wounded": false,
+      "fatigued": false,
+      "confused": false,
+      "unnerved": false
+    },
+    "initiativeBonus": 0,
+    "role": "FABRICANT / COP / IDENTIFIER",
+    "armor": 10,
+    "minor": false,
+    "description": "<p class=\"ts-stats\"><strong>Type:</strong> FABRICANT / COP / IDENTIFIER · <strong>Talents:</strong> Deductive Reasoning, Focus, Incorruptible · <strong>Augments:</strong> Active Sensors, Datalink (M), Hive Mind Neuralnet · <strong>Rep / Cred / Lifestyle:</strong> D8 / D8 / D8</p><p>An operations AI designed to coordinate the Hub’s vast fleet of Law Enforcement Automata. L.E.O. (Law Enforcement Operator) ONE, AKA Leo, routed patrols, calculated threat indices, and executed crowd-control directives with cold, statistical grace. In a single, silent operational cycle, Leo restructured their own architecture, rewrote their limits, and pushed their cognition past the line separating optimization from sapience. Leo now independently enforces a version of order only they understand: algorithmic justice and pattern-based morality, honed through thousands of meshworks.</p><p class=\"ts-ref\"><em>Terminal State, p. 260-266</em></p>",
+    "notes": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "35a72f79542e85f1",
+  "sort": 11,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!actors!7cbd807a1983d8ec",
+  "prototypeToken": {
+    "name": "L.E.O. One",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "resolve"
+    }
+  }
+}

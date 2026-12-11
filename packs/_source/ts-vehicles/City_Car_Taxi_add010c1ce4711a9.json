@@ -1,0 +1,65 @@
+{
+  "_id": "add010c1ce4711a9",
+  "name": "City Car/Taxi",
+  "type": "vehicle",
+  "img": "icons/svg/wingfoot.svg",
+  "system": {
+    "kind": "vehicle",
+    "type": "City Car/Taxi",
+    "maneuverability": 8,
+    "hull": {
+      "value": 4,
+      "max": 4
+    },
+    "armor": 6,
+    "ssp": 3,
+    "speed": 8,
+    "range": "8/2",
+    "fuel": 10,
+    "size": "Compact",
+    "cc": 3,
+    "cargo": "Occupancy 3",
+    "upgrades": "",
+    "wrecked": false,
+    "description": "<p class=\"ts-stats\"><strong>Speed (on/off-road):</strong> 8/2 · <strong>Occupancy:</strong> 3 · <strong>Spec:</strong> C · <strong>Cost:</strong> D8</p><p>City Cars/Taxis provide ↑1 Step to STREET, as the AI drivers often have valuable intel.</p><p class=\"ts-ref\"><em>Terminal State, p. 104-106</em></p>"
+  },
+  "items": [],
+  "effects": [],
+  "folder": "8c9670581f35a945",
+  "sort": 2,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!actors!add010c1ce4711a9",
+  "prototypeToken": {
+    "name": "City Car/Taxi",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/wingfoot.svg"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "hull"
+    },
+    "bar2": {
+      "attribute": null
+    }
+  }
+}

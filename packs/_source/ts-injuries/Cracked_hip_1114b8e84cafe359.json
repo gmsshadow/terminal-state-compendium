@@ -1,0 +1,32 @@
+{
+  "_id": "1114b8e84cafe359",
+  "name": "Cracked hip",
+  "type": "injury",
+  "img": "icons/svg/blood.svg",
+  "system": {
+    "kind": "physical",
+    "location": "leg",
+    "lethal": false,
+    "timeLimit": "",
+    "effect": "Without assistance can only crawl",
+    "healing": "3D6 days",
+    "permanent": false,
+    "description": "<p class=\"ts-stats\"><strong>D10:</strong> B 7-8 · <strong>Fatal:</strong> No · <strong>Time limit:</strong> — · <strong>Recovery:</strong> 3D6</p><p>Without assistance can only crawl</p><p class=\"ts-ref\"><em>Terminal State, p. 246-248</em></p>"
+  },
+  "effects": [],
+  "folder": "fa5ddea407607add",
+  "sort": 5,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!1114b8e84cafe359"
+}

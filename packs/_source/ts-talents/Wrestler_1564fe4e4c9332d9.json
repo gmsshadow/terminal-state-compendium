@@ -1,0 +1,28 @@
+{
+  "_id": "1564fe4e4c9332d9",
+  "name": "Wrestler",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "kind": "general",
+    "boost": "1 Style",
+    "concept": "",
+    "description": "<p class=\"ts-stats\"><strong>Summary:</strong> Grapple as a fast action or perform a wrestling attack with a ↑1 Step.</p><p>You are experienced in wrestling maneuvers such as holds and throws. You can perform a grapple as a fast action after a successful close combat attack rather than as a stunt. Alternatively, you can declare your attack as a wrestling attack, giving you ↑1 Step on the attack. If successful, instead of inflicting damage, you automatically grapple.</p><p class=\"ts-ref\"><em>Terminal State, p. 71-73</em></p>"
+  },
+  "effects": [],
+  "folder": "eccfa5e6e4b30849",
+  "sort": 28,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!1564fe4e4c9332d9"
+}

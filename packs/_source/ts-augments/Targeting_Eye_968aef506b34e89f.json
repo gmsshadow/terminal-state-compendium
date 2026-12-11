@@ -1,0 +1,36 @@
+{
+  "_id": "968aef506b34e89f",
+  "name": "Targeting Eye",
+  "type": "augment",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+    "kind": "cybernetic",
+    "spec": "consumer",
+    "location": "head",
+    "effects": "↑1 Step to ranged combat at medium range or more.",
+    "load": 1,
+    "shutdown": false,
+    "description": "<p class=\"ts-stats\"><strong>Location:</strong> H · <strong>Spec:</strong> C · <strong>Cost:</strong> D10</p><p><em>↑1 Step to ranged combat at medium range or more.</em></p><p>One of your eyes has been enhanced with a targeting reticle, which makes it easier to hit your target. Ranged attack rolls have a ↑1 Step. You can also shoot at medium and long range without a ↓1 Step. Attack bonus does not apply for quick shots. When combined with SHARPSHOOTER the range is increased to extreme. Biomorphic option, COST: D12.</p><p class=\"ts-ref\"><em>Terminal State, p. 77-80</em></p>"
+  },
+  "effects": [],
+  "folder": "ee132e2bbce8c35a",
+  "sort": 24,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D10",
+      "location": "H"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!968aef506b34e89f"
+}

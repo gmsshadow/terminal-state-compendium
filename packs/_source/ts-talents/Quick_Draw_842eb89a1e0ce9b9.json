@@ -1,0 +1,28 @@
+{
+  "_id": "842eb89a1e0ce9b9",
+  "name": "Quick Draw",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "kind": "general",
+    "boost": "1 Style",
+    "concept": "",
+    "description": "<p class=\"ts-stats\"><strong>Summary:</strong> Draw your weapon as a free action.</p><p>You can draw your weapon so quickly it doesn’t cost you an action. Instead, it counts as a free action.</p><p class=\"ts-ref\"><em>Terminal State, p. 71-73</em></p>"
+  },
+  "effects": [],
+  "folder": "eccfa5e6e4b30849",
+  "sort": 14,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!842eb89a1e0ce9b9"
+}

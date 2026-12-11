@@ -1,0 +1,65 @@
+{
+  "_id": "43f4bf5a834c9297",
+  "name": "Transit/APC",
+  "type": "vehicle",
+  "img": "icons/svg/wingfoot.svg",
+  "system": {
+    "kind": "vehicle",
+    "type": "Transit/APC",
+    "maneuverability": 6,
+    "hull": {
+      "value": 8,
+      "max": 8
+    },
+    "armor": 10,
+    "ssp": 4,
+    "speed": 8,
+    "range": "8/4",
+    "fuel": 6,
+    "size": "Heavy-Duty",
+    "cc": 18,
+    "cargo": "Occupancy 8",
+    "upgrades": "",
+    "wrecked": false,
+    "description": "<p class=\"ts-stats\"><strong>Speed (on/off-road):</strong> 8/4 · <strong>Occupancy:</strong> 8 · <strong>Spec:</strong> M · <strong>Cost:</strong> D10</p><p>Transit/APC vehicles suffer a ↓1 Step to the Hide maneuver but a ↑1 Step to the Block maneuver.</p><p class=\"ts-ref\"><em>Terminal State, p. 104-106</em></p>"
+  },
+  "items": [],
+  "effects": [],
+  "folder": "8c9670581f35a945",
+  "sort": 10,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D10"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!actors!43f4bf5a834c9297",
+  "prototypeToken": {
+    "name": "Transit/APC",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/wingfoot.svg"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "hull"
+    },
+    "bar2": {
+      "attribute": null
+    }
+  }
+}

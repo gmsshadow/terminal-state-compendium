@@ -1,0 +1,32 @@
+{
+  "_id": "122c3c424a500c32",
+  "name": "Dependency",
+  "type": "injury",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "kind": "mental",
+    "location": "",
+    "lethal": false,
+    "timeLimit": "",
+    "effect": "1 stress and no recovery of Resolve per shift when not within close range of a particular item, person, location, etc.",
+    "healing": "4D6 days",
+    "permanent": false,
+    "description": "<p class=\"ts-stats\"><strong>D10:</strong> 7 · <strong>Recovery:</strong> 4D6 days</p><p>1 stress and no recovery of Resolve per shift when not within close range of a particular item, person, location, etc.</p><p class=\"ts-ref\"><em>Terminal State, p. 248</em></p>"
+  },
+  "effects": [],
+  "folder": "928b4b13bfe58ccc",
+  "sort": 6,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!122c3c424a500c32"
+}

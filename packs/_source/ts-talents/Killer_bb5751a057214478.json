@@ -1,0 +1,32 @@
+{
+  "_id": "bb5751a057214478",
+  "name": "Killer",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "kind": "professional",
+    "boost": "1 Style",
+    "concept": "",
+    "description": "<p class=\"ts-stats\"><strong>Profession:</strong> Assassin · <strong>Summary:</strong> Inflict deadlier critical injuries on your opponents.</p><p>When your enemy sustains a critical injury, you receive +1 to your hit location roll. You may also roll on the critical injury table twice and choose the deadlier result. Luck of the draw: if your opponent has the talent LUCKY, these talents cancel each other out — and vice versa.</p><p class=\"ts-ref\"><em>Terminal State, p. 68-70</em></p>"
+  },
+  "effects": [],
+  "folder": "74312146319c123d",
+  "sort": 12,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "profession": "Assassin"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!bb5751a057214478"
+}

@@ -1,0 +1,36 @@
+{
+  "_id": "bfd373e8551544e0",
+  "name": "Multi-Translator",
+  "type": "augment",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+    "kind": "cybernetic",
+    "spec": "consumer",
+    "location": "head",
+    "effects": "↑1 Step to PERSUADE where appropriate.",
+    "load": 1,
+    "shutdown": false,
+    "description": "<p class=\"ts-stats\"><strong>Location:</strong> H · <strong>Spec:</strong> C · <strong>Cost:</strong> D8</p><p><em>↑1 Step to PERSUADE where appropriate.</em></p><p>You can automatically translate your speech to another language as you speak. You also understand that language when you hear or read it. Additional datachips must be purchased for each language you want to comprehend. You receive a ↑1 Step to PERSUADE where deemed appropriate.</p><p class=\"ts-ref\"><em>Terminal State, p. 77-80</em></p>"
+  },
+  "effects": [],
+  "folder": "ee132e2bbce8c35a",
+  "sort": 17,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8",
+      "location": "H"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!bfd373e8551544e0"
+}

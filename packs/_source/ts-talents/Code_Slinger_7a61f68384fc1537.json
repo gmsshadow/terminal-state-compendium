@@ -1,0 +1,32 @@
+{
+  "_id": "7a61f68384fc1537",
+  "name": "Code Slinger",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "kind": "professional",
+    "boost": "1 Style",
+    "concept": "",
+    "description": "<p class=\"ts-stats\"><strong>Profession:</strong> Decoder · <strong>Summary:</strong> You can launch apps as a fast action.</p><p>You can launch purchased apps as a fast action, allowing you to launch two apps in a round.</p><p class=\"ts-ref\"><em>Terminal State, p. 68-70</em></p>"
+  },
+  "effects": [],
+  "folder": "74312146319c123d",
+  "sort": 3,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "profession": "Decoder"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!7a61f68384fc1537"
+}

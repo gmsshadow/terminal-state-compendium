@@ -1,0 +1,32 @@
+{
+  "_id": "539d88eab09c4348",
+  "name": "Rage",
+  "type": "injury",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "kind": "mental",
+    "location": "",
+    "lethal": false,
+    "timeLimit": "",
+    "effect": "COOL roll in stressful situations, failure triggers violent rampage",
+    "healing": "4D6 days",
+    "permanent": false,
+    "description": "<p class=\"ts-stats\"><strong>D10:</strong> 9 · <strong>Recovery:</strong> 4D6 days</p><p>COOL roll in stressful situations, failure triggers violent rampage</p><p class=\"ts-ref\"><em>Terminal State, p. 248</em></p>"
+  },
+  "effects": [],
+  "folder": "928b4b13bfe58ccc",
+  "sort": 8,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!539d88eab09c4348"
+}

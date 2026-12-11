@@ -1,0 +1,32 @@
+{
+  "_id": "16ba8420c0c9340e",
+  "name": "Severed or crushed fingers",
+  "type": "injury",
+  "img": "icons/svg/blood.svg",
+  "system": {
+    "kind": "physical",
+    "location": "arm",
+    "lethal": false,
+    "timeLimit": "",
+    "effect": "↓1 Step to AGILITY, SHOOT and MELEE",
+    "healing": "3D6 days",
+    "permanent": false,
+    "description": "<p class=\"ts-stats\"><strong>D10:</strong> P 4-6, S 3-4, B 7 · <strong>Fatal:</strong> No · <strong>Time limit:</strong> — · <strong>Recovery:</strong> 3D6</p><p>↓1 Step to AGILITY, SHOOT and MELEE</p><p class=\"ts-ref\"><em>Terminal State, p. 246-248</em></p>"
+  },
+  "effects": [],
+  "folder": "7b0d4f1449b1f314",
+  "sort": 4,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!16ba8420c0c9340e"
+}

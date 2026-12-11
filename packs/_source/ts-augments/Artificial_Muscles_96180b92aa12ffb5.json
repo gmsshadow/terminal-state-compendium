@@ -1,0 +1,36 @@
+{
+  "_id": "96180b92aa12ffb5",
+  "name": "Artificial Muscles",
+  "type": "augment",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+    "kind": "cybernetic",
+    "spec": "consumer",
+    "location": "arm",
+    "effects": "↑1 Step to AGILITY and unarmed damage increased to 2.",
+    "load": 1,
+    "shutdown": false,
+    "description": "<p class=\"ts-stats\"><strong>Location:</strong> A*/T/L* · <strong>Spec:</strong> C · <strong>Cost:</strong> D8</p><p><em>↑1 Step to AGILITY and unarmed damage increased to 2.</em></p><p>Muscles enhanced with nano-organic fibers make you extremely fast and agile (↑1 Step to AGILITY). The damage of your unarmed attacks is increased to 2. This increase stacks with EXOSKELETON and/or BRAWLER. Biomorphic option, COST: D10.</p><p class=\"ts-ref\"><em>Terminal State, p. 77-80</em></p>"
+  },
+  "effects": [],
+  "folder": "ee132e2bbce8c35a",
+  "sort": 1,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8",
+      "location": "A*/T/L*"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!96180b92aa12ffb5"
+}

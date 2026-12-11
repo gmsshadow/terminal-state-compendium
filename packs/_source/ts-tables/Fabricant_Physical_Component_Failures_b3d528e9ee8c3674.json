@@ -1,0 +1,194 @@
+{
+  "_id": "b3d528e9ee8c3674",
+  "name": "Fabricant: Physical Component Failures",
+  "img": "icons/svg/d10-grey.svg",
+  "description": "<p>Roll when a Fabricant's Health is Broken, and again for each further attack that deals damage. A repeated result shifts one row down.</p>",
+  "results": [
+    {
+      "_id": "1c38c8e8f2ec29aa",
+      "type": "document",
+      "name": "Ruptured Fluid Pump",
+      "img": "icons/svg/hazard.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        1,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!b3d528e9ee8c3674.1c38c8e8f2ec29aa",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.701807faac35251f"
+    },
+    {
+      "_id": "32a2bcdcac9d2a68",
+      "type": "document",
+      "name": "Destroyed Arm Servo",
+      "img": "icons/svg/hazard.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        3,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!b3d528e9ee8c3674.32a2bcdcac9d2a68",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.834c1e02cb41f95a"
+    },
+    {
+      "_id": "d2fea0f206495b8e",
+      "type": "document",
+      "name": "Destroyed Leg Servos",
+      "img": "icons/svg/hazard.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        5,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!b3d528e9ee8c3674.d2fea0f206495b8e",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.6c1a4fac165cbbc4"
+    },
+    {
+      "_id": "5c2b0368862dd726",
+      "type": "document",
+      "name": "Head Dislocation",
+      "img": "icons/svg/hazard.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        7,
+        8
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!b3d528e9ee8c3674.5c2b0368862dd726",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.7ac0f0e60aad7aed"
+    },
+    {
+      "_id": "84c078a5132c8325",
+      "type": "document",
+      "name": "Severe Chassis Breach",
+      "img": "icons/svg/hazard.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!b3d528e9ee8c3674.84c078a5132c8325",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.41ee0a603bead05e"
+    },
+    {
+      "_id": "b28ee141b0acc693",
+      "type": "document",
+      "name": "Chassis Failure",
+      "img": "icons/svg/hazard.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!b3d528e9ee8c3674.b28ee141b0acc693",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.59303f537d15d6a6"
+    },
+    {
+      "_id": "32c990d237071754",
+      "type": "document",
+      "name": "Scrapped",
+      "img": "icons/svg/hazard.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        11,
+        99
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!b3d528e9ee8c3674.32c990d237071754",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.24cee44d53735ea8"
+    }
+  ],
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "eaaa093ca7763f0c",
+  "sort": 1,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!tables!b3d528e9ee8c3674"
+}

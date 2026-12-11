@@ -1,0 +1,37 @@
+{
+  "_id": "fb67a27a29cf05ef",
+  "name": "Skillchip",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "effects": "↑2 Step to skill purchased",
+    "spec": "consumer",
+    "weight": 0.25,
+    "quantity": 1,
+    "accuracy": 0,
+    "accuracyMax": 0,
+    "skill": "",
+    "equipped": true,
+    "description": "<p class=\"ts-stats\"><strong>Effect:</strong> ↑2 Step to skill purchased · <strong>Weight:</strong> 1/4 · <strong>Cost:</strong> D8</p><p>A virtual skill (↑2 Step to skill purchased for 1 scene) on a datachip. If the skill check fails during use, the user receives a ↓2 Step to the skill for 1 shift. You can't push a chipped skill. Long term use of skillchips can become addictive.</p><p class=\"ts-ref\"><em>Terminal State, p. 110-111</em></p>"
+  },
+  "effects": [],
+  "folder": "8625a60141659020",
+  "sort": 20,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!fb67a27a29cf05ef"
+}

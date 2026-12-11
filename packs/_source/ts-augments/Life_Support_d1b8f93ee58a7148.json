@@ -1,0 +1,36 @@
+{
+  "_id": "d1b8f93ee58a7148",
+  "name": "Life Support",
+  "type": "augment",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+    "kind": "biomorphic",
+    "spec": "consumer",
+    "location": "torso",
+    "effects": "Heavily modified to withstand all climates and to conserve energy.",
+    "load": 1,
+    "shutdown": false,
+    "description": "<p class=\"ts-stats\"><strong>Location:</strong> T · <strong>Cost:</strong> D10</p><p><em>Heavily modified to withstand all climates and to conserve energy.</em></p><p>You are heavily modified to withstand all climates and conserve energy, resulting in a ↑1 Step to ENDURE. LIFE SUPPORT also includes biomolecular de-/reconstruction technology that processes waste and turns it into nutritious (if foul-tasting) food. As a result, you can go twice as long without food or water.</p><p class=\"ts-ref\"><em>Terminal State, p. 80-81</em></p>"
+  },
+  "effects": [],
+  "folder": "ec4b8a0ca00e31bc",
+  "sort": 8,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D10",
+      "location": "T"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!d1b8f93ee58a7148"
+}

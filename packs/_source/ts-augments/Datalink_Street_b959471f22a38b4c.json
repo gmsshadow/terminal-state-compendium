@@ -1,0 +1,35 @@
+{
+  "_id": "b959471f22a38b4c",
+  "name": "Datalink (Street)",
+  "type": "augment",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+    "kind": "datalink",
+    "spec": "street",
+    "location": "head",
+    "effects": "-1 Firewall",
+    "load": 1,
+    "shutdown": false,
+    "description": "<p class=\"ts-stats\"><strong>Spec:</strong> Street · <strong>Effect:</strong> -1 Firewall · <strong>Cost:</strong> —</p><p>You have a built-in, nano-organic wireless data connection. The link is very hard to detect and allows people, computers, and other devices to connect via the Mesh or communicate with one another wirelessly. It is also what allows everyone to hack. All PCs start with a consumer spec DATALINK. It does not require an AL slot. Upgrading your DATALINK uses the standard method for purchasing augments and uses one Augmentation Limit slot (further upgrades cost no additional slots). You can earn an additional starting augment by downgrading your DATALINK to street spec. Your DATALINK's spec also determines the additional die you add to all hacking rolls: street D6, consumer D8, military D10, rare D12.</p><p class=\"ts-ref\"><em>Terminal State, p. 76, 78</em></p>"
+  },
+  "effects": [],
+  "folder": "22a5030e1fc6a785",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "—"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!b959471f22a38b4c"
+}

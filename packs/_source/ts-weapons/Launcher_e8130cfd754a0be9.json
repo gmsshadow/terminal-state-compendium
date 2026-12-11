@@ -1,0 +1,50 @@
+{
+  "_id": "e8130cfd754a0be9",
+  "name": "Launcher",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "category": "ranged",
+    "type": "Launcher",
+    "skill": "shoot",
+    "damage": 6,
+    "critThreshold": 2,
+    "accuracy": 8,
+    "accuracyMax": 8,
+    "ammo": 0,
+    "reloads": {
+      "value": 0,
+      "max": 0
+    },
+    "projectile": "Standard",
+    "range": "Extreme",
+    "size": "heavy",
+    "grip": "2H",
+    "spec": "military",
+    "upgrades": "",
+    "features": "One-shot",
+    "equipped": true,
+    "description": "<p class=\"ts-stats\"><strong>Damage:</strong> 6 · <strong>CT:</strong> 2 · <strong>ACC/REL:</strong> D8 · <strong>Ammo:</strong> One-shot · <strong>Range:</strong> Extreme · <strong>Size:</strong> Heavy · <strong>Grip:</strong> 2H · <strong>Spec:</strong> M · <strong>Cost:</strong> D10</p><p>Launchers cannot be loaded with Standard, Flechette, or Force projectiles. However, they can fire grenades as projectiles.</p><p class=\"ts-ref\"><em>Terminal State, p. 88-89</em></p>"
+  },
+  "effects": [],
+  "folder": "720380504135b46b",
+  "sort": 3,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D10",
+      "weight": "Heavy"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!e8130cfd754a0be9"
+}

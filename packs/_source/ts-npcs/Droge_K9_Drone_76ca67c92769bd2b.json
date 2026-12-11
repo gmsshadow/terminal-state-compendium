@@ -1,0 +1,168 @@
+{
+  "_id": "76ca67c92769bd2b",
+  "name": "Droge (K9 Drone)",
+  "type": "npc",
+  "img": "icons/svg/eye.svg",
+  "system": {
+    "attributes": {
+      "body": {
+        "max": 8
+      },
+      "flex": {
+        "max": 8
+      },
+      "tech": {
+        "max": 8
+      },
+      "cool": {
+        "max": 0
+      }
+    },
+    "skills": {
+      "endure": {
+        "value": 0
+      },
+      "force": {
+        "value": 0
+      },
+      "melee": {
+        "value": 10
+      },
+      "agility": {
+        "value": 10
+      },
+      "shoot": {
+        "value": 0
+      },
+      "stealth": {
+        "value": 0
+      },
+      "datamine": {
+        "value": 0
+      },
+      "fix": {
+        "value": 0
+      },
+      "heal": {
+        "value": 0
+      },
+      "observe": {
+        "value": 10
+      },
+      "persuade": {
+        "value": 0
+      },
+      "street": {
+        "value": 0
+      },
+      "drive": {
+        "value": 0
+      }
+    },
+    "health": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "resolve": {
+      "damage": 0,
+      "bonus": -2
+    },
+    "firewall": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "conditions": {
+      "wounded": false,
+      "fatigued": false,
+      "confused": false,
+      "unnerved": false
+    },
+    "initiativeBonus": 0,
+    "role": "Drone / automaton",
+    "armor": 10,
+    "minor": true,
+    "description": "<p class=\"ts-stats\"><strong>Key skills:</strong> Agility 10, Melee 10, Observe 10 · <strong>Attack:</strong> DMG 3 / CT 2 / ACC/REL D8 · <strong>Resolve:</strong> —</p><p class=\"ts-ref\"><em>Terminal State, p. 265</em></p>",
+    "notes": ""
+  },
+  "items": [
+    {
+      "name": "Melee Attack",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "effects": [],
+      "sort": 0,
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "system": {
+        "description": "",
+        "category": "melee",
+        "type": "Melee Attack",
+        "skill": "melee",
+        "damage": 3,
+        "critThreshold": 2,
+        "accuracy": 8,
+        "accuracyMax": 8,
+        "ammo": 0,
+        "reloads": {
+          "value": 0,
+          "max": 0
+        },
+        "projectile": "",
+        "range": "Short",
+        "size": "standard",
+        "grip": "",
+        "spec": "consumer",
+        "upgrades": "",
+        "features": "",
+        "equipped": true
+      },
+      "_id": "0c9f9eadab648a83",
+      "_key": "!actors.items!76ca67c92769bd2b.0c9f9eadab648a83",
+      "folder": null
+    }
+  ],
+  "effects": [],
+  "folder": "16fefb28d50851da",
+  "sort": 2,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!actors!76ca67c92769bd2b",
+  "prototypeToken": {
+    "name": "Droge (K9 Drone)",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/eye.svg"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "resolve"
+    }
+  }
+}

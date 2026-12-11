@@ -1,0 +1,32 @@
+{
+  "_id": "0f7b16cce2808fa3",
+  "name": "Unflappable",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "kind": "professional",
+    "boost": "1 Style",
+    "concept": "",
+    "description": "<p class=\"ts-stats\"><strong>Profession:</strong> Influencer · <strong>Summary:</strong> Use COOL as &quot;armor&quot; against stress.</p><p>You tend to stay calm in a crisis. You can roll COOL as “armor” against stress – each success eliminates one point of stress. This roll does not count as an action.</p><p class=\"ts-ref\"><em>Terminal State, p. 68-70</em></p>"
+  },
+  "effects": [],
+  "folder": "74312146319c123d",
+  "sort": 24,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "profession": "Influencer"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!0f7b16cce2808fa3"
+}

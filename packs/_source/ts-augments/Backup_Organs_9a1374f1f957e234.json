@@ -1,0 +1,36 @@
+{
+  "_id": "9a1374f1f957e234",
+  "name": "Backup Organs",
+  "type": "augment",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+    "kind": "biomorphic",
+    "spec": "consumer",
+    "location": "torso",
+    "effects": "+2 Health and ignore the first critical injury suffered.",
+    "load": 1,
+    "shutdown": false,
+    "description": "<p class=\"ts-stats\"><strong>Location:</strong> T · <strong>Cost:</strong> D12</p><p><em>+2 Health and ignore the first critical injury suffered.</em></p><p>You have been implanted with backups for most of your major organs. As a result, you can ignore the first critical injury you suffer in a session and you receive +2 Health.</p><p class=\"ts-ref\"><em>Terminal State, p. 80-81</em></p>"
+  },
+  "effects": [],
+  "folder": "ec4b8a0ca00e31bc",
+  "sort": 1,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D12",
+      "location": "T"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!9a1374f1f957e234"
+}

@@ -1,0 +1,267 @@
+{
+  "_id": "523965b50a596183",
+  "name": "Gear Reference",
+  "pages": [
+    {
+      "_id": "4a255b483bbc480d",
+      "name": "Standards by spec and size",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<h2>Gear standards by spec</h2><table><thead><tr><th>Spec</th><th>SSP adjust</th><th>ACC/REL adjust</th><th>Cost</th></tr></thead><tbody><tr><td>Street [S]</td><td>-1</td><td>↓1 Step</td><td>D6</td></tr><tr><td>Consumer [C]</td><td>±0</td><td>±0</td><td>D8</td></tr><tr><td>Military [M]</td><td>+2</td><td>↑1 Step</td><td>D10</td></tr><tr><td>Rare [R]</td><td>+3</td><td>ACC x 2</td><td>D12</td></tr></tbody></table><h2>Weapon standards by size</h2><table><thead><tr><th>Size</th><th>Weight</th><th>Grip</th><th>Upgrades</th></tr></thead><tbody><tr><td>Tiny [Ty]</td><td>¼</td><td>Palm</td><td>1</td></tr><tr><td>Light [Lt]</td><td>½</td><td>1H</td><td>2</td></tr><tr><td>Standard [Sd]</td><td>1</td><td>1-2H</td><td>3</td></tr><tr><td>Heavy [Hy]</td><td>2</td><td>2H</td><td>5</td></tr></tbody></table><h2>Explosive size, usage &amp; SSP</h2><table><thead><tr><th>Type</th><th>Size</th><th>Wt</th><th>Effect/usage</th><th>SSP</th></tr></thead><tbody><tr><td>Homemade &amp; grenades</td><td>Standard</td><td>1</td><td>Various types and uses</td><td>—</td></tr><tr><td>Det cord/putty</td><td>Light</td><td>1/2</td><td>Thin walls, normal vehicles</td><td>2</td></tr><tr><td>Breach charge</td><td>Heavy</td><td>2</td><td>Thick walls, heavy vehicles</td><td>3</td></tr><tr><td>Satchel bomb</td><td>Bulky</td><td>3</td><td>Entire buildings, bridges</td><td>5</td></tr><tr><td>Low-yield nuke</td><td>Exceeds CC, vehicle required to deploy</td><td>—</td><td>Entire block, neighborhood</td><td>7</td></tr></tbody></table><h2>Vehicle standards by size</h2><table><thead><tr><th>Size</th><th>CC</th><th>Upgrades</th><th>SSP</th></tr></thead><tbody><tr><td>Personal [Pr]</td><td>1</td><td>1</td><td>-1</td></tr><tr><td>Compact [Cm]</td><td>3</td><td>3</td><td>±0</td></tr><tr><td>Midsize [Md]</td><td>6</td><td>4</td><td>+1</td></tr><tr><td>Heavy-Duty [Hd]</td><td>12</td><td>5</td><td>+2</td></tr></tbody></table>"
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!journal.pages!523965b50a596183.4a255b483bbc480d",
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "category": null
+    },
+    {
+      "_id": "5d99cb97965ef4d0",
+      "name": "Ranged weapon upgrades",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<h2>Ranged weapon upgrades</h2><table><thead><tr><th>Upgrade</th><th>Effect</th><th>Spec</th><th>Cost</th></tr></thead><tbody><tr><td>Anti-Vehicle</td><td>↑1 Step versus vehicles or fortifications (including cover).</td><td>M</td><td>↑1</td></tr><tr><td>Archaic</td><td>The weapon is unhackable, untraceable, and can&#x27;t be upgraded. Can only fire standard projectiles.</td><td>—</td><td>±0</td></tr><tr><td>Automatic</td><td>Capable of full-auto fire.</td><td>C</td><td>±0</td></tr><tr><td>Bladed</td><td>Affixed with a knife, sword, or axe. Allows the weapon to be used in close combat. The melee weapon must be purchased separately.</td><td>N/A</td><td>±0</td></tr><tr><td>Discreet</td><td>The weapon is considered one size smaller for concealment.</td><td>C</td><td>±0</td></tr><tr><td>Dual Purpose</td><td>The weapon can hold two different types of projectiles.</td><td>C</td><td>±0</td></tr><tr><td>Durable</td><td>Ignore the first weapon jam in a session.</td><td>C</td><td>±0</td></tr><tr><td>Glu-Grip™</td><td>Disarm requires an extra success – that is, two successes for a one-handed weapon and three successes for a two-handed weapon.</td><td>C</td><td>±0</td></tr><tr><td>High-Capacity</td><td>↑1 Step to ammo.</td><td>C</td><td>↑1</td></tr><tr><td>Lengthened</td><td>+1 Range level (e.g. from medium to long).</td><td>C</td><td>±0</td></tr><tr><td>Night Sight</td><td>Ignore the effects of darkness.</td><td>C</td><td>±0</td></tr><tr><td>Quick</td><td>+1 to initiative.</td><td>C</td><td>±0</td></tr><tr><td>Sawed-Off</td><td>Damage from extra successes is always applied to multiple targets unless the initial target is at engaged range.</td><td>N/A</td><td>±0</td></tr><tr><td>Secured</td><td>The weapon&#x27;s SSP is increased by +2.</td><td>M</td><td>±0</td></tr><tr><td>Silenced</td><td>The weapon can be fired while using STEALTH without penalty.</td><td>C</td><td>±0</td></tr><tr><td>Single Shot</td><td>↑1 Step accuracy, one-shot.</td><td>C</td><td>±0</td></tr><tr><td>Tactical</td><td>+1 upgrade (adding Tactical does not take an upgrade slot).</td><td>M</td><td>↑1</td></tr><tr><td>Triple Threat</td><td>The weapon can hold three different types of projectiles.</td><td>M</td><td>↑2</td></tr><tr><td>Vehicle Mounted</td><td>See Vehicle-Mounted below.</td><td>C</td><td>↑1</td></tr><tr><td>Versatile</td><td>Allows the use of Versatile projectiles.</td><td>R</td><td>↑3</td></tr></tbody></table><p><strong>Vehicle-mounted:</strong> all Standard and Heavy modern ranged weapons as well as Harpoon Guns and Heavy Xbows can be vehicle-mounted. Vehicle-mounted Harpoon Guns and Heavy Xbows can also be equipped with a winch (cost D8), allowing the projectile to be retrieved via a tether; an additional success on an attack can be spent to skewer the target, allowing it to be retrieved with the projectile. Large, Huge, and Heavy-Duty vehicles and drones equipped with vehicle-mounted Launchers can use Bulk Explosives as ammunition – including Low-yield Nukes.</p>"
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!journal.pages!523965b50a596183.5d99cb97965ef4d0",
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "category": null
+    },
+    {
+      "_id": "6c8108f406d65bf3",
+      "name": "Projectile types",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<h2>Projectile types</h2><table><thead><tr><th>Type</th><th>Effect</th><th>CT</th><th>Spec</th><th>Cost</th><th>Reload</th></tr></thead><tbody><tr><td>Antipersonnel</td><td>Piercing, automatic critical injury on a successful attack.</td><td>±0</td><td>M</td><td>↑1</td><td>D8</td></tr><tr><td>Armor-Piercing</td><td>Piercing, armor rating of the target is stepped down ↓1 Step, -1 to damage if the target has no armor.</td><td>±0</td><td>C</td><td>±0</td><td>D6</td></tr><tr><td>EMP</td><td>Damage to Firewall or SSP.</td><td>+1</td><td>M</td><td>↑1</td><td>D8</td></tr><tr><td>Explosive</td><td>Hazard damage (Explosion).</td><td>-1</td><td>C</td><td>±0</td><td>D6</td></tr><tr><td>Flechette</td><td>Slashing</td><td>±0</td><td>C</td><td>±0</td><td>D6</td></tr><tr><td>Force</td><td>Blunt</td><td>±0</td><td>C</td><td>±0</td><td>D6</td></tr><tr><td>Hotspot</td><td>Blunt (-1 damage), extends hacking range up to range of the weapon.</td><td>+2</td><td>C</td><td>↑1</td><td>D8</td></tr><tr><td>Incendiary</td><td>Hazard damage (Fire).</td><td>-1</td><td>C</td><td>±0</td><td>D6</td></tr><tr><td>Non-Lethal Foam</td><td>Blunt (-1 damage), no CT, if successful target is grappled (foam strength D8, ↑1 Step per round as the foam hardens).</td><td>—</td><td>C</td><td>±0</td><td>D6</td></tr><tr><td>Rad Rounds*</td><td>Radioactive, extra successes on your attack can be used to inflict radiation (RP) damage.</td><td>-1</td><td>R</td><td>↑2</td><td>D10</td></tr><tr><td>Ramjet</td><td>+1 range level (e.g. from medium to long).</td><td>-1</td><td>C</td><td>↑1</td><td>D8</td></tr><tr><td>SMART™</td><td>Piercing (+1 damage). SMART™ bullets ignore cover, and are hackable. SMART™ rounds can be Secured (add upgrade cost per reload) but are then considered Rare.</td><td>±0</td><td>M</td><td>↑3</td><td>D10</td></tr><tr><td>Standard</td><td>Piercing</td><td>±0</td><td>C</td><td>±0</td><td>D6</td></tr><tr><td>Stun</td><td>Stress damage, roll Crit on mental trauma.</td><td>+1</td><td>C</td><td>±0</td><td>D6</td></tr><tr><td>Syringe</td><td>Piercing, can be loaded with drugs or toxins. A successful attack deals 1 damage, but administers the drug or toxin.</td><td>±0</td><td>C</td><td>↑1</td><td>D8</td></tr><tr><td>Versatile</td><td>The weapon must have Versatile upgrade. Allows choice of any ±0 cost projectile type prior to each shot, burst, or full-auto attack.</td><td>—</td><td>R</td><td>↑3</td><td>D12</td></tr><tr><td>Arrows</td><td>For use with Bows.</td><td>±0</td><td>C</td><td>±0</td><td>D6</td></tr><tr><td>Bolts</td><td>For use with Crossbows or Heavy Xbows.</td><td>±0</td><td>C</td><td>±0</td><td>D6</td></tr><tr><td>Darts</td><td>For use with Blowpipes.</td><td>±0</td><td>C</td><td>±0</td><td>D6</td></tr><tr><td>Harpoons</td><td>For use with Harpoon Guns.</td><td>±0</td><td>C</td><td>±0</td><td>D6</td></tr></tbody></table><p>*Carrying a weapon loaded with Rad Rounds gives you 1 RP per shift unless you are wearing Lead Lined armor.</p>"
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!journal.pages!523965b50a596183.6c8108f406d65bf3",
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "category": null
+    },
+    {
+      "_id": "ef37ffb384c40de8",
+      "name": "Melee weapon upgrades",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<h2>Melee weapon upgrades</h2><table><thead><tr><th>Upgrade</th><th>Effect</th><th>Spec</th><th>Cost</th></tr></thead><tbody><tr><td>Chainsaw</td><td>Slashing weapons only, +1 to damage, weapon is no longer considered Silenced.</td><td>C</td><td>±0</td></tr><tr><td>Collapsible</td><td>-1 size when calculating Carrying Capacity.</td><td>C</td><td>±0</td></tr><tr><td>Combination</td><td>Combine two weapons into one, taking the best qualities from each weapon (must purchase both weapons).</td><td>C</td><td>↑1</td></tr><tr><td>EM Pulse</td><td>Blunt only, damage to Firewall/SSP, roll Crit on mental trauma.</td><td>M</td><td>↑2</td></tr><tr><td>Extendable</td><td>+1 range level, weapon is considered Long when extended.</td><td>C</td><td>±0</td></tr><tr><td>Glu-Grip™</td><td>Disarm requires an extra success – that is, two successes for a one-handed weapon and three successes for a two-handed weapon.</td><td>C</td><td>±0</td></tr><tr><td>Monomolecular</td><td>Slashing weapons only, automatic Crit on a successful attack (each extra success adds a +1 to the critical injury roll), weapon is now hackable.</td><td>R</td><td>↑3</td></tr><tr><td>Oversized</td><td>+1 size and +1 damage.</td><td>C</td><td>±0</td></tr><tr><td>Silenced</td><td>The weapon can be used with STEALTH without penalty. (Free for all melee weapons.)</td><td>—</td><td>—</td></tr><tr><td>Stun</td><td>Blunt only, stress damage, roll Crit on mental trauma.</td><td>C</td><td>±0</td></tr><tr><td>Thermal</td><td>Hazard damage (Fire).</td><td>C</td><td>±0</td></tr><tr><td>Vibro</td><td>Armor rating of the target is effectively reduced by 2, but the damage is reduced by 1 if target has no armor.</td><td>C</td><td>±0</td></tr></tbody></table>"
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!journal.pages!523965b50a596183.ef37ffb384c40de8",
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "category": null
+    },
+    {
+      "_id": "0824f8ba484e4728",
+      "name": "Armor upgrades",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<h2>Armor &amp; shield upgrades</h2><table><thead><tr><th>Upgrade</th><th>Effect</th><th>Spec</th><th>Cost</th></tr></thead><tbody><tr><td>Ablative</td><td>Reduces damage from the first hit by 3.</td><td>C</td><td>±0</td></tr><tr><td>Deflecting</td><td>↑2 Step AR versus slashing.</td><td>C</td><td>±0</td></tr><tr><td>High-Density</td><td>↑1 Step AR.</td><td>C</td><td>±0</td></tr><tr><td>Jarring</td><td>↑2 Step AR versus blunt weapons. In close combat &quot;absorbed&quot; damage is reflected back on the attacker.</td><td>C</td><td>±0</td></tr><tr><td>Lead-Lined</td><td>Armor only. Lowers the radiation level ↓1 Step.</td><td>M</td><td>↑1</td></tr><tr><td>Reinforced</td><td>↑2 Step AR versus piercing.</td><td>C</td><td>±0</td></tr><tr><td>Shielded</td><td>Armor only. +2 Firewall while wearing armor.</td><td>M</td><td>↑1</td></tr></tbody></table>"
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!journal.pages!523965b50a596183.0824f8ba484e4728",
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "category": null
+    },
+    {
+      "_id": "1ea67be434859f33",
+      "name": "Drone upgrades",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<h2>Drone mode of conveyance</h2><table><thead><tr><th>Mode</th><th>Speed adjust</th><th>Effect</th></tr></thead><tbody><tr><td>Flight/Hover</td><td>—</td><td>Standard mode, drone can fly and hover.</td></tr><tr><td>Walker (2 or more legs)</td><td>1/2</td><td>↑1 Step versus terrain penalties.</td></tr><tr><td>Wheels/Treads (1 or more)</td><td>1/2</td><td>Use chase and travel rules when applicable.</td></tr></tbody></table><h2>Drone adjustments by size</h2><table><thead><tr><th>Size</th><th>Upgrades</th><th>SSP</th><th>Hull</th><th>Range</th><th>AR</th><th>Cost</th></tr></thead><tbody><tr><td>Ultralite</td><td>2</td><td>±0</td><td>-1</td><td>+1</td><td>↓1</td><td>±0</td></tr><tr><td>Small</td><td>2</td><td>±0</td><td>±0</td><td>±0</td><td>±0</td><td>±0</td></tr><tr><td>Standard</td><td>3</td><td>±0</td><td>±0</td><td>±0</td><td>±0</td><td>±0</td></tr><tr><td>Large</td><td>5</td><td>+1</td><td>+1</td><td>±0</td><td>↑1</td><td>↑1</td></tr><tr><td>Huge</td><td>7</td><td>+2</td><td>+2</td><td>-1</td><td>↑1</td><td>↑2</td></tr></tbody></table><h2>Drone upgrades</h2><table><thead><tr><th>Upgrade</th><th>Effect</th><th>Spec</th><th>Cost</th></tr></thead><tbody><tr><td>Advanced AI</td><td>+1 to range level, the drone has all attributes at D8 and three additional skills that supply a ↑1 Step.</td><td>M</td><td>↑2</td></tr><tr><td>Fast Charging</td><td>The drone can recharge in one stretch rather than a shift.</td><td>C</td><td>±0</td></tr><tr><td>Hardwired</td><td>Ability to add a number of cybernetics equal to the drone&#x27;s upgrades.</td><td>R</td><td>↑3</td></tr><tr><td>Quick</td><td>+4 speed, -1 to range level (minimum of close).</td><td>C</td><td>±0</td></tr><tr><td>Semi-Autonomous</td><td>No range restrictions, has attributes and skills as a Fabricant. Not intelligent: must still be commanded, but can be given a series of tasks or a broad directive.</td><td>R</td><td>↑4</td></tr><tr><td>Shielded</td><td>The drone&#x27;s SSP is increased by +2.</td><td>M</td><td>↑1</td></tr><tr><td>Sturdy</td><td>+1 hull.</td><td>C</td><td>±0</td></tr><tr><td>Submersible</td><td>The drone can travel underwater. -4 speed on land.</td><td>M</td><td>↑1</td></tr><tr><td>Swarm</td><td>A collection of micro drones, 5 per hull point. The swarm serves as &quot;armor&quot; using the drone&#x27;s AR; each successful hit reduces hull by 1 regardless of damage. Attacking the swarm directly incurs a ↓1 Step.</td><td>M</td><td>↑2</td></tr><tr><td>Weaponized</td><td>Built-in light or standard weapon (purchased separately). Large or Huge drones use the vehicle-mounted rules. To hack a drone-mounted weapon you must hack the drone.</td><td>C</td><td>↑1</td></tr><tr><td>Ablative (armor)</td><td>Reduces damage from the first hit by 3.</td><td>C</td><td>±0</td></tr><tr><td>Deflecting (armor)</td><td>↑2 Step armor rating versus Slashing.</td><td>C</td><td>±0</td></tr><tr><td>Reinforced (armor)</td><td>↑2 Step armor rating versus Piercing.</td><td>C</td><td>±0</td></tr><tr><td>High-Density (armor)</td><td>↑1 Step armor rating.</td><td>C</td><td>±0</td></tr></tbody></table>"
+      },
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!journal.pages!523965b50a596183.1ea67be434859f33",
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "category": null
+    },
+    {
+      "_id": "1faf46229c17e89e",
+      "name": "Vehicle upgrades & trailers",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<h2>Vehicle upgrades</h2><table><thead><tr><th>Upgrade</th><th>Effect</th><th>Spec</th><th>Cost</th></tr></thead><tbody><tr><td>Amphibious</td><td>Vehicle can travel on the water as well as on land. Water speed same as off-road.</td><td>C</td><td>±0</td></tr><tr><td>AWD/Treads</td><td>↑1 Step versus terrain penalties, +2 off-road speed.</td><td>C</td><td>±0</td></tr><tr><td>Extended</td><td>Midsize or heavy-duty vehicles only, +3 to occupancy.</td><td>C</td><td>±0</td></tr><tr><td>Fuel-Efficient</td><td>The vehicle only needs to recharge for a shift every other day.</td><td>C</td><td>±0</td></tr><tr><td>Hover</td><td>↑1 Step versus terrain penalties. Automatically makes the vehicle Amphibious. Replaces the vehicle&#x27;s standard mode of conveyance.</td><td>M</td><td>↑1</td></tr><tr><td>Improved Handling</td><td>↑1 Step to maneuver.</td><td>C</td><td>±0</td></tr><tr><td>Secured</td><td>+2 to vehicle&#x27;s SSP.</td><td>M</td><td>↑1</td></tr><tr><td>Stealth</td><td>A camouflage field makes the vehicle very difficult to detect, ↓3 Step to OBSERVE when stationary, ↓1 Step when moving.</td><td>M</td><td>↑1</td></tr><tr><td>Sturdy</td><td>+1 hull.</td><td>C</td><td>±0</td></tr><tr><td>Submersible</td><td>The vehicle can travel underwater. ↓1 maneuver when submerged.</td><td>M</td><td>↑1</td></tr><tr><td>Towing Package</td><td>Equipped with the ability to tow a trailer.</td><td>C</td><td>±0</td></tr><tr><td>Turbocharged</td><td>+2 speed.</td><td>C</td><td>±0</td></tr><tr><td>VTOL Flight</td><td>Vertical takeoff and landing. When flying, ↑1 Maneuver and speed x2.</td><td>M</td><td>↑2</td></tr><tr><td>Walker</td><td>↑2 Step versus terrain penalties, -2 on-road speed. Replaces the vehicle&#x27;s standard mode of conveyance.</td><td>C</td><td>±0</td></tr><tr><td>Weaponized</td><td>Use the Vehicle Mounted weapon rules.</td><td>—</td><td>↑1</td></tr><tr><td>Ablative (armor)</td><td>Reduces damage from the first hit by 3.</td><td>C</td><td>±0</td></tr><tr><td>Deflecting (armor)</td><td>↑2 Step to armor rating versus Slashing.</td><td>C</td><td>±0</td></tr><tr><td>Reinforced (armor)</td><td>↑2 Step to armor rating versus Piercing.</td><td>C</td><td>±0</td></tr><tr><td>High-Density (armor)</td><td>↑1 Step to armor rating.</td><td>C</td><td>±0</td></tr></tbody></table><p>Vehicle armor modifications require the vehicle to have an AR. Extended can be added to a Byke, Motocyke, or Scooter as a sidecar or cart with +1 Occupancy, -1 Maneuver. Carrying Capacity (CC) and occupancy (OCC) can be exchanged at a rate of 2:1.</p><h2>Trailer adjustments</h2><table><thead><tr><th>Type</th><th>Maneuver</th><th>Speed</th><th>Fuel</th><th>Hull</th><th>AR</th><th>CC</th><th>Upgrades</th><th>Spec</th><th>Cost</th></tr></thead><tbody><tr><td>Compact</td><td>±0</td><td>-1</td><td>±0</td><td>4</td><td>D6</td><td>8</td><td>2</td><td>C</td><td>D8</td></tr><tr><td>Midsize</td><td>±0</td><td>-2</td><td>↓1</td><td>6</td><td>D8</td><td>16</td><td>3</td><td>C</td><td>D10</td></tr><tr><td>Heavy-Duty</td><td>↓1</td><td>-4</td><td>↓1</td><td>9</td><td>D10</td><td>48</td><td>4</td><td>C</td><td>D12</td></tr><tr><td>Freight</td><td>↓2</td><td>-4</td><td>↓2</td><td>12</td><td>D12</td><td>96</td><td>6</td><td>C</td><td>D12+</td></tr></tbody></table>"
+      },
+      "sort": 700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!journal.pages!523965b50a596183.1faf46229c17e89e",
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "category": null
+    }
+  ],
+  "folder": null,
+  "sort": 1,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!journal!523965b50a596183",
+  "categories": []
+}

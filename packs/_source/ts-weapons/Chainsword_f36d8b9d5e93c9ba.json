@@ -1,0 +1,50 @@
+{
+  "_id": "f36d8b9d5e93c9ba",
+  "name": "Chainsword",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "category": "melee",
+    "type": "Sword",
+    "skill": "melee",
+    "damage": 4,
+    "critThreshold": 3,
+    "accuracy": 10,
+    "accuracyMax": 10,
+    "ammo": 0,
+    "reloads": {
+      "value": 0,
+      "max": 0
+    },
+    "projectile": "",
+    "range": "Short",
+    "size": "standard",
+    "grip": "1-2H",
+    "spec": "street",
+    "upgrades": "Chainsaw, Vibro",
+    "features": "Slashing",
+    "equipped": true,
+    "description": "<p class=\"ts-stats\"><strong>Damage:</strong> 4/3 · <strong>CT:</strong> 3 · <strong>ACC/REL:</strong> D10 · <strong>Range:</strong> Short · <strong>Size:</strong> Standard · <strong>Grip:</strong> 1-2H · <strong>Spec:</strong> S · <strong>Cost:</strong> D6</p><p class=\"ts-stats\"><strong>Features:</strong> Slashing</p><p class=\"ts-stats\"><strong>Upgrades:</strong> Chainsaw, Vibro</p><p>When you want to trade the stealth of a sword for sheer destructive cutting power. Favored weapon of freebooters and wasteland pirates. Manufacturer: N/A.</p><p class=\"ts-ref\"><em>Terminal State, p. 92, 96</em></p>"
+  },
+  "effects": [],
+  "folder": "d4081adc9346a858",
+  "sort": 4,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D6",
+      "weight": "Standard"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!f36d8b9d5e93c9ba"
+}

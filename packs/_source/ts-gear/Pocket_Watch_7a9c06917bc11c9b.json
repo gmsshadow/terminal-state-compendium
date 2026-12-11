@@ -1,0 +1,37 @@
+{
+  "_id": "7a9c06917bc11c9b",
+  "name": "Pocket Watch",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "effects": "+1 Rep",
+    "spec": "consumer",
+    "weight": 0.25,
+    "quantity": 1,
+    "accuracy": 0,
+    "accuracyMax": 0,
+    "skill": "",
+    "equipped": true,
+    "description": "<p class=\"ts-stats\"><strong>Effect:</strong> +1 Rep · <strong>Weight:</strong> 1/4 · <strong>Cost:</strong> D8</p><p>Often carried as a personal keepsake or status symbol (+1 Rep), a pocket watch operates regardless of hacked or jammed signals.</p><p class=\"ts-ref\"><em>Terminal State, p. 112</em></p>"
+  },
+  "effects": [],
+  "folder": "7e2eb24a217ac187",
+  "sort": 16,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!7a9c06917bc11c9b"
+}

@@ -1,0 +1,20 @@
+{
+  "_id": "62402ba754c933b7",
+  "name": "Fabricant Physical Component Failures",
+  "type": "Item",
+  "folder": null,
+  "sorting": "a",
+  "sort": 6,
+  "color": null,
+  "description": "",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!folders!62402ba754c933b7"
+}

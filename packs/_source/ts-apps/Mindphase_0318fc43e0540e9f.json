@@ -1,0 +1,35 @@
+{
+  "_id": "0318fc43e0540e9f",
+  "name": "Mindphase",
+  "type": "app",
+  "img": "icons/svg/lightning.svg",
+  "system": {
+    "bpl": 3,
+    "type": "Puppeteer",
+    "range": "Long",
+    "rt": "Stretch",
+    "lt": "Hackathon",
+    "skill": "datamine",
+    "description": "<p class=\"ts-stats\"><strong>Type:</strong> Puppeteer · <strong>BPL:</strong> 3 · <strong>Range:</strong> Long · <strong>RT:</strong> Stretch · <strong>LT:</strong> Hackathon · <strong>Cost:</strong> D12</p><p><em>Read – and influence – the emotional state of the target. Requires a Hackathon.</em></p><p>You can access the senses of another person for several minutes, seeing, hearing, and even feeling what they are experiencing. You can also reverse the effects of this app to send false sensory experiences to another person. By sending pain and suffering, you can inflict stress equal to the power level. When spoofing, the range of the hack can be increased by spending additional successes.</p><p class=\"ts-ref\"><em>Terminal State, p. 125-131</em></p>"
+  },
+  "effects": [],
+  "folder": "8bf31bdde77e42e1",
+  "sort": 13,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D12"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!0318fc43e0540e9f"
+}

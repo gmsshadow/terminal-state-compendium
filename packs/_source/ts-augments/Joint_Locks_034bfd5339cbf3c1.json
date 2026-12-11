@@ -1,0 +1,36 @@
+{
+  "_id": "034bfd5339cbf3c1",
+  "name": "Joint Locks",
+  "type": "augment",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+    "kind": "cybernetic",
+    "spec": "consumer",
+    "location": "arm",
+    "effects": "↑1 Step to grapple and FORCE for lift/carry.",
+    "load": 1,
+    "shutdown": false,
+    "description": "<p class=\"ts-stats\"><strong>Location:</strong> A*/L* · <strong>Spec:</strong> C · <strong>Cost:</strong> D8</p><p><em>↑1 Step to grapple and FORCE for lift/carry.</em></p><p>The joints in your arms, shoulders, and knees have been replaced with lockable servo units, enabling you to carry extremely heavy objects for short distances and grapple people in combat very effectively. You get a ↑1 Step to FORCE when an opponent tries to break free from your grappling hold and for heavy lifting.</p><p class=\"ts-ref\"><em>Terminal State, p. 77-80</em></p>"
+  },
+  "effects": [],
+  "folder": "ee132e2bbce8c35a",
+  "sort": 16,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8",
+      "location": "A*/L*"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!034bfd5339cbf3c1"
+}

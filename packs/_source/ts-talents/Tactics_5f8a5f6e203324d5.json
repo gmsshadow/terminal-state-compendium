@@ -1,0 +1,28 @@
+{
+  "_id": "5f8a5f6e203324d5",
+  "name": "Tactics",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "kind": "concept",
+    "boost": "",
+    "concept": "tank",
+    "description": "<p>You are trained in close combat techniques, or you&#x27;re simply a natural. Either way, as a TANK, you are a chess master of martial skills, able to anticipate your opponent&#x27;s every move, always one step ahead.</p><p><strong>Concept:</strong> Tank. PCs start with one of the three abilities below; the others can be bought with AP. Concept abilities can't be Boosted.</p><ul><li><strong>Plan of Attack:</strong> Your combat expertise guides your every movement. You have a ↑1 Step on all MELEE and FORCE (unarmed and grapple) rolls and once per combat scene you may swap initiative with another participant (friend or foe).</li><li><strong>Chain of Command:</strong> You have a ↑1 Step to PERSUADE or STREET when using it to command, inspire, or taunt others.</li><li><strong>Combat Reflexes:</strong> By spending one Style, you can evade an incoming attack, taking no damage. You can choose to activate this talent after a successful attack roll, but before you roll any cover or armor dice.</li></ul><p class=\"ts-ref\"><em>Terminal State, p. 66-67</em></p>"
+  },
+  "effects": [],
+  "folder": "478bb97324f3c818",
+  "sort": 8,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!5f8a5f6e203324d5"
+}

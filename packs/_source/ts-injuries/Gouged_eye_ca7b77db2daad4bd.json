@@ -1,0 +1,32 @@
+{
+  "_id": "ca7b77db2daad4bd",
+  "name": "Gouged eye",
+  "type": "injury",
+  "img": "icons/svg/blood.svg",
+  "system": {
+    "kind": "physical",
+    "location": "head",
+    "lethal": true,
+    "timeLimit": "shift",
+    "effect": "↓1 Step to SHOOT and OBSERVE",
+    "healing": "",
+    "permanent": true,
+    "description": "<p class=\"ts-stats\"><strong>D10:</strong> P 4-6, S 5-6 · <strong>Fatal:</strong> Yes · <strong>Time limit:</strong> Shift · <strong>Recovery:</strong> Permanent</p><p>↓1 Step to SHOOT and OBSERVE</p><p><strong>Time limit:</strong> a lethal injury needs an ENDURE roll each time the limit passes, or you die. A successful HEAL roll (taking the same time) raises the time limit one category; a treated shift-limit injury is no longer lethal.</p><p class=\"ts-ref\"><em>Terminal State, p. 246-248</em></p>"
+  },
+  "effects": [],
+  "folder": "a808274f6d46ff5a",
+  "sort": 5,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!ca7b77db2daad4bd"
+}

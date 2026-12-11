@@ -1,0 +1,36 @@
+{
+  "_id": "10adf57391c2dffa",
+  "name": "Hive Mind Neuralnet",
+  "type": "augment",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+    "kind": "cybernetic",
+    "spec": "military",
+    "location": "head",
+    "effects": "↑1 Step to any skill possessed by another member of your crew.",
+    "load": 1,
+    "shutdown": false,
+    "description": "<p class=\"ts-stats\"><strong>Location:</strong> H · <strong>Spec:</strong> M · <strong>Cost:</strong> D10</p><p><em>↑1 Step to any skill possessed by another member of your crew.</em></p><p>Everyone is connected. Your mental circuitry has been altered to allow you to utilize that fact to its full potential. You can access the skills of any member of your crew as if they were offering you assistance (↑1 Step to the skill) without actually requiring their aid. Alternatively, roll a DATA check and if successful you receive a ↑1 Step to any skill (assumed to be accessed from an innocent bystander). Using a HIVE MIND in this manner automatically increases the Surveillance level. Don't double dip that chip: when HIVE MIND is used to access a skill from a crew member, you can't receive assistance on that skill check from that same person. Instead, they can use their actions as they wish, rather than having to expend them to provide aid.</p><p class=\"ts-ref\"><em>Terminal State, p. 77-80</em></p>"
+  },
+  "effects": [],
+  "folder": "ee132e2bbce8c35a",
+  "sort": 13,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D10",
+      "location": "H"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!10adf57391c2dffa"
+}

@@ -1,0 +1,37 @@
+{
+  "_id": "27263e5f16be30d2",
+  "name": "Instafix-Go",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "effects": "↑1 Step to FIX",
+    "spec": "consumer",
+    "weight": 0.25,
+    "quantity": 1,
+    "accuracy": 0,
+    "accuracyMax": 0,
+    "skill": "fix",
+    "equipped": true,
+    "description": "<p class=\"ts-stats\"><strong>Effect:</strong> ↑1 Step to FIX · <strong>Weight:</strong> 1/4 · <strong>Cost:</strong> D8</p><p>Instafix-infused projectiles. Requires a Light or Standard firearm.</p><p class=\"ts-ref\"><em>Terminal State, p. 116</em></p>"
+  },
+  "effects": [],
+  "folder": "679211106a832dc3",
+  "sort": 4,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!27263e5f16be30d2"
+}

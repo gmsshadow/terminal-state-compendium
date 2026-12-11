@@ -1,0 +1,36 @@
+{
+  "_id": "b957fab5461d40f7",
+  "name": "Muscle Memory Suite",
+  "type": "augment",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+    "kind": "cybernetic",
+    "spec": "military",
+    "location": "arm",
+    "effects": "Push any FORCE (including hand-to-hand attacks) or AGILITY roll twice rather than once.",
+    "load": 1,
+    "shutdown": false,
+    "description": "<p class=\"ts-stats\"><strong>Location:</strong> A*/T · <strong>Spec:</strong> M · <strong>Cost:</strong> D10</p><p><em>Push any FORCE (including hand-to-hand attacks) or AGILITY roll twice rather than once.</em></p><p>You can push your roll twice rather than once when taking any FORCE (including hand-to-hand attacks) or AGILITY actions. Player must choose the action type when acquiring the augment. Biomorphic option, COST: D12.</p><p class=\"ts-ref\"><em>Terminal State, p. 77-80</em></p>"
+  },
+  "effects": [],
+  "folder": "ee132e2bbce8c35a",
+  "sort": 18,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D10",
+      "location": "A*/T"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!b957fab5461d40f7"
+}

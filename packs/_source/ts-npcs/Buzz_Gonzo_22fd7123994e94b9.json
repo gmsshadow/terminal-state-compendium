@@ -1,0 +1,122 @@
+{
+  "_id": "22fd7123994e94b9",
+  "name": "Buzz Gonzo",
+  "type": "npc",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "attributes": {
+      "body": {
+        "max": 10
+      },
+      "flex": {
+        "max": 10
+      },
+      "tech": {
+        "max": 10
+      },
+      "cool": {
+        "max": 12
+      }
+    },
+    "skills": {
+      "endure": {
+        "value": 0
+      },
+      "force": {
+        "value": 0
+      },
+      "melee": {
+        "value": 0
+      },
+      "agility": {
+        "value": 10
+      },
+      "shoot": {
+        "value": 0
+      },
+      "stealth": {
+        "value": 0
+      },
+      "datamine": {
+        "value": 0
+      },
+      "fix": {
+        "value": 0
+      },
+      "heal": {
+        "value": 0
+      },
+      "observe": {
+        "value": 10
+      },
+      "persuade": {
+        "value": 12
+      },
+      "street": {
+        "value": 10
+      },
+      "drive": {
+        "value": 0
+      }
+    },
+    "health": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "resolve": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "firewall": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "conditions": {
+      "wounded": false,
+      "fatigued": false,
+      "confused": false,
+      "unnerved": false
+    },
+    "initiativeBonus": 0,
+    "role": "NEO / CORP / FACADE",
+    "armor": 10,
+    "minor": false,
+    "description": "<p class=\"ts-stats\"><strong>Type:</strong> NEO / CORP / FACADE · <strong>Talents:</strong> Fame, Seductive, Unflappable · <strong>Augments:</strong> Beautification, Pheromones, Vocal Amplifier · <strong>Rep / Cred / Lifestyle:</strong> D12 / D12 / D12</p><p>As the face of Commedia, Buzz Gonzo is the crown prince of spectacle. An in-your-face, hypercharismatic host whose smooth voice and wry smile saturate every sector’s SAVR feeds. His shows dominate the collective attention. But the real Buzz is unknown to his fans. In reality he is another illegal Neo, grown from Lexicon Brubaker’s genome and sculpted into a media powerhouse. Buzz is one of her boldest placements: at the center of the Hub’s dopamine economy, shaping public opinion and social currents by simply existing on-screen. His charm is engineered. His instincts preternatural. He is the perfect weaponized entertainer.</p><p class=\"ts-ref\"><em>Terminal State, p. 260-266</em></p>",
+    "notes": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "35a72f79542e85f1",
+  "sort": 2,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!actors!22fd7123994e94b9",
+  "prototypeToken": {
+    "name": "Buzz Gonzo",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "resolve"
+    }
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "_id": "04cea1c54afea412",
+  "name": "Dolly Mae Draper",
+  "type": "npc",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "attributes": {
+      "body": {
+        "max": 8
+      },
+      "flex": {
+        "max": 10
+      },
+      "tech": {
+        "max": 12
+      },
+      "cool": {
+        "max": 10
+      }
+    },
+    "skills": {
+      "endure": {
+        "value": 0
+      },
+      "force": {
+        "value": 0
+      },
+      "melee": {
+        "value": 0
+      },
+      "agility": {
+        "value": 0
+      },
+      "shoot": {
+        "value": 12
+      },
+      "stealth": {
+        "value": 0
+      },
+      "datamine": {
+        "value": 10
+      },
+      "fix": {
+        "value": 12
+      },
+      "heal": {
+        "value": 0
+      },
+      "observe": {
+        "value": 0
+      },
+      "persuade": {
+        "value": 10
+      },
+      "street": {
+        "value": 0
+      },
+      "drive": {
+        "value": 0
+      }
+    },
+    "health": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "resolve": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "firewall": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "conditions": {
+      "wounded": false,
+      "fatigued": false,
+      "confused": false,
+      "unnerved": false
+    },
+    "initiativeBonus": 0,
+    "role": "HUMAN / CORP / GUNSMITH",
+    "armor": 10,
+    "minor": false,
+    "description": "<p class=\"ts-stats\"><strong>Type:</strong> HUMAN / CORP / GUNSMITH · <strong>Talents:</strong> Calculated Shot, Focus, Haggle · <strong>Augments:</strong> Intelligence Boost, Targeting Eye · <strong>Rep / Cred / Lifestyle:</strong> D10 / D12 / D12</p><p>The iron-willed queen of Artemis Arms, the weapons manufacturer responsible for nearly half the world's street hardware, Dolly Mae “Dee Dee” Draper built her empire the old-fashioned way: in a converted scrapyard workshop, elbow-deep in carbon dust, hand-machining barrels, all while sweettalking clients into buying upgrades they didn’t know they needed. Behind the sales pitch, Dee Dee is a genius-level metallurgist and ballistic engineer. She can improvise a working railgun out of scrap if you give her ten minutes and something to chew on. She also has the connections to make problems disappear — or reappear at high velocity.</p><p class=\"ts-ref\"><em>Terminal State, p. 260-266</em></p>",
+    "notes": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "35a72f79542e85f1",
+  "sort": 3,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!actors!04cea1c54afea412",
+  "prototypeToken": {
+    "name": "Dolly Mae Draper",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "resolve"
+    }
+  }
+}

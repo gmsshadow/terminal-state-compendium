@@ -1,0 +1,65 @@
+{
+  "_id": "31345c522dfca6b6",
+  "name": "Semi/Freighter",
+  "type": "vehicle",
+  "img": "icons/svg/wingfoot.svg",
+  "system": {
+    "kind": "vehicle",
+    "type": "Semi/Freighter",
+    "maneuverability": 6,
+    "hull": {
+      "value": 6,
+      "max": 6
+    },
+    "armor": 10,
+    "ssp": 4,
+    "speed": 8,
+    "range": "8/2",
+    "fuel": 6,
+    "size": "Heavy-Duty",
+    "cc": 12,
+    "cargo": "Occupancy 6",
+    "upgrades": "",
+    "wrecked": false,
+    "description": "<p class=\"ts-stats\"><strong>Speed (on/off-road):</strong> 8/2 · <strong>Occupancy:</strong> 6 · <strong>Spec:</strong> C · <strong>Cost:</strong> D10</p><p>When ramming with a Semi/Freighter the attack inflicts full hull damage rather than half.</p><p class=\"ts-ref\"><em>Terminal State, p. 104-106</em></p>"
+  },
+  "items": [],
+  "effects": [],
+  "folder": "8c9670581f35a945",
+  "sort": 6,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D10"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!actors!31345c522dfca6b6",
+  "prototypeToken": {
+    "name": "Semi/Freighter",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/wingfoot.svg"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "hull"
+    },
+    "bar2": {
+      "attribute": null
+    }
+  }
+}

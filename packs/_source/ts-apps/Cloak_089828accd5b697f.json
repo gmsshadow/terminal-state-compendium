@@ -1,0 +1,35 @@
+{
+  "_id": "089828accd5b697f",
+  "name": "Cloak",
+  "type": "app",
+  "img": "icons/svg/lightning.svg",
+  "system": {
+    "bpl": 1,
+    "type": "Decoder",
+    "range": "Self",
+    "rt": "Round",
+    "lt": "Exploit",
+    "skill": "datamine",
+    "description": "<p class=\"ts-stats\"><strong>Type:</strong> Decoder · <strong>BPL:</strong> 1 · <strong>Range:</strong> Self · <strong>RT:</strong> Round · <strong>LT:</strong> Exploit · <strong>Cost:</strong> D8</p><p><em>Conceal yourself. Can be used as an Exploit.</em></p><p>Hide yourself from TRACE, MONITOR, and other similar apps or surveillance systems. Your CLOAK makes you invisible to detection for its runtime.</p><p class=\"ts-ref\"><em>Terminal State, p. 125-131</em></p>"
+  },
+  "effects": [],
+  "folder": "c3874ca89476b5a0",
+  "sort": 2,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!089828accd5b697f"
+}

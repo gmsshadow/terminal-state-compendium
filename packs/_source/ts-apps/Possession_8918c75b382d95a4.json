@@ -1,0 +1,35 @@
+{
+  "_id": "8918c75b382d95a4",
+  "name": "Possession",
+  "type": "app",
+  "img": "icons/svg/lightning.svg",
+  "system": {
+    "bpl": 3,
+    "type": "Puppeteer",
+    "range": "Short",
+    "rt": "Varies",
+    "lt": "Hackathon",
+    "skill": "datamine",
+    "description": "<p class=\"ts-stats\"><strong>Type:</strong> Puppeteer · <strong>BPL:</strong> 3 · <strong>Range:</strong> Short · <strong>RT:</strong> Varies · <strong>LT:</strong> Hackathon · <strong>Cost:</strong> D12</p><p><em>Temporarily take control of someone&#x27;s body. Duration may vary. Requires a Hackathon.</em></p><p>You can take complete control of your victim’s actions. The victim must make a OBSERVE roll with a penalty equal to the power level. If the roll fails, the victim becomes a puppet without control of their own body. You remain in control for a number of rounds equal to the number of extra successes spent. However, if the victim is made to do something against their beliefs or best interests they may make another OBSERVE roll (with the same penalty) to break free from the POSSESSION.</p><p class=\"ts-ref\"><em>Terminal State, p. 125-131</em></p>"
+  },
+  "effects": [],
+  "folder": "8bf31bdde77e42e1",
+  "sort": 19,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D12"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!8918c75b382d95a4"
+}

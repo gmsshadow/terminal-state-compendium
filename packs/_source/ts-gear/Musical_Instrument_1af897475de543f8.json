@@ -1,0 +1,37 @@
+{
+  "_id": "1af897475de543f8",
+  "name": "Musical Instrument",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "effects": "↑1 PERSUADE",
+    "spec": "consumer",
+    "weight": 0.5,
+    "quantity": 1,
+    "accuracy": 0,
+    "accuracyMax": 0,
+    "skill": "",
+    "equipped": true,
+    "description": "<p class=\"ts-stats\"><strong>Effect:</strong> ↑1 PERSUADE · <strong>Weight:</strong> 1/2-2 · <strong>Cost:</strong> D8-D10</p><p>Gives a ↑1 Step to PERSUADE if used for entertainment purposes.</p><p class=\"ts-ref\"><em>Terminal State, p. 112</em></p>"
+  },
+  "effects": [],
+  "folder": "7e2eb24a217ac187",
+  "sort": 14,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8-D10"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!1af897475de543f8"
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "93f040269daef94c",
+  "name": "Cunning",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "kind": "professional",
+    "boost": "1 Style",
+    "concept": "",
+    "description": "<p class=\"ts-stats\"><strong>Profession:</strong> Private Eye · <strong>Summary:</strong> Use COOL instead of FLEX for STEALTH rolls.</p><p>You can use COOL rather than FLEX when performing STEALTH checks.</p><p class=\"ts-ref\"><em>Terminal State, p. 68-70</em></p>"
+  },
+  "effects": [],
+  "folder": "74312146319c123d",
+  "sort": 6,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "profession": "Private Eye"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!93f040269daef94c"
+}

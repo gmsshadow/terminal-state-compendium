@@ -1,0 +1,37 @@
+{
+  "_id": "76be907104dde423",
+  "name": "Corporate Swag Bag",
+  "type": "gear",
+  "img": "icons/svg/chest.svg",
+  "system": {
+    "effects": "",
+    "spec": "consumer",
+    "weight": 2.0,
+    "quantity": 1,
+    "accuracy": 0,
+    "accuracyMax": 0,
+    "skill": "",
+    "equipped": true,
+    "description": "<p class=\"ts-stats\"><strong>Weight:</strong> 2 · <strong>Cost:</strong> D10</p><p>A carefully curated selection of corporate products designed to promote brand loyalty. ↑1 Step to PERSUADE once per session.</p><ul><li>Klean® Water (1 bottle)</li><li>Quiet in a Can™ (1 aerosol can)</li><li>Aerotaxi Rental Chip (1 trip within the city limits, restrictions may apply)</li><li>Holovid Unit (with corporate sponsored ads)</li><li>Soygarettes (2 packs)</li></ul><p class=\"ts-ref\"><em>Terminal State, p. 113</em></p>"
+  },
+  "effects": [],
+  "folder": "5b5b5e6e1e07d475",
+  "sort": 1,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D10"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!76be907104dde423"
+}

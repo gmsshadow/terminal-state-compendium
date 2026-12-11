@@ -1,0 +1,302 @@
+{
+  "_id": "41cd731da106838d",
+  "name": "Vehicle Critical Damage",
+  "img": "icons/svg/d12-grey.svg",
+  "description": "<p>Terminal State table 12.7.1.</p>",
+  "results": [
+    {
+      "_id": "3a0fee01cd7eef88",
+      "type": "text",
+      "name": "Ricochet",
+      "img": "icons/svg/d20-black.svg",
+      "description": "<p>The attack bounces off the vehicle and hits another random target in the same zone, which suffers the damage that would have been inflicted on the vehicle.</p>",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!41cd731da106838d.3a0fee01cd7eef88"
+    },
+    {
+      "_id": "752cc37a958c0a38",
+      "type": "text",
+      "name": "Skid",
+      "img": "icons/svg/d20-black.svg",
+      "description": "<p>The driver must make an immediate DRIVE roll (no action required). Failure means they lose their next turn.</p>",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!41cd731da106838d.752cc37a958c0a38"
+    },
+    {
+      "_id": "460951d22a14f259",
+      "type": "text",
+      "name": "Shattered Windshield",
+      "img": "icons/svg/d20-black.svg",
+      "description": "<p>The windshield of the vehicle is shattered, reducing the maneuverability (and visibility) of the vehicle ↓1 Step.</p>",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!41cd731da106838d.460951d22a14f259"
+    },
+    {
+      "_id": "3549a8f9651d712d",
+      "type": "text",
+      "name": "Driver Hit",
+      "img": "icons/svg/d20-black.svg",
+      "description": "<p>The driver suffers the damage that would have been inflicted on the vehicle.</p>",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!41cd731da106838d.3549a8f9651d712d"
+    },
+    {
+      "_id": "f0ae45cb61d69eac",
+      "type": "text",
+      "name": "Passenger Hit",
+      "img": "icons/svg/d20-black.svg",
+      "description": "<p>A random passenger suffers the damage that would have been inflicted on the vehicle. Re-roll if no passengers.</p>",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!41cd731da106838d.f0ae45cb61d69eac"
+    },
+    {
+      "_id": "411f57a027cc112b",
+      "type": "text",
+      "name": "Wheel Blown",
+      "img": "icons/svg/d20-black.svg",
+      "description": "<p>A wheel or thruster is blown out, giving a ↓2 Step to all DRIVE rolls.</p>",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!41cd731da106838d.411f57a027cc112b"
+    },
+    {
+      "_id": "54e1e5aa72080a7d",
+      "type": "text",
+      "name": "Severe Spin",
+      "img": "icons/svg/d20-black.svg",
+      "description": "<p>The driver must make an immediate DRIVE roll (no action required). Failure means that the vehicle crashes and is wrecked. Each passenger suffers D3 points of damage plus one point of falling damage for each zone of altitude (when applicable), mitigated by the vehicle&#x27;s armor.</p>",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!41cd731da106838d.54e1e5aa72080a7d"
+    },
+    {
+      "_id": "ae387d25309dcffe",
+      "type": "text",
+      "name": "Fire",
+      "img": "icons/svg/d20-black.svg",
+      "description": "<p>The vehicle catches fire. The vehicle and everyone inside is exposed to intensity D10 fire.</p>",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!41cd731da106838d.ae387d25309dcffe"
+    },
+    {
+      "_id": "9c2bdfafa960c679",
+      "type": "text",
+      "name": "Weapon Disabled",
+      "img": "icons/svg/d20-black.svg",
+      "description": "<p>A random weapon mounted on the vehicle is disabled. Re-roll if there are no weapons.</p>",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!41cd731da106838d.9c2bdfafa960c679"
+    },
+    {
+      "_id": "1790da031517e5db",
+      "type": "text",
+      "name": "Massive Crash",
+      "img": "icons/svg/d20-black.svg",
+      "description": "<p>The vehicle careens out of control and crashes violently. It is automatically wrecked, and each passenger suffers D6 points of damage plus one point of falling damage for each zone of altitude (when applicable), mitigated by the vehicle&#x27;s armor.</p>",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!41cd731da106838d.1790da031517e5db"
+    },
+    {
+      "_id": "661f62149e61ee4d",
+      "type": "text",
+      "name": "Engine Disabled",
+      "img": "icons/svg/d20-black.svg",
+      "description": "<p>The engine is disabled, and the vehicle can&#x27;t continue. An aerial vehicle can make a controlled landing, losing one zone of altitude per round.</p>",
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!41cd731da106838d.661f62149e61ee4d"
+    },
+    {
+      "_id": "ca9201084a28eefd",
+      "type": "text",
+      "name": "Explosion",
+      "img": "icons/svg/d20-black.svg",
+      "description": "<p>The vehicle explodes in a ball of flame. Everyone inside is exposed to a blast power D10 explosion, and the vehicle is destroyed beyond repair.</p>",
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!41cd731da106838d.ca9201084a28eefd"
+    }
+  ],
+  "formula": "1d12",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "eaaa093ca7763f0c",
+  "sort": 4,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!tables!41cd731da106838d"
+}

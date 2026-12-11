@@ -1,0 +1,50 @@
+{
+  "_id": "6a630f6af2071364",
+  "name": "Garrote",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "category": "melee",
+    "type": "Garrote",
+    "skill": "melee",
+    "damage": 1,
+    "critThreshold": 2,
+    "accuracy": 6,
+    "accuracyMax": 6,
+    "ammo": 0,
+    "reloads": {
+      "value": 0,
+      "max": 0
+    },
+    "projectile": "",
+    "range": "Engaged",
+    "size": "tiny",
+    "grip": "Palm/2H",
+    "spec": "street",
+    "upgrades": "",
+    "features": "Slashing, Called Shot",
+    "equipped": true,
+    "description": "<p class=\"ts-stats\"><strong>Damage:</strong> 1 · <strong>CT:</strong> 2 · <strong>ACC/REL:</strong> D6 · <strong>Range:</strong> Engaged · <strong>Size:</strong> Tiny · <strong>Grip:</strong> Palm/2H · <strong>Spec:</strong> S · <strong>Cost:</strong> D6</p><p class=\"ts-stats\"><strong>Features:</strong> Slashing, Called Shot</p><p>Piercing and slashing melee weapons can have drugs and toxins applied for added effects. Melee weapons are all unhackable and are considered Silenced. Polearms and Extendable weapons are long and can't be used within engaged range. Whips &amp; Chains are flexible and can be used to grapple your opponent. Garrotes require a Called Shot (usually to the neck/head) to use.</p><p class=\"ts-ref\"><em>Terminal State, p. 94-95</em></p>"
+  },
+  "effects": [],
+  "folder": "82232a68cd81a7fc",
+  "sort": 2,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D6",
+      "weight": "Tiny"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!6a630f6af2071364"
+}

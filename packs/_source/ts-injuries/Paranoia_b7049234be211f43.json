@@ -1,0 +1,32 @@
+{
+  "_id": "b7049234be211f43",
+  "name": "Paranoia",
+  "type": "injury",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "kind": "mental",
+    "location": "",
+    "lethal": false,
+    "timeLimit": "",
+    "effect": "Effects are to be roleplayed",
+    "healing": "4D6 days",
+    "permanent": false,
+    "description": "<p class=\"ts-stats\"><strong>D10:</strong> 8 · <strong>Recovery:</strong> 4D6 days</p><p>Effects are to be roleplayed</p><p class=\"ts-ref\"><em>Terminal State, p. 248</em></p>"
+  },
+  "effects": [],
+  "folder": "928b4b13bfe58ccc",
+  "sort": 7,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!b7049234be211f43"
+}

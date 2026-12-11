@@ -1,0 +1,122 @@
+{
+  "_id": "511817c5105c7358",
+  "name": "Hanna Patois",
+  "type": "npc",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "attributes": {
+      "body": {
+        "max": 10
+      },
+      "flex": {
+        "max": 12
+      },
+      "tech": {
+        "max": 10
+      },
+      "cool": {
+        "max": 10
+      }
+    },
+    "skills": {
+      "endure": {
+        "value": 10
+      },
+      "force": {
+        "value": 0
+      },
+      "melee": {
+        "value": 0
+      },
+      "agility": {
+        "value": 0
+      },
+      "shoot": {
+        "value": 12
+      },
+      "stealth": {
+        "value": 12
+      },
+      "datamine": {
+        "value": 0
+      },
+      "fix": {
+        "value": 0
+      },
+      "heal": {
+        "value": 0
+      },
+      "observe": {
+        "value": 10
+      },
+      "persuade": {
+        "value": 0
+      },
+      "street": {
+        "value": 0
+      },
+      "drive": {
+        "value": 0
+      }
+    },
+    "health": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "resolve": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "firewall": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "conditions": {
+      "wounded": false,
+      "fatigued": false,
+      "confused": false,
+      "unnerved": false
+    },
+    "initiativeBonus": 0,
+    "role": "NEO / CORP / SNIPER",
+    "armor": 10,
+    "minor": false,
+    "description": "<p class=\"ts-stats\"><strong>Type:</strong> NEO / CORP / SNIPER · <strong>Talents:</strong> Bullseye, Quick Draw, Sharpshooter, Sneaky · <strong>Augments:</strong> Mental Block, Passive Sensors, Targeting Eye · <strong>Rep / Cred / Lifestyle:</strong> D10 / D10 / D10</p><p>The deadliest sniper in Raptor’s Vulture Division, Hanna Patois leads her squad with quiet authority, clipped gestures, and a calm that makes even hardened mercs uncomfortable. Hanna doesn’t posture. Her kill record speaks in ever-increasing numbers no one else can touch. Whether operating alone or with her squad, she sets up killzones with tactical elegance and removes targets before they know they’ve been tagged. She is also another hidden Neo offspring of Lexicon Brubaker’s genetic blueprint.</p><p class=\"ts-ref\"><em>Terminal State, p. 260-266</em></p>",
+    "notes": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "35a72f79542e85f1",
+  "sort": 8,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!actors!511817c5105c7358",
+  "prototypeToken": {
+    "name": "Hanna Patois",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "resolve"
+    }
+  }
+}

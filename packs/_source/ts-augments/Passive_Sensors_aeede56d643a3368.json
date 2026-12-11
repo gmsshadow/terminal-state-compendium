@@ -1,0 +1,36 @@
+{
+  "_id": "aeede56d643a3368",
+  "name": "Passive Sensors",
+  "type": "augment",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+    "kind": "cybernetic",
+    "spec": "consumer",
+    "location": "head",
+    "effects": "Use OBSERVE at long range.",
+    "load": 1,
+    "shutdown": false,
+    "description": "<p class=\"ts-stats\"><strong>Location:</strong> H · <strong>Spec:</strong> C · <strong>Cost:</strong> D8</p><p><em>Use OBSERVE at long range.</em></p><p>Sensory enhancements allow you to test OBSERVE to find hidden people or things at up to long range. It is less risky to the user than ACTIVE SENSORS, as it won’t reveal your location (no bonus to DATA to spot the sensor user). Biomorphic option, COST: D10.</p><p class=\"ts-ref\"><em>Terminal State, p. 77-80</em></p>"
+  },
+  "effects": [],
+  "folder": "ee132e2bbce8c35a",
+  "sort": 19,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8",
+      "location": "H"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!aeede56d643a3368"
+}

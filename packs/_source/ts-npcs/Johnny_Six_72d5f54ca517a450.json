@@ -1,0 +1,122 @@
+{
+  "_id": "72d5f54ca517a450",
+  "name": "Johnny Six",
+  "type": "npc",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "attributes": {
+      "body": {
+        "max": 10
+      },
+      "flex": {
+        "max": 12
+      },
+      "tech": {
+        "max": 10
+      },
+      "cool": {
+        "max": 8
+      }
+    },
+    "skills": {
+      "endure": {
+        "value": 0
+      },
+      "force": {
+        "value": 0
+      },
+      "melee": {
+        "value": 0
+      },
+      "agility": {
+        "value": 10
+      },
+      "shoot": {
+        "value": 12
+      },
+      "stealth": {
+        "value": 12
+      },
+      "datamine": {
+        "value": 0
+      },
+      "fix": {
+        "value": 0
+      },
+      "heal": {
+        "value": 0
+      },
+      "observe": {
+        "value": 0
+      },
+      "persuade": {
+        "value": 0
+      },
+      "street": {
+        "value": 8
+      },
+      "drive": {
+        "value": 0
+      }
+    },
+    "health": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "resolve": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "firewall": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "conditions": {
+      "wounded": false,
+      "fatigued": false,
+      "confused": false,
+      "unnerved": false
+    },
+    "initiativeBonus": 0,
+    "role": "RINGER / COP / ASSASSIN",
+    "armor": 10,
+    "minor": false,
+    "description": "<p class=\"ts-stats\"><strong>Type:</strong> RINGER / COP / ASSASSIN · <strong>Talents:</strong> Fame, Machine Language, Unflappable · <strong>Augments:</strong> Extra Digits, Multi-translator, cybernetic rifle arm · <strong>Rep / Cred / Lifestyle:</strong> D10 / D10 / D10</p><p>Johnny Six used to wear a security badge — back before the incident, back before the sealed report, back before he walked away from the RPR. He doesn’t kill for pleasure or spite. He kills because someone paid for a result, and results are the only things he respects anymore. Johnny’s right arm has been replaced with a fully integrated cybernetic rifle. No holster. No draw. No hesitation. Just a matte-black limb that shifts from everyday function to lethal precision with a subvocal command.</p><p class=\"ts-ref\"><em>Terminal State, p. 260-266</em></p>",
+    "notes": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "35a72f79542e85f1",
+  "sort": 9,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!actors!72d5f54ca517a450",
+  "prototypeToken": {
+    "name": "Johnny Six",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "resolve"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "_id": "28da6e29f0b6b81a",
+  "name": "Incorruptible",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "kind": "general",
+    "boost": "1 Style",
+    "concept": "",
+    "description": "<p class=\"ts-stats\"><strong>Summary:</strong> ↑1 Step to OBSERVE versus PERSUADE and being puppeted.</p><p>When others try to PERSUADE you (or control you via puppeteering), you are as immovable as an underpaid corpsec guard working the graveyard shift. Your OBSERVE roll to resist is ↑1 Step.</p><p class=\"ts-ref\"><em>Terminal State, p. 71-73</em></p>"
+  },
+  "effects": [],
+  "folder": "eccfa5e6e4b30849",
+  "sort": 7,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!28da6e29f0b6b81a"
+}

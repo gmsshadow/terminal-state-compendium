@@ -1,0 +1,57 @@
+{
+  "_id": "631b80d7808487e4",
+  "name": "Hacking Opposition",
+  "pages": [
+    {
+      "_id": "47e935c98cd2dfc5",
+      "name": "Viral programs & system AI",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<h2>Viral programs</h2><table><thead><tr><th>Viral program</th><th>Sentience</th><th>SSP</th><th>Resolve</th><th>Firewall</th><th>Function/subroutine</th><th>Key apps</th><th>Type</th></tr></thead><tbody><tr><td>Daemon</td><td>—</td><td>20</td><td>5</td><td>6</td><td>Defense/Security</td><td>Hammer, Sword, Nightmare</td><td>Decoder</td></tr><tr><td>Doppelgänger</td><td>—</td><td>15</td><td>4</td><td>5</td><td>Communications/Compliance</td><td>Illusion, Cloak, Suggestion</td><td>Puppeteer</td></tr><tr><td>Fragmental</td><td>—</td><td>10</td><td>3</td><td>4</td><td>Analytics/Archival</td><td>Befuddle, Jam, Scramble</td><td>Polyglot</td></tr><tr><td>Parasyte</td><td>—</td><td>10</td><td>4</td><td>4</td><td>Control/Management</td><td>Listener, Possession, Virus</td><td>Hijacker</td></tr><tr><td>Rogue AI</td><td>4</td><td>25</td><td>6</td><td>8</td><td>Governance/Security</td><td>Hydra, Override, Sword</td><td>Polyglot</td></tr><tr><td>Swarm Code</td><td>—</td><td>15</td><td>5</td><td>5</td><td>Defense/Transport</td><td>Command, Jam, Pause</td><td>Hijacker</td></tr></tbody></table><h2>System AI</h2><table><thead><tr><th>System AI</th><th>Sentience</th><th>SSP</th><th>Resolve</th><th>Firewall</th><th>Function/subroutine</th><th>Key apps</th><th>Type</th></tr></thead><tbody><tr><td>Basic</td><td>1</td><td>5</td><td>3</td><td>3</td><td>Maintenance/Archival</td><td>Hammer, Jam, Monitor</td><td>Decoder</td></tr><tr><td>Nascent</td><td>2</td><td>10</td><td>4</td><td>4</td><td>Control/Commerce</td><td>I.C.E., Pause, Scry</td><td>Hijacker</td></tr><tr><td>Advanced</td><td>3</td><td>15</td><td>5</td><td>5</td><td>Analytics/Compliance</td><td>I.C.E., Sentinel, Warhammer</td><td>Decoder</td></tr><tr><td>Emergent</td><td>4</td><td>20</td><td>6</td><td>7</td><td>Defense/Security</td><td>Hound, Override, Warhammer</td><td>Hijacker</td></tr><tr><td>Sentient</td><td>5</td><td>25</td><td>7</td><td>10</td><td>Governance/Management</td><td>Hydra, Override, Virus</td><td>Polyglot</td></tr></tbody></table>"
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!journal.pages!631b80d7808487e4.47e935c98cd2dfc5",
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "category": null
+    }
+  ],
+  "folder": null,
+  "sort": 2,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!journal!631b80d7808487e4",
+  "categories": []
+}

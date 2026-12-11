@@ -1,0 +1,37 @@
+{
+  "_id": "5167838e66a05c79",
+  "name": "Wasteland Survival Kit",
+  "type": "gear",
+  "img": "icons/svg/chest.svg",
+  "system": {
+    "effects": "",
+    "spec": "consumer",
+    "weight": 2.0,
+    "quantity": 1,
+    "accuracy": 0,
+    "accuracyMax": 0,
+    "skill": "",
+    "equipped": true,
+    "description": "<p class=\"ts-stats\"><strong>Weight:</strong> 2 · <strong>Cost:</strong> D8</p><p>Designed to keep you alive, mobile, and one step ahead of whatever's out there. Decrease the survival level -1 when located in a DMZ or other wasteland once per session.</p><ul><li>Pop-up Tent</li><li>Gas Mask</li><li>Radiation Tablets (1 dose)</li><li>MREs (2 packs)</li><li>Emergency Flare Gun (3 shots)</li></ul><p class=\"ts-ref\"><em>Terminal State, p. 113</em></p>"
+  },
+  "effects": [],
+  "folder": "5b5b5e6e1e07d475",
+  "sort": 5,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!5167838e66a05c79"
+}

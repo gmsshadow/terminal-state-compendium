@@ -1,0 +1,458 @@
+{
+  "_id": "d9068bb1570af4cf",
+  "name": "Crit: Leg",
+  "img": "icons/svg/d10-grey.svg",
+  "description": "<p>Use the result for the attack's damage type. Drag the injury onto the character sheet.</p>",
+  "results": [
+    {
+      "_id": "bb4fcc563b231353",
+      "type": "document",
+      "name": "Piercing: Severed or crushed toes",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Piercing</strong> (not fatal): Running is a slow action</p>",
+      "weight": 1,
+      "range": [
+        1,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!d9068bb1570af4cf.bb4fcc563b231353",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.61b0b9146d926a6b"
+    },
+    {
+      "_id": "134a8cd8c52ea286",
+      "type": "document",
+      "name": "Slashing: Severed or crushed toes",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Slashing</strong> (not fatal): Running is a slow action</p>",
+      "weight": 1,
+      "range": [
+        1,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!d9068bb1570af4cf.134a8cd8c52ea286",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.61b0b9146d926a6b"
+    },
+    {
+      "_id": "375a89f2608d266e",
+      "type": "document",
+      "name": "Blunt: Severed or crushed toes",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Blunt</strong> (not fatal): Running is a slow action</p>",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!d9068bb1570af4cf.375a89f2608d266e",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.61b0b9146d926a6b"
+    },
+    {
+      "_id": "320a3cd0fd83936f",
+      "type": "document",
+      "name": "Blunt: Dislocated knee",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Blunt</strong> (not fatal): Running is a slow action and ↓1 Step to AGILITY</p>",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!d9068bb1570af4cf.320a3cd0fd83936f",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.330d4532e09ee498"
+    },
+    {
+      "_id": "26ef31ca589caa9a",
+      "type": "document",
+      "name": "Piercing: Dislocated knee",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Piercing</strong> (not fatal): Running is a slow action and ↓1 Step to AGILITY</p>",
+      "weight": 1,
+      "range": [
+        3,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!d9068bb1570af4cf.26ef31ca589caa9a",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.330d4532e09ee498"
+    },
+    {
+      "_id": "f9b0292b34fb0e7e",
+      "type": "document",
+      "name": "Blunt: Broken shinbone",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Blunt</strong> (not fatal): Can&#x27;t run and ↓1 Step to AGILITY</p>",
+      "weight": 1,
+      "range": [
+        3,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!d9068bb1570af4cf.f9b0292b34fb0e7e",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.748fcbdf4a5dbdb9"
+    },
+    {
+      "_id": "8d50c89ddb1deaf0",
+      "type": "document",
+      "name": "Slashing: Severed tendons",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Slashing</strong> (not fatal): Can&#x27;t run and ↓1 Step to AGILITY</p>",
+      "weight": 1,
+      "range": [
+        4,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!d9068bb1570af4cf.8d50c89ddb1deaf0",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.b4e349fb3a368f7c"
+    },
+    {
+      "_id": "b1b17e04f4371827",
+      "type": "document",
+      "name": "Piercing: Severed tendons",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Piercing</strong> (not fatal): Can&#x27;t run and ↓1 Step to AGILITY</p>",
+      "weight": 1,
+      "range": [
+        5,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!d9068bb1570af4cf.b1b17e04f4371827",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.b4e349fb3a368f7c"
+    },
+    {
+      "_id": "0ddcc779503b3def",
+      "type": "document",
+      "name": "Blunt: Crushed ankle",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Blunt</strong> (not fatal): Can&#x27;t run and ↓1 Step to AGILITY</p>",
+      "weight": 1,
+      "range": [
+        5,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!d9068bb1570af4cf.0ddcc779503b3def",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.dceee16985c9c3e6"
+    },
+    {
+      "_id": "8ac93201290cd347",
+      "type": "document",
+      "name": "Piercing: Thigh gash",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Piercing</strong> (fatal, shift): Running is a slow action and ↓2 Step to AGILITY</p>",
+      "weight": 1,
+      "range": [
+        7,
+        8
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!d9068bb1570af4cf.8ac93201290cd347",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.14a4be2bbc3f130b"
+    },
+    {
+      "_id": "91a08563a0fe7c4b",
+      "type": "document",
+      "name": "Slashing: Thigh gash",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Slashing</strong> (fatal, shift): Running is a slow action and ↓2 Step to AGILITY</p>",
+      "weight": 1,
+      "range": [
+        7,
+        8
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!d9068bb1570af4cf.91a08563a0fe7c4b",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.14a4be2bbc3f130b"
+    },
+    {
+      "_id": "e5514768597bd387",
+      "type": "document",
+      "name": "Blunt: Cracked hip",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Blunt</strong> (not fatal): Without assistance can only crawl</p>",
+      "weight": 1,
+      "range": [
+        7,
+        8
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!d9068bb1570af4cf.e5514768597bd387",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.1114b8e84cafe359"
+    },
+    {
+      "_id": "0a65b0ad0074cc35",
+      "type": "document",
+      "name": "Piercing: Ruptured or shattered knee cap",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Piercing</strong> (fatal, shift): Can&#x27;t run and ↓2 Step to AGILITY</p>",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!d9068bb1570af4cf.0a65b0ad0074cc35",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.907f81fa7919b17e"
+    },
+    {
+      "_id": "b6962cbbbb96a7bf",
+      "type": "document",
+      "name": "Slashing: Arterial bleeding (Leg)",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Slashing</strong> (fatal, stretch): Stunned and running is a slow action</p>",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!d9068bb1570af4cf.b6962cbbbb96a7bf",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.9c33552728040657"
+    },
+    {
+      "_id": "b2ed934e1aeb2840",
+      "type": "document",
+      "name": "Blunt: Ruptured or shattered knee cap",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Blunt</strong> (fatal, shift): Can&#x27;t run and ↓2 Step to AGILITY</p>",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!d9068bb1570af4cf.b2ed934e1aeb2840",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.907f81fa7919b17e"
+    },
+    {
+      "_id": "3a417120d363ca2b",
+      "type": "document",
+      "name": "Piercing: Arterial bleeding (Leg)",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Piercing</strong> (fatal, stretch): Stunned and running is a slow action</p>",
+      "weight": 1,
+      "range": [
+        10,
+        99
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!d9068bb1570af4cf.3a417120d363ca2b",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.9c33552728040657"
+    },
+    {
+      "_id": "b716f6e6e1894fed",
+      "type": "document",
+      "name": "Slashing: Severed or crushed leg",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Slashing</strong> (fatal, stretch): Prone, without assistance can only crawl and ↓2 Step to AGILITY</p>",
+      "weight": 1,
+      "range": [
+        10,
+        99
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!d9068bb1570af4cf.b716f6e6e1894fed",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.c44166175e2d1d1a"
+    },
+    {
+      "_id": "4cc54c6d88e226a2",
+      "type": "document",
+      "name": "Blunt: Severed or crushed leg",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Blunt</strong> (fatal, stretch): Prone, without assistance can only crawl and ↓2 Step to AGILITY</p>",
+      "weight": 1,
+      "range": [
+        10,
+        99
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!d9068bb1570af4cf.4cc54c6d88e226a2",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.c44166175e2d1d1a"
+    }
+  ],
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "9d0907fc170f7c58",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!tables!d9068bb1570af4cf"
+}

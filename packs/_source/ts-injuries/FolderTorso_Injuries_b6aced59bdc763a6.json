@@ -1,0 +1,20 @@
+{
+  "_id": "b6aced59bdc763a6",
+  "name": "Torso Injuries",
+  "type": "Item",
+  "folder": null,
+  "sorting": "a",
+  "sort": 3,
+  "color": null,
+  "description": "",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!folders!b6aced59bdc763a6"
+}

@@ -1,0 +1,20 @@
+{
+  "_id": "ec3ef8a9a5859fcf",
+  "name": "Archaic Ranged Weapons",
+  "type": "Item",
+  "folder": null,
+  "sorting": "a",
+  "sort": 2,
+  "color": null,
+  "description": "",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!folders!ec3ef8a9a5859fcf"
+}

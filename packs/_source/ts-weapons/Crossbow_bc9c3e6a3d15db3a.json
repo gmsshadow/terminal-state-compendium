@@ -1,0 +1,50 @@
+{
+  "_id": "bc9c3e6a3d15db3a",
+  "name": "Crossbow",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "category": "ranged",
+    "type": "Crossbow",
+    "skill": "shoot",
+    "damage": 3,
+    "critThreshold": 3,
+    "accuracy": 8,
+    "accuracyMax": 8,
+    "ammo": 0,
+    "reloads": {
+      "value": 0,
+      "max": 0
+    },
+    "projectile": "Standard",
+    "range": "Medium",
+    "size": "standard",
+    "grip": "2H",
+    "spec": "consumer",
+    "upgrades": "",
+    "features": "Archaic, One-shot",
+    "equipped": true,
+    "description": "<p class=\"ts-stats\"><strong>Damage:</strong> 3 · <strong>CT:</strong> 3 · <strong>ACC/REL:</strong> D8 · <strong>Ammo:</strong> One-shot · <strong>Range:</strong> Medium · <strong>Size:</strong> Standard · <strong>Grip:</strong> 2H · <strong>Spec:</strong> C · <strong>Cost:</strong> D8</p><p class=\"ts-stats\"><strong>Features:</strong> Archaic</p><p>In a world where guns can be hacked and leave forensic traces, archaic ranged weapons offer a brutal, analog alternative. Archaic ranged weapons are all considered unhackable and silenced and can't be modified in any way, except:</p><ul><li>Short bows, combat bows, and crossbows are two-handed but are not considered heavy weapons.</li><li>Combat bows are equipped with the Versatile upgrade by default. PCs still need to purchase versatile projectiles to utilize this capability. Combat bows are also hackable, with SSP calculated the same as a modern ranged weapon, and are eligible for the Secured upgrade.</li><li>Archaic weapon projectiles can have drugs and toxins applied to their tips for added effects.</li><li>Spears and throwing axes/knives/stars can be equipped with upgrades like melee weapons.</li></ul><p class=\"ts-ref\"><em>Terminal State, p. 88, 90</em></p>"
+  },
+  "effects": [],
+  "folder": "ec3ef8a9a5859fcf",
+  "sort": 2,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8",
+      "weight": "Standard"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!bc9c3e6a3d15db3a"
+}

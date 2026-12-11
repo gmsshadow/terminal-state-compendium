@@ -1,0 +1,32 @@
+{
+  "_id": "24cee44d53735ea8",
+  "name": "Scrapped",
+  "type": "injury",
+  "img": "icons/svg/hazard.svg",
+  "system": {
+    "kind": "fabricant",
+    "location": "",
+    "lethal": true,
+    "timeLimit": "",
+    "effect": "Chassis is destroyed. All functions cease. Fabricant is dead.",
+    "healing": "",
+    "permanent": false,
+    "description": "<p class=\"ts-stats\"><strong>D10:</strong> 11+ · <strong>Repair time:</strong> —</p><p>Chassis is destroyed. All functions cease. Fabricant is dead.</p><p class=\"ts-ref\"><em>Terminal State, p. 249</em></p>"
+  },
+  "effects": [],
+  "folder": "62402ba754c933b7",
+  "sort": 6,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!24cee44d53735ea8"
+}

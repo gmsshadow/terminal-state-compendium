@@ -1,0 +1,213 @@
+{
+  "_id": "cb286697267fa24b",
+  "name": "Grell Infantry (Grunt)",
+  "type": "npc",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "attributes": {
+      "body": {
+        "max": 10
+      },
+      "flex": {
+        "max": 10
+      },
+      "tech": {
+        "max": 8
+      },
+      "cool": {
+        "max": 12
+      }
+    },
+    "skills": {
+      "endure": {
+        "value": 10
+      },
+      "force": {
+        "value": 0
+      },
+      "melee": {
+        "value": 0
+      },
+      "agility": {
+        "value": 0
+      },
+      "shoot": {
+        "value": 8
+      },
+      "stealth": {
+        "value": 0
+      },
+      "datamine": {
+        "value": 0
+      },
+      "fix": {
+        "value": 0
+      },
+      "heal": {
+        "value": 0
+      },
+      "observe": {
+        "value": 10
+      },
+      "persuade": {
+        "value": 0
+      },
+      "street": {
+        "value": 10
+      },
+      "drive": {
+        "value": 0
+      }
+    },
+    "health": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "resolve": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "firewall": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "conditions": {
+      "wounded": false,
+      "fatigued": false,
+      "confused": false,
+      "unnerved": false
+    },
+    "initiativeBonus": 0,
+    "role": "CANINE / DOG / DOBERMAN",
+    "armor": 10,
+    "minor": false,
+    "description": "<p class=\"ts-stats\"><strong>Type:</strong> CANINE / DOG / DOBERMAN · <strong>Talents:</strong> Fight or Flight, Incorruptible, Signature Weapon · <strong>Augments:</strong> Subdermal Armor · <strong>Mutation:</strong> Boneplate Dermis · <strong>Gear:</strong> Compression Suit, Concussion Pistol, Pulse Rifle</p><p>Grells are bioengineered human-animal hybrids bred for war, exiled off-world after WW3 and now secretly moving through the DMZs and undercity. Their goal is reclamation, not conquest; their tactics are slow and deliberate.</p><ul><li>Grell talent, Fight or Flight: when Broken or Breached, a Grell may choose to continue fighting or flee. They receive a ↑1 Step to their key attribute each round. This modifier is cumulative and may result in an additional die (up to D12) being added to their rolls. However, each subsequent attack against the Grell that would inflict damage or stress instead causes a critical injury and each new Breach automatically triggers a Glitch.</li><li>Grell weapons: Concussion Pistol (DMG 3, CT 3, ACC D10, ammo D8, medium; target must make a FORCE roll or be knocked prone). Pulse Rifle (DMG 4, CT 2, ACC D10, ammo D8, long; damages Firewall on a critical hit). Plasma Cannon (DMG 6, CT 2, ACC D8, one-shot, long; leaves no ballistic forensic trace). Energy Blade (DMG 3, CT 2, ACC D10, engaged; ignores armor on a critical hit).</li></ul><p class=\"ts-ref\"><em>Terminal State, p. 266</em></p>",
+    "notes": ""
+  },
+  "items": [
+    {
+      "name": "Concussion Pistol",
+      "type": "weapon",
+      "img": "icons/svg/target.svg",
+      "effects": [],
+      "sort": 0,
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "system": {
+        "description": "",
+        "category": "ranged",
+        "type": "Concussion Pistol",
+        "skill": "shoot",
+        "damage": 3,
+        "critThreshold": 3,
+        "accuracy": 10,
+        "accuracyMax": 10,
+        "ammo": 8,
+        "reloads": {
+          "value": 0,
+          "max": 0
+        },
+        "projectile": "",
+        "range": "Medium",
+        "size": "standard",
+        "grip": "",
+        "spec": "consumer",
+        "upgrades": "",
+        "features": "",
+        "equipped": true
+      },
+      "_id": "d04bbf210902d33f",
+      "_key": "!actors.items!cb286697267fa24b.d04bbf210902d33f",
+      "folder": null
+    },
+    {
+      "name": "Pulse Rifle",
+      "type": "weapon",
+      "img": "icons/svg/target.svg",
+      "effects": [],
+      "sort": 0,
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "system": {
+        "description": "",
+        "category": "ranged",
+        "type": "Pulse Rifle",
+        "skill": "shoot",
+        "damage": 4,
+        "critThreshold": 2,
+        "accuracy": 10,
+        "accuracyMax": 10,
+        "ammo": 8,
+        "reloads": {
+          "value": 0,
+          "max": 0
+        },
+        "projectile": "",
+        "range": "Medium",
+        "size": "standard",
+        "grip": "",
+        "spec": "consumer",
+        "upgrades": "",
+        "features": "",
+        "equipped": true
+      },
+      "_id": "157a49d717dc5dd1",
+      "_key": "!actors.items!cb286697267fa24b.157a49d717dc5dd1",
+      "folder": null
+    }
+  ],
+  "effects": [],
+  "folder": "e0fe99736ff97ccd",
+  "sort": 16,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!actors!cb286697267fa24b",
+  "prototypeToken": {
+    "name": "Grell Infantry (Grunt)",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "resolve"
+    }
+  }
+}

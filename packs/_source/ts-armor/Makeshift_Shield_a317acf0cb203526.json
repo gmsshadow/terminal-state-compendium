@@ -1,0 +1,37 @@
+{
+  "_id": "a317acf0cb203526",
+  "name": "Makeshift Shield",
+  "type": "armor",
+  "img": "icons/svg/shield.svg",
+  "system": {
+    "rating": 6,
+    "ratingMax": 6,
+    "spec": "street",
+    "shield": true,
+    "upgrades": "",
+    "weight": 1,
+    "equipped": true,
+    "description": "<p class=\"ts-stats\"><strong>AR:</strong> D6 · <strong>Upgrades:</strong> — · <strong>Spec:</strong> S · <strong>Cost:</strong> D6</p><p>AR bonus only when defending.</p><p>Ordinary armor is designed to protect against common weapon types, and is based on flexible but tough weaves of ballistic-resistant or similar materials. The heavier types have extra plating and reinforcements in sensitive areas.</p><p class=\"ts-ref\"><em>Terminal State, p. 99</em></p>"
+  },
+  "effects": [],
+  "folder": "df7a5a0a6d0876f8",
+  "sort": 5,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D6",
+      "upgradeSlots": "—"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!a317acf0cb203526"
+}

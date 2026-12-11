@@ -1,0 +1,37 @@
+{
+  "_id": "e296269d653165c3",
+  "name": "Versatile Appendages",
+  "type": "augment",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+    "kind": "cosmetic",
+    "spec": "consumer",
+    "location": "arm",
+    "effects": "Implants in the arms and legs that allow the recipient to alter the length of their appendages. Limited to +/- a few inches (10cm).",
+    "load": 0,
+    "shutdown": false,
+    "description": "<p class=\"ts-stats\"><strong>Location:</strong> A*/L* · <strong>Cost:</strong> D8 · <strong>AL:</strong> ¼ slot</p><p>Implants in the arms and legs that allow the recipient to alter the length of their appendages. Limited to +/- a few inches (10cm).</p><p>Cosmetic augments have no in-game effect. They cost a quarter of an Augmentation Limit slot.</p><p class=\"ts-ref\"><em>Terminal State, p. 82</em></p>"
+  },
+  "effects": [],
+  "folder": "6bc5531b075c58d0",
+  "sort": 11,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8",
+      "location": "A*/L*",
+      "load": 0.25
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!e296269d653165c3"
+}

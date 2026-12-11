@@ -1,0 +1,36 @@
+{
+  "_id": "d717549d5d38ae79",
+  "name": "Built-In Weapon",
+  "type": "augment",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+    "kind": "cybernetic",
+    "spec": "consumer",
+    "location": "arm",
+    "effects": "Built-in melee weapon. Drawn as a free action.",
+    "load": 1,
+    "shutdown": false,
+    "description": "<p class=\"ts-stats\"><strong>Location:</strong> A · <strong>Spec:</strong> C · <strong>Cost:</strong> D8</p><p><em>Built-in melee weapon. Drawn as a free action.</em></p><p>You have a BUILT-IN WEAPON (for example: claws, a chainsaw, or whip). The weapon is very discreet and only a thorough medical check-up can discover it. The weapon must be purchased separately or be available as starting equipment. Drawing a built-in weapon is a free action.</p><p class=\"ts-ref\"><em>Terminal State, p. 77-80</em></p>"
+  },
+  "effects": [],
+  "folder": "ee132e2bbce8c35a",
+  "sort": 3,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8",
+      "location": "A"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!d717549d5d38ae79"
+}

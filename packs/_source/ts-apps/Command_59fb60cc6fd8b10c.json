@@ -1,0 +1,35 @@
+{
+  "_id": "59fb60cc6fd8b10c",
+  "name": "Command",
+  "type": "app",
+  "img": "icons/svg/lightning.svg",
+  "system": {
+    "bpl": 2,
+    "type": "Hijacker",
+    "range": "Medium",
+    "rt": "Round",
+    "lt": "Exploit",
+    "skill": "datamine",
+    "description": "<p class=\"ts-stats\"><strong>Type:</strong> Hijacker · <strong>BPL:</strong> 2 · <strong>Range:</strong> Medium · <strong>RT:</strong> Round · <strong>LT:</strong> Exploit · <strong>Cost:</strong> D10</p><p><em>Control the actions of the target for 1 round.</em></p><p>Take full control of the target for one round. If the target is a Fabricant, they are allowed a DATA check (as a free action) to attempt to break free from the control and resist taking any actions. When spoofing, COMMAND can be extended an additional round for each success spent.</p><p class=\"ts-ref\"><em>Terminal State, p. 125-131</em></p>"
+  },
+  "effects": [],
+  "folder": "4a988892afacdd73",
+  "sort": 3,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D10"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!59fb60cc6fd8b10c"
+}

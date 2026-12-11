@@ -1,0 +1,35 @@
+{
+  "_id": "cb51c66cbd091e68",
+  "name": "Reset",
+  "type": "app",
+  "img": "icons/svg/lightning.svg",
+  "system": {
+    "bpl": 3,
+    "type": "Hijacker",
+    "range": "Short",
+    "rt": "Instant",
+    "lt": "Hackathon",
+    "skill": "datamine",
+    "description": "<p class=\"ts-stats\"><strong>Type:</strong> Hijacker · <strong>BPL:</strong> 3 · <strong>Range:</strong> Short · <strong>RT:</strong> Instant · <strong>LT:</strong> Hackathon · <strong>Cost:</strong> D12</p><p><em>Wipe the target clean and reset it to factory standards.</em></p><p>Use this app to wipe all programming (including any VIRUSes or other malignant programs) from the target’s systems, essentially RESETTING the target back to “factory settings.” This allows you to then reprogram the target for your own purposes. If the target was already the subject of an OVERRIDE, then this app can be launched without the need to perform a hackathon. If the target is a Fabricant, they get a DATA roll, as a free action, to resist.</p><p class=\"ts-ref\"><em>Terminal State, p. 125-131</em></p>"
+  },
+  "effects": [],
+  "folder": "4a988892afacdd73",
+  "sort": 21,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D12"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!cb51c66cbd091e68"
+}

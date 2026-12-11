@@ -1,0 +1,50 @@
+{
+  "_id": "43fe19a95d849853",
+  "name": "Carbine/PDW",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "category": "ranged",
+    "type": "Carbine/PDW",
+    "skill": "shoot",
+    "damage": 3,
+    "critThreshold": 3,
+    "accuracy": 10,
+    "accuracyMax": 10,
+    "ammo": 10,
+    "reloads": {
+      "value": 0,
+      "max": 0
+    },
+    "projectile": "Standard",
+    "range": "Medium",
+    "size": "standard",
+    "grip": "1H",
+    "spec": "consumer",
+    "upgrades": "",
+    "features": "",
+    "equipped": true,
+    "description": "<p class=\"ts-stats\"><strong>Damage:</strong> 3 · <strong>CT:</strong> 3 · <strong>ACC/REL:</strong> D10 · <strong>Ammo:</strong> D10 · <strong>Range:</strong> Medium · <strong>Size:</strong> Standard · <strong>Grip:</strong> 1H · <strong>Spec:</strong> C · <strong>Cost:</strong> D8</p><p>Carbines/PDWs can fire a burst without the required ammo die roll.</p><p class=\"ts-ref\"><em>Terminal State, p. 88-89</em></p>"
+  },
+  "effects": [],
+  "folder": "720380504135b46b",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8",
+      "weight": "Standard"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!43fe19a95d849853"
+}

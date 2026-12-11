@@ -1,0 +1,122 @@
+{
+  "_id": "e0f95c6365867d2f",
+  "name": "Tonya \"Araña\" Ortiz",
+  "type": "npc",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "attributes": {
+      "body": {
+        "max": 10
+      },
+      "flex": {
+        "max": 12
+      },
+      "tech": {
+        "max": 8
+      },
+      "cool": {
+        "max": 10
+      }
+    },
+    "skills": {
+      "endure": {
+        "value": 0
+      },
+      "force": {
+        "value": 0
+      },
+      "melee": {
+        "value": 12
+      },
+      "agility": {
+        "value": 0
+      },
+      "shoot": {
+        "value": 12
+      },
+      "stealth": {
+        "value": 10
+      },
+      "datamine": {
+        "value": 0
+      },
+      "fix": {
+        "value": 0
+      },
+      "heal": {
+        "value": 0
+      },
+      "observe": {
+        "value": 0
+      },
+      "persuade": {
+        "value": 0
+      },
+      "street": {
+        "value": 10
+      },
+      "drive": {
+        "value": 0
+      }
+    },
+    "health": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "resolve": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "firewall": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "conditions": {
+      "wounded": false,
+      "fatigued": false,
+      "confused": false,
+      "unnerved": false
+    },
+    "initiativeBonus": 0,
+    "role": "NEO / CITIZEN / MERC",
+    "armor": 10,
+    "minor": false,
+    "description": "<p class=\"ts-stats\"><strong>Type:</strong> NEO / CITIZEN / MERC · <strong>Talents:</strong> Blindside, Bullseye, Combat Senses · <strong>Augments:</strong> Built-in Weapon (Whip), Quickened Reflexes · <strong>Rep / Cred / Lifestyle:</strong> D8 / D8 / D8</p><p>Tonya Ortiz earned the name “Araña” as a child — small, quiet, and more dangerous than she looked. She was scooped up early by the Thoht Gang, drawn in by their prophecy-laced sermons and the commanding charisma of Ma Griggs. Now one of the Crazy 8, the Thoht Gang’s elite enforcers, Araña is a living omen — silent, precise, and swift. She specializes in ambushes and ritualized executions. Every strike she makes is choreographed to honor Ma’s teachings and reinforce her gang’s aura of menace.</p><p class=\"ts-ref\"><em>Terminal State, p. 260-266</em></p>",
+    "notes": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "35a72f79542e85f1",
+  "sort": 14,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!actors!e0f95c6365867d2f",
+  "prototypeToken": {
+    "name": "Tonya \"Araña\" Ortiz",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "resolve"
+    }
+  }
+}

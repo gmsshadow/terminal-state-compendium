@@ -1,0 +1,65 @@
+{
+  "_id": "3b157eeb872e73e1",
+  "name": "Scooter/Tuktuk",
+  "type": "vehicle",
+  "img": "icons/svg/wingfoot.svg",
+  "system": {
+    "kind": "vehicle",
+    "type": "Scooter/Tuktuk",
+    "maneuverability": 8,
+    "hull": {
+      "value": 3,
+      "max": 3
+    },
+    "armor": 6,
+    "ssp": 2,
+    "speed": 6,
+    "range": "6/2",
+    "fuel": 12,
+    "size": "Compact",
+    "cc": 3,
+    "cargo": "Occupancy 3",
+    "upgrades": "",
+    "wrecked": false,
+    "description": "<p class=\"ts-stats\"><strong>Speed (on/off-road):</strong> 6/2 · <strong>Occupancy:</strong> 3 · <strong>Spec:</strong> C · <strong>Cost:</strong> D8</p><p>Scooters/Tuktuks are easily modified and receive 4 Upgrades as if they were one size category larger (i.e. midsize).</p><p class=\"ts-ref\"><em>Terminal State, p. 104-106</em></p>"
+  },
+  "items": [],
+  "effects": [],
+  "folder": "8c9670581f35a945",
+  "sort": 4,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!actors!3b157eeb872e73e1",
+  "prototypeToken": {
+    "name": "Scooter/Tuktuk",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/wingfoot.svg"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "hull"
+    },
+    "bar2": {
+      "attribute": null
+    }
+  }
+}

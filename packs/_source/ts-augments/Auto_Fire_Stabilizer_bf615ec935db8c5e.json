@@ -1,0 +1,36 @@
+{
+  "_id": "bf615ec935db8c5e",
+  "name": "Auto-Fire Stabilizer",
+  "type": "augment",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+    "kind": "cybernetic",
+    "spec": "consumer",
+    "location": "arm",
+    "effects": "↑1 Step to ranged combat when rolling for automatic fire, ignoring the first bane rolled.",
+    "load": 1,
+    "shutdown": false,
+    "description": "<p class=\"ts-stats\"><strong>Location:</strong> A/T · <strong>Spec:</strong> C · <strong>Cost:</strong> D8</p><p><em>↑1 Step to ranged combat when rolling for automatic fire, ignoring the first bane rolled.</em></p><p>Firing full-auto is the only way to get the job done, in your opinion. ↑1 Step to ranged combat attacks when firing full-auto. Ignore the first bane (1) when rolling for automatic fire. When firing a weapon with the High Capacity upgrade, ignore the first two banes.</p><p class=\"ts-ref\"><em>Terminal State, p. 77-80</em></p>"
+  },
+  "effects": [],
+  "folder": "ee132e2bbce8c35a",
+  "sort": 2,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8",
+      "location": "A/T"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!bf615ec935db8c5e"
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "caef4d7a5601311c",
+  "name": "Social Matrix Error",
+  "type": "injury",
+  "img": "icons/svg/hazard.svg",
+  "system": {
+    "kind": "fabricant",
+    "location": "",
+    "lethal": false,
+    "timeLimit": "",
+    "effect": "↓1 Step to COOL rolls.",
+    "healing": "D6 days",
+    "permanent": false,
+    "description": "<p class=\"ts-stats\"><strong>D10:</strong> 3-4 · <strong>Repair time:</strong> D6</p><p>↓1 Step to COOL rolls.</p><p class=\"ts-ref\"><em>Terminal State, p. 249</em></p>"
+  },
+  "effects": [],
+  "folder": "510f4b4b72c02843",
+  "sort": 1,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!caef4d7a5601311c"
+}

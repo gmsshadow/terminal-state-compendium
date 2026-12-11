@@ -1,0 +1,32 @@
+{
+  "_id": "1559149dbfd9a4a4",
+  "name": "Broken neck",
+  "type": "injury",
+  "img": "icons/svg/blood.svg",
+  "system": {
+    "kind": "physical",
+    "location": "head",
+    "lethal": true,
+    "timeLimit": "stretch",
+    "effect": "Prone and immobile",
+    "healing": "4D6 days",
+    "permanent": false,
+    "description": "<p class=\"ts-stats\"><strong>D10:</strong> B 9 · <strong>Fatal:</strong> Yes · <strong>Time limit:</strong> Stretch · <strong>Recovery:</strong> 4D6</p><p>Prone and immobile</p><p><strong>Time limit:</strong> a lethal injury needs an ENDURE roll each time the limit passes, or you die. A successful HEAL roll (taking the same time) raises the time limit one category; a treated shift-limit injury is no longer lethal.</p><p class=\"ts-ref\"><em>Terminal State, p. 246-248</em></p>"
+  },
+  "effects": [],
+  "folder": "a808274f6d46ff5a",
+  "sort": 7,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!1559149dbfd9a4a4"
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "fdb4c2cd544ace75",
+  "name": "Memory Banks Damaged",
+  "type": "injury",
+  "img": "icons/svg/hazard.svg",
+  "system": {
+    "kind": "fabricant",
+    "location": "",
+    "lethal": false,
+    "timeLimit": "",
+    "effect": "The Fabricant loses all memory, and cannot recollect who it or the other characters are. The effect should be roleplayed.",
+    "healing": "3D6 days",
+    "permanent": false,
+    "description": "<p class=\"ts-stats\"><strong>D10:</strong> 9 · <strong>Repair time:</strong> 3D6</p><p>The Fabricant loses all memory, and cannot recollect who it or the other characters are. The effect should be roleplayed.</p><p class=\"ts-ref\"><em>Terminal State, p. 249</em></p>"
+  },
+  "effects": [],
+  "folder": "510f4b4b72c02843",
+  "sort": 4,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!fdb4c2cd544ace75"
+}

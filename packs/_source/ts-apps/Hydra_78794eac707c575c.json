@@ -1,0 +1,35 @@
+{
+  "_id": "78794eac707c575c",
+  "name": "Hydra",
+  "type": "app",
+  "img": "icons/svg/lightning.svg",
+  "system": {
+    "bpl": 3,
+    "type": "Decoder",
+    "range": "Short",
+    "rt": "Instant",
+    "lt": "Standard",
+    "skill": "datamine",
+    "description": "<p class=\"ts-stats\"><strong>Type:</strong> Decoder · <strong>BPL:</strong> 3 · <strong>Range:</strong> Short · <strong>RT:</strong> Instant · <strong>LT:</strong> Standard · <strong>Cost:</strong> D12</p><p><em>Basically a WARHAMMER with multiple heads. Each with its own attack.</em></p><p>When rolling to launch HYDRA, each extra success adds a head. A separate hacking/attack roll is made for each head. Extra successes on this separate roll do not create more heads, but each successful attack weakens the opposing Firewall or SSP, making the next head’s attack easier. Each head does BPL breach damage to the target's Firewall.</p><p class=\"ts-ref\"><em>Terminal State, p. 125-131</em></p>"
+  },
+  "effects": [],
+  "folder": "c3874ca89476b5a0",
+  "sort": 8,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D12"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!78794eac707c575c"
+}

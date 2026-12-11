@@ -1,0 +1,32 @@
+{
+  "_id": "3dfe0af250f6e4ac",
+  "name": "Combat Senses",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "kind": "professional",
+    "boost": "1 Style",
+    "concept": "",
+    "description": "<p class=\"ts-stats\"><strong>Profession:</strong> Merc · <strong>Summary:</strong> ↑1 Step on OBSERVE or STEALTH for sneak attacks or ambushes.</p><p>The hairs on the back of your neck stand up when enemies lurk nearby. You have a ↑1 Step on OBSERVE when trying to spot a sneak attack or ambush (or STEALTH when setting one up).</p><p class=\"ts-ref\"><em>Terminal State, p. 68-70</em></p>"
+  },
+  "effects": [],
+  "folder": "74312146319c123d",
+  "sort": 4,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "profession": "Merc"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!3dfe0af250f6e4ac"
+}

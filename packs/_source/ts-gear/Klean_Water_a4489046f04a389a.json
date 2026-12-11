@@ -1,0 +1,37 @@
+{
+  "_id": "a4489046f04a389a",
+  "name": "Klean™ Water",
+  "type": "gear",
+  "img": "icons/svg/tankard.svg",
+  "system": {
+    "effects": "",
+    "spec": "consumer",
+    "weight": 1.0,
+    "quantity": 1,
+    "accuracy": 0,
+    "accuracyMax": 0,
+    "skill": "",
+    "equipped": true,
+    "description": "<p class=\"ts-stats\"><strong>Weight:</strong> 1 · <strong>Cost:</strong> D10</p><p>If you can afford it, you don't have to drink the alternative. Brought to you by Kanopy.</p><p class=\"ts-ref\"><em>Terminal State, p. 114</em></p>"
+  },
+  "effects": [],
+  "folder": "5736272d42cc9b62",
+  "sort": 5,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D10"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!a4489046f04a389a"
+}

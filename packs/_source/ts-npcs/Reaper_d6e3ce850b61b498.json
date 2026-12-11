@@ -1,0 +1,168 @@
+{
+  "_id": "d6e3ce850b61b498",
+  "name": "Reaper",
+  "type": "npc",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "attributes": {
+      "body": {
+        "max": 10
+      },
+      "flex": {
+        "max": 10
+      },
+      "tech": {
+        "max": 8
+      },
+      "cool": {
+        "max": 10
+      }
+    },
+    "skills": {
+      "endure": {
+        "value": 10
+      },
+      "force": {
+        "value": 0
+      },
+      "melee": {
+        "value": 10
+      },
+      "agility": {
+        "value": 0
+      },
+      "shoot": {
+        "value": 8
+      },
+      "stealth": {
+        "value": 0
+      },
+      "datamine": {
+        "value": 0
+      },
+      "fix": {
+        "value": 0
+      },
+      "heal": {
+        "value": 0
+      },
+      "observe": {
+        "value": 0
+      },
+      "persuade": {
+        "value": 0
+      },
+      "street": {
+        "value": 0
+      },
+      "drive": {
+        "value": 0
+      }
+    },
+    "health": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "resolve": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "firewall": {
+      "damage": 0,
+      "bonus": 1
+    },
+    "conditions": {
+      "wounded": false,
+      "fatigued": false,
+      "confused": false,
+      "unnerved": false
+    },
+    "initiativeBonus": 0,
+    "role": "Reaper",
+    "armor": 10,
+    "minor": true,
+    "description": "<p class=\"ts-stats\"><strong>Key skills:</strong> Endure 10, Melee 10, Shoot 8 · <strong>Attack:</strong> DMG 3 / CT 3 / ACC/REL D10</p><p class=\"ts-ref\"><em>Terminal State, p. 265</em></p>",
+    "notes": ""
+  },
+  "items": [
+    {
+      "name": "Ranged Attack",
+      "type": "weapon",
+      "img": "icons/svg/target.svg",
+      "effects": [],
+      "sort": 0,
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "system": {
+        "description": "",
+        "category": "ranged",
+        "type": "Ranged Attack",
+        "skill": "shoot",
+        "damage": 3,
+        "critThreshold": 3,
+        "accuracy": 10,
+        "accuracyMax": 10,
+        "ammo": 8,
+        "reloads": {
+          "value": 0,
+          "max": 0
+        },
+        "projectile": "",
+        "range": "Medium",
+        "size": "standard",
+        "grip": "",
+        "spec": "consumer",
+        "upgrades": "",
+        "features": "",
+        "equipped": true
+      },
+      "_id": "3b46b5101111c857",
+      "_key": "!actors.items!d6e3ce850b61b498.3b46b5101111c857",
+      "folder": null
+    }
+  ],
+  "effects": [],
+  "folder": "00fa3378b9a147a5",
+  "sort": 12,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!actors!d6e3ce850b61b498",
+  "prototypeToken": {
+    "name": "Reaper",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "resolve"
+    }
+  }
+}

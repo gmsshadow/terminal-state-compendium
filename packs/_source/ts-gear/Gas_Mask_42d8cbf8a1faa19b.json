@@ -1,0 +1,37 @@
+{
+  "_id": "42d8cbf8a1faa19b",
+  "name": "Gas Mask",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "effects": "",
+    "spec": "consumer",
+    "weight": 1.0,
+    "quantity": 1,
+    "accuracy": 0,
+    "accuracyMax": 0,
+    "skill": "",
+    "equipped": true,
+    "description": "<p class=\"ts-stats\"><strong>Weight:</strong> 1 · <strong>Cost:</strong> D8</p><p>A mask with a protective visor and respirator. The filter lasts for one to three days depending on the toxicity of the environment. Replacement filter, COST: D6.</p><p class=\"ts-ref\"><em>Terminal State, p. 112</em></p>"
+  },
+  "effects": [],
+  "folder": "7e2eb24a217ac187",
+  "sort": 11,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!42d8cbf8a1faa19b"
+}

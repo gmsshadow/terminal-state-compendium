@@ -1,0 +1,37 @@
+{
+  "_id": "c506dbdb1e6bea51",
+  "name": "Medikit, Advanced",
+  "type": "gear",
+  "img": "icons/svg/heal.svg",
+  "system": {
+    "effects": "↑2 Step to HEAL",
+    "spec": "consumer",
+    "weight": 2.0,
+    "quantity": 1,
+    "accuracy": 0,
+    "accuracyMax": 0,
+    "skill": "heal",
+    "equipped": true,
+    "description": "<p class=\"ts-stats\"><strong>Effect:</strong> ↑2 Step to HEAL · <strong>Weight:</strong> 2 · <strong>Cost:</strong> D10</p><p>A comprehensive, all-in-one medical solution designed for any situation.</p><p class=\"ts-ref\"><em>Terminal State, p. 116</em></p>"
+  },
+  "effects": [],
+  "folder": "265f402fc8aa1b4f",
+  "sort": 11,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D10"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!c506dbdb1e6bea51"
+}

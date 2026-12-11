@@ -1,0 +1,65 @@
+{
+  "_id": "38eba8c708fb01a3",
+  "name": "Supercar",
+  "type": "vehicle",
+  "img": "icons/svg/wingfoot.svg",
+  "system": {
+    "kind": "vehicle",
+    "type": "Supercar",
+    "maneuverability": 12,
+    "hull": {
+      "value": 3,
+      "max": 3
+    },
+    "armor": 6,
+    "ssp": 5,
+    "speed": 15,
+    "range": "15/0",
+    "fuel": 6,
+    "size": "Midsize",
+    "cc": 4,
+    "cargo": "Occupancy 2",
+    "upgrades": "",
+    "wrecked": false,
+    "description": "<p class=\"ts-stats\"><strong>Speed (on/off-road):</strong> 15/0 · <strong>Occupancy:</strong> 2 · <strong>Spec:</strong> R · <strong>Cost:</strong> D12</p><p>Drivers of Supercars roll two maneuver dice when they choose Pursue/Flee in a chase.</p><p class=\"ts-ref\"><em>Terminal State, p. 104-106</em></p>"
+  },
+  "items": [],
+  "effects": [],
+  "folder": "8c9670581f35a945",
+  "sort": 8,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D12"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!actors!38eba8c708fb01a3",
+  "prototypeToken": {
+    "name": "Supercar",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/wingfoot.svg"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "hull"
+    },
+    "bar2": {
+      "attribute": null
+    }
+  }
+}

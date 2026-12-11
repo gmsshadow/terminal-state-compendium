@@ -1,0 +1,28 @@
+{
+  "_id": "d22893ccc1acfc15",
+  "name": "Subterfuge",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "kind": "concept",
+    "boost": "",
+    "concept": "ghost",
+    "description": "<p>Anyone can sneak into a house late at night or disappear into a bustling crowd. But you seem to vanish from plain sight, or appear from thin air. Can you walk through walls? No. But you are a GHOST.</p><p><strong>Concept:</strong> Ghost. PCs start with one of the three abilities below; the others can be bought with AP. Concept abilities can't be Boosted.</p><ul><li><strong>Silent as the Grave:</strong> Every move you make is quiet and calculated. You have a ↑1 Step on all STEALTH and DRIVE rolls.</li><li><strong>A Life in the Shadows:</strong> You know how to make your way through busy streets and narrow alleys. You get a ↑1 Step on all STREET and Chase Maneuver rolls.</li><li><strong>Death-Defying Feat:</strong> You have a knack for finding your way out of a tight spot. By spending one Style, you receive an automatic critical success on a FLEX skill test of your choice. It counts as if you had rolled three successes.</li></ul><p class=\"ts-ref\"><em>Terminal State, p. 66-67</em></p>"
+  },
+  "effects": [],
+  "folder": "478bb97324f3c818",
+  "sort": 7,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!d22893ccc1acfc15"
+}

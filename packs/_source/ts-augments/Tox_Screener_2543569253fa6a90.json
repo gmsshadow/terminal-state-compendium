@@ -1,0 +1,36 @@
+{
+  "_id": "2543569253fa6a90",
+  "name": "Tox-Screener",
+  "type": "augment",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+    "kind": "biomorphic",
+    "spec": "consumer",
+    "location": "head",
+    "effects": "↑1 Step to ENDURE versus toxins and improved resistance to radiation.",
+    "load": 1,
+    "shutdown": false,
+    "description": "<p class=\"ts-stats\"><strong>Location:</strong> H/T · <strong>Cost:</strong> D10</p><p><em>↑1 Step to ENDURE versus toxins and improved resistance to radiation.</em></p><p>The environments outside the terminals and arcoplexes are often contaminated with radiation, toxins, or other pollutants. Gas masks and antitoxins are available but the savvy traveler will opt for a more permanent solution. A TOX-SCREENER allows you to treat the radiation level of an area as if it were one level lower. It also gives you a ↑1 Step to ENDURE versus all toxins.</p><p class=\"ts-ref\"><em>Terminal State, p. 80-81</em></p>"
+  },
+  "effects": [],
+  "folder": "ec4b8a0ca00e31bc",
+  "sort": 14,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D10",
+      "location": "H/T"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!2543569253fa6a90"
+}

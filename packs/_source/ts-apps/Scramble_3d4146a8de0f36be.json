@@ -1,0 +1,35 @@
+{
+  "_id": "3d4146a8de0f36be",
+  "name": "Scramble",
+  "type": "app",
+  "img": "icons/svg/lightning.svg",
+  "system": {
+    "bpl": 2,
+    "type": "Hijacker",
+    "range": "Medium",
+    "rt": "Round",
+    "lt": "Standard",
+    "skill": "datamine",
+    "description": "<p class=\"ts-stats\"><strong>Type:</strong> Hijacker · <strong>BPL:</strong> 2 · <strong>Range:</strong> Medium · <strong>RT:</strong> Round · <strong>LT:</strong> Standard · <strong>Cost:</strong> D10</p><p><em>The target gets its wires crossed and can no longer take a particular course of action.</em></p><p>The app SCRAMBLES the GPS of the target for a round, causing the target to veer off course and potentially crash (at the Referee's discretion). This effect can be divided between multiple targets – one additional target per extra success.</p><p class=\"ts-ref\"><em>Terminal State, p. 125-131</em></p>"
+  },
+  "effects": [],
+  "folder": "4a988892afacdd73",
+  "sort": 22,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D10"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!3d4146a8de0f36be"
+}

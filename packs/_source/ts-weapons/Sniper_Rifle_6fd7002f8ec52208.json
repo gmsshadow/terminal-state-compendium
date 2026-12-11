@@ -1,0 +1,50 @@
+{
+  "_id": "6fd7002f8ec52208",
+  "name": "Sniper Rifle",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "category": "ranged",
+    "type": "Rifle",
+    "skill": "shoot",
+    "damage": 3,
+    "critThreshold": 2,
+    "accuracy": 12,
+    "accuracyMax": 12,
+    "ammo": 0,
+    "reloads": {
+      "value": 0,
+      "max": 0
+    },
+    "projectile": "Standard",
+    "range": "Extreme",
+    "size": "standard",
+    "grip": "1-2H",
+    "spec": "consumer",
+    "upgrades": "Lengthened, Silenced, Single Shot",
+    "features": "One-shot",
+    "equipped": true,
+    "description": "<p class=\"ts-stats\"><strong>Damage:</strong> 3 · <strong>CT:</strong> 2 · <strong>ACC/REL:</strong> D12 · <strong>Ammo:</strong> One-shot · <strong>Range:</strong> Extreme · <strong>Size:</strong> Standard · <strong>Grip:</strong> 1-2H · <strong>Spec:</strong> C · <strong>Cost:</strong> D10</p><p class=\"ts-stats\"><strong>Upgrades:</strong> Lengthened, Silenced, Single Shot</p><p>A high-powered, long-range precision weapon designed for surgical takedowns from extreme distances. Manufacturer: Raptor.</p><p class=\"ts-ref\"><em>Terminal State, p. 92, 96</em></p>"
+  },
+  "effects": [],
+  "folder": "d4081adc9346a858",
+  "sort": 3,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D10",
+      "weight": "Standard"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!6fd7002f8ec52208"
+}

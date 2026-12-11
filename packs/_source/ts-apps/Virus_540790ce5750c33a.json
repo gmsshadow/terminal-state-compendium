@@ -1,0 +1,35 @@
+{
+  "_id": "540790ce5750c33a",
+  "name": "Virus",
+  "type": "app",
+  "img": "icons/svg/lightning.svg",
+  "system": {
+    "bpl": 3,
+    "type": "Basic",
+    "range": "Short",
+    "rt": "Varies",
+    "lt": "Hackathon",
+    "skill": "datamine",
+    "description": "<p class=\"ts-stats\"><strong>Type:</strong> Basic · <strong>BPL:</strong> 3 · <strong>Range:</strong> Short · <strong>RT:</strong> Varies · <strong>LT:</strong> Hackathon · <strong>Cost:</strong> —</p><p><em>Infect a target with an app to be triggered at a later time. Requires a Hackathon.</em></p><p>Only HACKERS (sorry, no scriptkiddies allowed) can infect devices or systems (or even other people) with a VIRUS. You perform a hack like any other, but the target is “infected” with a viral app that can be triggered later. The dormancy period of the virus is determined by the number of extra successes rolled. One extra success means the hack remains for one day, or until the VIRUS is triggered (whichever comes first). Two successes means the VIRUS remains in place until it is triggered. Three or more binds the VIRUS to the chosen target indefinitely (unless expunged), and it can be triggered once per day. You can program the VIRUS in whatever manner you wish. You decide how the VIRUS is triggered. Common methods include a certain command being given, or the infected device being activated or deactivated. Once the VIRUS has triggered, it works just like the source app or hack would normally. Puppeteers often choose a living host to infect with a VIRUS.</p><p class=\"ts-ref\"><em>Terminal State, p. 125-131</em></p>"
+  },
+  "effects": [],
+  "folder": "80e6d989105d6048",
+  "sort": 31,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "—"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!540790ce5750c33a"
+}

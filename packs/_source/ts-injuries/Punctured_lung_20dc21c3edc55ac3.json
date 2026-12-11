@@ -1,0 +1,32 @@
+{
+  "_id": "20dc21c3edc55ac3",
+  "name": "Punctured lung",
+  "type": "injury",
+  "img": "icons/svg/blood.svg",
+  "system": {
+    "kind": "physical",
+    "location": "torso",
+    "lethal": true,
+    "timeLimit": "shift",
+    "effect": "↓2 Step to ENDURE and AGILITY, ↓1 Step while healing",
+    "healing": "2D6 days",
+    "permanent": false,
+    "description": "<p class=\"ts-stats\"><strong>D10:</strong> P 6-7, S 6-7 · <strong>Fatal:</strong> Yes · <strong>Time limit:</strong> Shift · <strong>Recovery:</strong> 2D6</p><p>↓2 Step to ENDURE and AGILITY, ↓1 Step while healing</p><p><strong>Time limit:</strong> a lethal injury needs an ENDURE roll each time the limit passes, or you die. A successful HEAL roll (taking the same time) raises the time limit one category; a treated shift-limit injury is no longer lethal.</p><p class=\"ts-ref\"><em>Terminal State, p. 246-248</em></p>"
+  },
+  "effects": [],
+  "folder": "b6aced59bdc763a6",
+  "sort": 5,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!20dc21c3edc55ac3"
+}

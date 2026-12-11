@@ -1,0 +1,32 @@
+{
+  "_id": "c4fd360436ff74e3",
+  "name": "Slashed neck or crushed windpipe",
+  "type": "injury",
+  "img": "icons/svg/blood.svg",
+  "system": {
+    "kind": "physical",
+    "location": "head",
+    "lethal": true,
+    "timeLimit": "round",
+    "effect": "↓2 Step to ENDURE and AGILITY",
+    "healing": "2D6 days",
+    "permanent": false,
+    "description": "<p class=\"ts-stats\"><strong>D10:</strong> P 10, S 10, B 10 · <strong>Fatal:</strong> Yes · <strong>Time limit:</strong> Round · <strong>Recovery:</strong> 2D6</p><p>↓2 Step to ENDURE and AGILITY</p><p><strong>Time limit:</strong> a lethal injury needs an ENDURE roll each time the limit passes, or you die. A successful HEAL roll (taking the same time) raises the time limit one category; a treated shift-limit injury is no longer lethal.</p><p class=\"ts-ref\"><em>Terminal State, p. 246-248</em></p>"
+  },
+  "effects": [],
+  "folder": "a808274f6d46ff5a",
+  "sort": 8,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!c4fd360436ff74e3"
+}

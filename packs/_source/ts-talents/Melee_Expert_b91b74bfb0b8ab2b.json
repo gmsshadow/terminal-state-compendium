@@ -1,0 +1,32 @@
+{
+  "_id": "b91b74bfb0b8ab2b",
+  "name": "Melee Expert",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "kind": "professional",
+    "boost": "1 Style",
+    "concept": "",
+    "description": "<p class=\"ts-stats\"><strong>Profession:</strong> Ronin · <strong>Summary:</strong> You are exceptionally skilled at MELEE combat.</p><p>You know your weapon like the back of your hand. You get a ↑1 Step on all attack rolls with a specific type of melee weapon. This talent can be purchased multiple times, but a different melee weapon type must be selected each time.</p><p class=\"ts-ref\"><em>Terminal State, p. 68-70</em></p>"
+  },
+  "effects": [],
+  "folder": "74312146319c123d",
+  "sort": 15,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "profession": "Ronin"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!b91b74bfb0b8ab2b"
+}

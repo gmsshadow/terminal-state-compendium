@@ -1,0 +1,168 @@
+{
+  "_id": "b6aba10329af252b",
+  "name": "Sysop",
+  "type": "npc",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "attributes": {
+      "body": {
+        "max": 6
+      },
+      "flex": {
+        "max": 8
+      },
+      "tech": {
+        "max": 10
+      },
+      "cool": {
+        "max": 8
+      }
+    },
+    "skills": {
+      "endure": {
+        "value": 0
+      },
+      "force": {
+        "value": 0
+      },
+      "melee": {
+        "value": 0
+      },
+      "agility": {
+        "value": 0
+      },
+      "shoot": {
+        "value": 0
+      },
+      "stealth": {
+        "value": 0
+      },
+      "datamine": {
+        "value": 10
+      },
+      "fix": {
+        "value": 0
+      },
+      "heal": {
+        "value": 0
+      },
+      "observe": {
+        "value": 8
+      },
+      "persuade": {
+        "value": 0
+      },
+      "street": {
+        "value": 8
+      },
+      "drive": {
+        "value": 0
+      }
+    },
+    "health": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "resolve": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "firewall": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "conditions": {
+      "wounded": false,
+      "fatigued": false,
+      "confused": false,
+      "unnerved": false
+    },
+    "initiativeBonus": 0,
+    "role": "Sysop",
+    "armor": 6,
+    "minor": true,
+    "description": "<p class=\"ts-stats\"><strong>Key skills:</strong> Data 10, Observe 8, Street 8 · <strong>Attack:</strong> DMG 2 / CT 4 / ACC/REL D8</p><p class=\"ts-ref\"><em>Terminal State, p. 265</em></p>",
+    "notes": ""
+  },
+  "items": [
+    {
+      "name": "Ranged Attack",
+      "type": "weapon",
+      "img": "icons/svg/target.svg",
+      "effects": [],
+      "sort": 0,
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "system": {
+        "description": "",
+        "category": "ranged",
+        "type": "Ranged Attack",
+        "skill": "shoot",
+        "damage": 2,
+        "critThreshold": 4,
+        "accuracy": 8,
+        "accuracyMax": 8,
+        "ammo": 8,
+        "reloads": {
+          "value": 0,
+          "max": 0
+        },
+        "projectile": "",
+        "range": "Medium",
+        "size": "standard",
+        "grip": "",
+        "spec": "consumer",
+        "upgrades": "",
+        "features": "",
+        "equipped": true
+      },
+      "_id": "05a42355d61739c6",
+      "_key": "!actors.items!b6aba10329af252b.05a42355d61739c6",
+      "folder": null
+    }
+  ],
+  "effects": [],
+  "folder": "00fa3378b9a147a5",
+  "sort": 18,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!actors!b6aba10329af252b",
+  "prototypeToken": {
+    "name": "Sysop",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "resolve"
+    }
+  }
+}

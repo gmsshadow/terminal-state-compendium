@@ -1,0 +1,32 @@
+{
+  "_id": "8299bc7ee5650392",
+  "name": "Lucky",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "kind": "professional",
+    "boost": "1 Style",
+    "concept": "",
+    "description": "<p class=\"ts-stats\"><strong>Profession:</strong> Combathlete · <strong>Summary:</strong> You are harder to critically injure.</p><p>No matter what horrible situations you end up in, you always seem to make it out unscathed. When you receive a critical injury, you roll twice and choose the result that you prefer. NOTE: The rules for this talent can be applied for hacking Glitches as well.</p><p class=\"ts-ref\"><em>Terminal State, p. 68-70</em></p>"
+  },
+  "effects": [],
+  "folder": "74312146319c123d",
+  "sort": 13,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "profession": "Combathlete"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!8299bc7ee5650392"
+}

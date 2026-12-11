@@ -1,0 +1,32 @@
+{
+  "_id": "95f83ca418733b39",
+  "name": "Catatonic",
+  "type": "injury",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "kind": "mental",
+    "location": "",
+    "lethal": false,
+    "timeLimit": "",
+    "effect": "Immobile and non-responsive, when recovered roll for another trauma (the new trauma has effects and recovery time as normal) – if catatonic is rolled again the catatonic state becomes permanent",
+    "healing": "2D6 days",
+    "permanent": false,
+    "description": "<p class=\"ts-stats\"><strong>D10:</strong> 10+ · <strong>Recovery:</strong> 2D6 days</p><p>Immobile and non-responsive, when recovered roll for another trauma (the new trauma has effects and recovery time as normal) – if catatonic is rolled again the catatonic state becomes permanent</p><p class=\"ts-ref\"><em>Terminal State, p. 248</em></p>"
+  },
+  "effects": [],
+  "folder": "928b4b13bfe58ccc",
+  "sort": 9,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!95f83ca418733b39"
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "7ba53f8a48532338",
+  "name": "Lethal head trauma (describe)",
+  "type": "injury",
+  "img": "icons/svg/blood.svg",
+  "system": {
+    "kind": "physical",
+    "location": "head",
+    "lethal": true,
+    "timeLimit": "",
+    "effect": "Death",
+    "healing": "",
+    "permanent": false,
+    "description": "<p class=\"ts-stats\"><strong>D10:</strong> P 11+, S 11+, B 11+ · <strong>Fatal:</strong> Yes · <strong>Time limit:</strong> Instant (no ENDURE roll) · <strong>Recovery:</strong> —</p><p>Death</p><p class=\"ts-ref\"><em>Terminal State, p. 246-248</em></p>"
+  },
+  "effects": [],
+  "folder": "a808274f6d46ff5a",
+  "sort": 9,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!7ba53f8a48532338"
+}

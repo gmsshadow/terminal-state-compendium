@@ -1,0 +1,32 @@
+{
+  "_id": "c44166175e2d1d1a",
+  "name": "Severed or crushed leg",
+  "type": "injury",
+  "img": "icons/svg/blood.svg",
+  "system": {
+    "kind": "physical",
+    "location": "leg",
+    "lethal": true,
+    "timeLimit": "stretch",
+    "effect": "Prone, without assistance can only crawl and ↓2 Step to AGILITY",
+    "healing": "",
+    "permanent": true,
+    "description": "<p class=\"ts-stats\"><strong>D10:</strong> S 10+, B 10+ · <strong>Fatal:</strong> Yes · <strong>Time limit:</strong> Stretch · <strong>Recovery:</strong> Permanent</p><p>Prone, without assistance can only crawl and ↓2 Step to AGILITY</p><p><strong>Time limit:</strong> a lethal injury needs an ENDURE roll each time the limit passes, or you die. A successful HEAL roll (taking the same time) raises the time limit one category; a treated shift-limit injury is no longer lethal.</p><p class=\"ts-ref\"><em>Terminal State, p. 246-248</em></p>"
+  },
+  "effects": [],
+  "folder": "fa5ddea407607add",
+  "sort": 9,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!c44166175e2d1d1a"
+}

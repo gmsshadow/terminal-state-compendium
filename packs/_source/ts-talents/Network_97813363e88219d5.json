@@ -1,0 +1,28 @@
+{
+  "_id": "97813363e88219d5",
+  "name": "Network",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "kind": "concept",
+    "boost": "",
+    "concept": "factor",
+    "description": "<p>It&#x27;s not what you know, it&#x27;s who you know that matters. And as a FACTOR, you make it your business to know everyone. You have connections everywhere. Connections who owe you a favor or have secrets that only you know.</p><p><strong>Concept:</strong> Factor. PCs start with one of the three abilities below; the others can be bought with AP. Concept abilities can't be Boosted.</p><ul><li><strong>Legitimate Business:</strong> You add 3 CP to your Contact Pool.</li><li><strong>Make &#x27;em Talk:</strong> You have a ↑1 Step on all PERSUADE and STREET rolls.</li><li><strong>I Got a Guy:</strong> By spending Style, you can find a useful contact (rank equal to amount of Style spent) anywhere. Your contact will protect you, lend you gear or vouch for you without you having to roll a test. This is a temporary contact and does not add to your list of contacts - unless you have CP to spend and choose to do so.</li></ul><p class=\"ts-ref\"><em>Terminal State, p. 66-67</em></p>"
+  },
+  "effects": [],
+  "folder": "478bb97324f3c818",
+  "sort": 5,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!97813363e88219d5"
+}

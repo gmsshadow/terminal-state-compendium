@@ -1,0 +1,36 @@
+{
+  "_id": "716894339811424b",
+  "name": "Mind-Body Bridge",
+  "type": "augment",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+    "kind": "biomorphic",
+    "spec": "consumer",
+    "location": "head",
+    "effects": "Improved healing rate and +2 Resolve.",
+    "load": 1,
+    "shutdown": false,
+    "description": "<p class=\"ts-stats\"><strong>Location:</strong> H · <strong>Cost:</strong> D12</p><p><em>Improved healing rate and +2 Resolve.</em></p><p>By harnessing the untapped power of the mind, you heal rapidly and recover remarkably quickly, even from mental trauma. The time to heal is halved, except for critical injuries, and you get +2 Resolve.</p><p class=\"ts-ref\"><em>Terminal State, p. 80-81</em></p>"
+  },
+  "effects": [],
+  "folder": "ec4b8a0ca00e31bc",
+  "sort": 11,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D12",
+      "location": "H"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!716894339811424b"
+}

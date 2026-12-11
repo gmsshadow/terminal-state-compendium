@@ -1,0 +1,50 @@
+{
+  "_id": "f313bbd67646a136",
+  "name": "Hand Cannon",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "category": "ranged",
+    "type": "Hand Cannon",
+    "skill": "shoot",
+    "damage": 3,
+    "critThreshold": 2,
+    "accuracy": 10,
+    "accuracyMax": 10,
+    "ammo": 8,
+    "reloads": {
+      "value": 0,
+      "max": 0
+    },
+    "projectile": "Standard",
+    "range": "Medium",
+    "size": "light",
+    "grip": "1H",
+    "spec": "consumer",
+    "upgrades": "",
+    "features": "",
+    "equipped": true,
+    "description": "<p class=\"ts-stats\"><strong>Damage:</strong> 3 · <strong>CT:</strong> 2 · <strong>ACC/REL:</strong> D10 · <strong>Ammo:</strong> D8 · <strong>Range:</strong> Medium · <strong>Size:</strong> Light · <strong>Grip:</strong> 1H · <strong>Spec:</strong> C · <strong>Cost:</strong> D8</p><p>Hand Cannons are designed to intimidate, giving a ↑1 Step to PERSUADE when wielded in a threatening manner.</p><p class=\"ts-ref\"><em>Terminal State, p. 88-89</em></p>"
+  },
+  "effects": [],
+  "folder": "720380504135b46b",
+  "sort": 2,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8",
+      "weight": "Light"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!f313bbd67646a136"
+}

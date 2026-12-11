@@ -1,0 +1,266 @@
+{
+  "_id": "fcc109d52d93b42b",
+  "name": "Crit: Mental",
+  "img": "icons/svg/d10-grey.svg",
+  "description": "<p>Mental trauma (Terminal State table 13.6.5), rolled when Resolve reaches zero.</p>",
+  "results": [
+    {
+      "_id": "6081d7f4dff5bf2a",
+      "type": "document",
+      "name": "Nervous tremors",
+      "img": "icons/svg/daze.svg",
+      "description": "<p>↓1 Step to SHOOT and HEAL</p>",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!fcc109d52d93b42b.6081d7f4dff5bf2a",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.e2a666f92de637f1"
+    },
+    {
+      "_id": "3f0ed32fdd899460",
+      "type": "document",
+      "name": "Anxious",
+      "img": "icons/svg/daze.svg",
+      "description": "<p>↓1 Step to STEALTH and PERSUADE</p>",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!fcc109d52d93b42b.3f0ed32fdd899460",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.d90d62caecd04287"
+    },
+    {
+      "_id": "2b965f63896147a5",
+      "type": "document",
+      "name": "Sullen",
+      "img": "icons/svg/daze.svg",
+      "description": "<p>↓1 Step to PERSUADE and STREET</p>",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!fcc109d52d93b42b.2b965f63896147a5",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.164cecdf50d4c647"
+    },
+    {
+      "_id": "f878fc0cc6d44e96",
+      "type": "document",
+      "name": "Nightmares",
+      "img": "icons/svg/daze.svg",
+      "description": "<p>COOL roll every shift spent sleeping – if failed, the sleep doesn&#x27;t count</p>",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!fcc109d52d93b42b.f878fc0cc6d44e96",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.6060bf355b0e2d82"
+    },
+    {
+      "_id": "056b79af7b0bd9a8",
+      "type": "document",
+      "name": "Nocturnal",
+      "img": "icons/svg/daze.svg",
+      "description": "<p>Sleep only possible during morning and day shifts</p>",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!fcc109d52d93b42b.056b79af7b0bd9a8",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.7994a08f9cc49465"
+    },
+    {
+      "_id": "cd1256bed2230bdd",
+      "type": "document",
+      "name": "Phobia",
+      "img": "icons/svg/daze.svg",
+      "description": "<p>1 stress per round when within short range of the object of your phobia – the phobia should be related to the initial trauma</p>",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!fcc109d52d93b42b.cd1256bed2230bdd",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.304820aa6208327c"
+    },
+    {
+      "_id": "eef18b76acf5e33d",
+      "type": "document",
+      "name": "Dependency",
+      "img": "icons/svg/daze.svg",
+      "description": "<p>1 stress and no recovery of Resolve per shift when not within close range of a particular item, person, location, etc.</p>",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!fcc109d52d93b42b.eef18b76acf5e33d",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.122c3c424a500c32"
+    },
+    {
+      "_id": "1fb4c02b26efc4bd",
+      "type": "document",
+      "name": "Paranoia",
+      "img": "icons/svg/daze.svg",
+      "description": "<p>Effects are to be roleplayed</p>",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!fcc109d52d93b42b.1fb4c02b26efc4bd",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.b7049234be211f43"
+    },
+    {
+      "_id": "14d9128982788165",
+      "type": "document",
+      "name": "Rage",
+      "img": "icons/svg/daze.svg",
+      "description": "<p>COOL roll in stressful situations, failure triggers violent rampage</p>",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!fcc109d52d93b42b.14d9128982788165",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.539d88eab09c4348"
+    },
+    {
+      "_id": "8c79e7f2ffd8f005",
+      "type": "document",
+      "name": "Catatonic",
+      "img": "icons/svg/daze.svg",
+      "description": "<p>Immobile and non-responsive, when recovered roll for another trauma (the new trauma has effects and recovery time as normal) – if catatonic is rolled again the catatonic state becomes permanent</p>",
+      "weight": 1,
+      "range": [
+        10,
+        99
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!fcc109d52d93b42b.8c79e7f2ffd8f005",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.95f83ca418733b39"
+    }
+  ],
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "9d0907fc170f7c58",
+  "sort": 5,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!tables!fcc109d52d93b42b"
+}

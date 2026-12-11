@@ -1,0 +1,28 @@
+{
+  "_id": "264abb4321ea57d0",
+  "name": "Fame",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "kind": "concept",
+    "boost": "",
+    "concept": "idol",
+    "description": "<p>With charm, poise, and talent you inspire your legions of fans. You are their IDOL. They worship and admire you. Desire to be with — or to be — you. So, what will you do with the power you have over people?</p><p><strong>Concept:</strong> Idol. PCs start with one of the three abilities below; the others can be bought with AP. Concept abilities can't be Boosted.</p><ul><li><strong>Cult of Personality:</strong> You are known far and wide, an icon to millions. Add an additional +2 to your Rep (and by extension, your Cred).</li><li><strong>Command Performance:</strong> You have a ↑1 Step on PERSUADE and STREET when attempting to command, taunt, or inspire others.</li><li><strong>Rabid Fanbase:</strong> By spending one Style, you can convince someone to obey you, without having to roll a test. Your request must be reasonable — you can&#x27;t, for example, force an NPC to act completely against their own well-being. This talent can&#x27;t be used on PCs.</li></ul><p class=\"ts-ref\"><em>Terminal State, p. 66-67</em></p>"
+  },
+  "effects": [],
+  "folder": "478bb97324f3c818",
+  "sort": 2,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!264abb4321ea57d0"
+}

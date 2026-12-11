@@ -1,0 +1,65 @@
+{
+  "_id": "e3ff95cb86c9629d",
+  "name": "Spy Drone",
+  "type": "vehicle",
+  "img": "icons/svg/eye.svg",
+  "system": {
+    "kind": "drone",
+    "type": "↑1 Step STEALTH",
+    "maneuverability": 12,
+    "hull": {
+      "value": 2,
+      "max": 2
+    },
+    "armor": 8,
+    "ssp": 4,
+    "speed": 20,
+    "range": "Extreme",
+    "fuel": 0,
+    "size": "Standard",
+    "cc": 0,
+    "cargo": "",
+    "upgrades": "",
+    "wrecked": false,
+    "description": "<p class=\"ts-stats\"><strong>Bonus:</strong> ↑1 Step STEALTH · <strong>Spec:</strong> M · <strong>Cost:</strong> D10 · <strong>Size:</strong> Standard · <strong>Conveyance:</strong> Flight/hover</p><p>A drone can scout for you, follow commands and perform basic actions (depending on drone type and upgrades purchased). The drone follows your orders and can take one action (if acting independently) on your turn in the initiative order. Giving the drone a command is a free action. The bonus is the ↑ Step you add to action tests when you perform the primary skill of the drone with its assistance. When performing its skill independently, roll D8 for both base dice.</p><p class=\"ts-ref\"><em>Terminal State, p. 100-102</em></p>"
+  },
+  "items": [],
+  "effects": [],
+  "folder": "cbf148e2dc7c9ced",
+  "sort": 12,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D10"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!actors!e3ff95cb86c9629d",
+  "prototypeToken": {
+    "name": "Spy Drone",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/eye.svg"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "hull"
+    },
+    "bar2": {
+      "attribute": null
+    }
+  }
+}

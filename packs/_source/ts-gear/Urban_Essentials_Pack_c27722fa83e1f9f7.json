@@ -1,0 +1,37 @@
+{
+  "_id": "c27722fa83e1f9f7",
+  "name": "Urban Essentials Pack",
+  "type": "gear",
+  "img": "icons/svg/chest.svg",
+  "system": {
+    "effects": "",
+    "spec": "consumer",
+    "weight": 2.0,
+    "quantity": 1,
+    "accuracy": 0,
+    "accuracyMax": 0,
+    "skill": "",
+    "equipped": true,
+    "description": "<p class=\"ts-stats\"><strong>Weight:</strong> 2 · <strong>Cost:</strong> D8</p><p>The city will chew you up if you're not ready. This pack gives you a fighting chance. ↑1 Step to STREET once per session.</p><ul><li>Smog Mask (effective against airborne pollution)</li><li>Hygiene Gel (1 tube)</li><li>Bulletproof Pack</li><li>NanoMaid™ Spray (1 aerosol can)</li><li>Knightly Inn Coupon Code (1 night, any location)</li></ul><p class=\"ts-ref\"><em>Terminal State, p. 113</em></p>"
+  },
+  "effects": [],
+  "folder": "5b5b5e6e1e07d475",
+  "sort": 4,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!c27722fa83e1f9f7"
+}

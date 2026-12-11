@@ -1,0 +1,35 @@
+{
+  "_id": "4e880e8f21e56142",
+  "name": "Plate Mail",
+  "type": "app",
+  "img": "icons/svg/lightning.svg",
+  "system": {
+    "bpl": 2,
+    "type": "Decoder",
+    "range": "Self",
+    "rt": "Stretch",
+    "lt": "Standard",
+    "skill": "datamine",
+    "description": "<p class=\"ts-stats\"><strong>Type:</strong> Decoder · <strong>BPL:</strong> 2 · <strong>Range:</strong> Self · <strong>RT:</strong> Stretch · <strong>LT:</strong> Standard · <strong>Cost:</strong> D10</p><p><em>Put it on for your protection. Increases user&#x27;s Firewall.</em></p><p>Add the power level of this app to your Firewall for one stretch, making it easier to resist a rival hacker’s attack. PLATE MAIL can also be sacrificed to negate the effect of a Glitch. Doing so cancels the PLATE MAIL.</p><p class=\"ts-ref\"><em>Terminal State, p. 125-131</em></p>"
+  },
+  "effects": [],
+  "folder": "c3874ca89476b5a0",
+  "sort": 18,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D10"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!4e880e8f21e56142"
+}

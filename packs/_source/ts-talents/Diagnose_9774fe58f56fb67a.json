@@ -1,0 +1,28 @@
+{
+  "_id": "9774fe58f56fb67a",
+  "name": "Diagnose",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "kind": "concept",
+    "boost": "",
+    "concept": "patch",
+    "description": "<p>As a PATCH, you have an innate understanding of what makes things tick — man, machine or anything in between. You can mend what is broken, create new implants and inventions, or improve on others&#x27; creations.</p><p><strong>Concept:</strong> Patch. PCs start with one of the three abilities below; the others can be bought with AP. Concept abilities can't be Boosted.</p><ul><li><strong>Measure Twice:</strong> You have a ↑1 Step on all FIX and HEAL rolls.</li><li><strong>Like a Book:</strong> People are just complex machines to be analyzed and understood. You have a ↑1 Step to OBSERVE when trying to determine an NPC&#x27;s state of mind.</li><li><strong>Everything in its Place:</strong> You always seem to have access to the gear you need. By spending one Style, you have any one item you need from the standard equipment, archaic item, consumer goods, or repair and medical equipment tables for one scene. You may spend additional Style to have additional items.</li></ul><p class=\"ts-ref\"><em>Terminal State, p. 66-67</em></p>"
+  },
+  "effects": [],
+  "folder": "478bb97324f3c818",
+  "sort": 1,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!9774fe58f56fb67a"
+}

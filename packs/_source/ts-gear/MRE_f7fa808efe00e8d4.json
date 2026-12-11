@@ -1,0 +1,37 @@
+{
+  "_id": "f7fa808efe00e8d4",
+  "name": "MRE",
+  "type": "gear",
+  "img": "icons/svg/tankard.svg",
+  "system": {
+    "effects": "",
+    "spec": "consumer",
+    "weight": 0.5,
+    "quantity": 1,
+    "accuracy": 0,
+    "accuracyMax": 0,
+    "skill": "",
+    "equipped": true,
+    "description": "<p class=\"ts-stats\"><strong>Weight:</strong> 1/2 · <strong>Cost:</strong> D8</p><p>Bland but nutritious. Enough for one person for one day.</p><p class=\"ts-ref\"><em>Terminal State, p. 114</em></p>"
+  },
+  "effects": [],
+  "folder": "5736272d42cc9b62",
+  "sort": 8,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!f7fa808efe00e8d4"
+}

@@ -1,0 +1,65 @@
+{
+  "_id": "d105e27231b289ae",
+  "name": "Motorcycle/Motocyke®",
+  "type": "vehicle",
+  "img": "icons/svg/wingfoot.svg",
+  "system": {
+    "kind": "vehicle",
+    "type": "Motorcycle/Motocyke®",
+    "maneuverability": 10,
+    "hull": {
+      "value": 3,
+      "max": 3
+    },
+    "armor": 6,
+    "ssp": 3,
+    "speed": 12,
+    "range": "12/6",
+    "fuel": 10,
+    "size": "Compact",
+    "cc": 2,
+    "cargo": "Occupancy 2",
+    "upgrades": "",
+    "wrecked": false,
+    "description": "<p class=\"ts-stats\"><strong>Speed (on/off-road):</strong> 12/6 · <strong>Occupancy:</strong> 2 · <strong>Spec:</strong> C · <strong>Cost:</strong> D8</p><p>Motorcycles/Motocykes® allow you to select two chase maneuvers and use the better one.</p><p class=\"ts-ref\"><em>Terminal State, p. 104-106</em></p>"
+  },
+  "items": [],
+  "effects": [],
+  "folder": "8c9670581f35a945",
+  "sort": 3,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!actors!d105e27231b289ae",
+  "prototypeToken": {
+    "name": "Motorcycle/Motocyke®",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/wingfoot.svg"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "hull"
+    },
+    "bar2": {
+      "attribute": null
+    }
+  }
+}

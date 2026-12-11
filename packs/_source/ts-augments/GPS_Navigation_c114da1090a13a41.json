@@ -1,0 +1,36 @@
+{
+  "_id": "c114da1090a13a41",
+  "name": "GPS Navigation",
+  "type": "augment",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+    "kind": "cybernetic",
+    "spec": "consumer",
+    "location": "head",
+    "effects": "↑1 Step to STREET and decreased travel time.",
+    "load": 1,
+    "shutdown": false,
+    "description": "<p class=\"ts-stats\"><strong>Location:</strong> H/T · <strong>Spec:</strong> C · <strong>Cost:</strong> D8</p><p><em>↑1 Step to STREET and decreased travel time.</em></p><p>Never get lost again. Avoid traffic, road construction and riots. GPS can pinpoint your location anywhere on Earth. With GPS NAVIGATION active, you receive a ↑1 Step to STREET when trying to find the best route to your desired destination, and travel time is halved. However, you are also easier to detect (opponents have a ↑1 Step to DATA rolls).</p><p class=\"ts-ref\"><em>Terminal State, p. 77-80</em></p>"
+  },
+  "effects": [],
+  "folder": "ee132e2bbce8c35a",
+  "sort": 10,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8",
+      "location": "H/T"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!c114da1090a13a41"
+}

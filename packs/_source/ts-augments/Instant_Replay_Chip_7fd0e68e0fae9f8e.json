@@ -1,0 +1,36 @@
+{
+  "_id": "7fd0e68e0fae9f8e",
+  "name": "Instant Replay Chip",
+  "type": "augment",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+    "kind": "cybernetic",
+    "spec": "military",
+    "location": "head",
+    "effects": "↑1 Step to your next \"replayed\" action. The action (and bonus) can be \"looped\" multiple times.",
+    "load": 1,
+    "shutdown": false,
+    "description": "<p class=\"ts-stats\"><strong>Location:</strong> H · <strong>Spec:</strong> M · <strong>Cost:</strong> D10</p><p><em>↑1 Step to your next &quot;replayed&quot; action. The action (and bonus) can be &quot;looped&quot; multiple times.</em></p><p>Let's see that again! After a successful roll, you can activate the INSTANT REPLAY CHIP to receive a ↑1 Step to your next action. But only if you are able to successfully repeat the same action. This action can be \"looped\" to affect multiple opponents, across multiple rounds with a ↑1 Step. If the replayed action fails, you are at a ↓2 Step on all actions for the next round.</p><p class=\"ts-ref\"><em>Terminal State, p. 77-80</em></p>"
+  },
+  "effects": [],
+  "folder": "ee132e2bbce8c35a",
+  "sort": 14,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D10",
+      "location": "H"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!7fd0e68e0fae9f8e"
+}

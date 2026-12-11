@@ -1,0 +1,20 @@
+{
+  "_id": "7b0d4f1449b1f314",
+  "name": "Arm Injuries",
+  "type": "Item",
+  "folder": null,
+  "sorting": "a",
+  "sort": 2,
+  "color": null,
+  "description": "",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!folders!7b0d4f1449b1f314"
+}

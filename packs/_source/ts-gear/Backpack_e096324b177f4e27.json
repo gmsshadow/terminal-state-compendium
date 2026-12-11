@@ -1,0 +1,37 @@
+{
+  "_id": "e096324b177f4e27",
+  "name": "Backpack",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "effects": "+2 Carrying Capacity",
+    "spec": "consumer",
+    "weight": 0,
+    "quantity": 1,
+    "accuracy": 0,
+    "accuracyMax": 0,
+    "skill": "",
+    "equipped": true,
+    "description": "<p class=\"ts-stats\"><strong>Effect:</strong> +2 Carrying Capacity · <strong>Weight:</strong> 0 · <strong>Cost:</strong> D8</p><p>Backpacks do not add to your encumbrance. Instead they give a +2 to Carrying Capacity.</p><p class=\"ts-ref\"><em>Terminal State, p. 112</em></p>"
+  },
+  "effects": [],
+  "folder": "7e2eb24a217ac187",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!e096324b177f4e27"
+}

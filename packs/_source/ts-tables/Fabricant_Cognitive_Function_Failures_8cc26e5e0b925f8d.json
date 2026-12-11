@@ -1,0 +1,194 @@
+{
+  "_id": "8cc26e5e0b925f8d",
+  "name": "Fabricant: Cognitive Function Failures",
+  "img": "icons/svg/d10-grey.svg",
+  "description": "<p>Roll when a Fabricant's Resolve is Broken, and again for each further attack that deals stress. A repeated result shifts one row down.</p>",
+  "results": [
+    {
+      "_id": "5f951a10506c707b",
+      "type": "document",
+      "name": "Servo Control Glitch",
+      "img": "icons/svg/hazard.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        1,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!8cc26e5e0b925f8d.5f951a10506c707b",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.77e361852022284c"
+    },
+    {
+      "_id": "5dd4bb02bd56be90",
+      "type": "document",
+      "name": "Social Matrix Error",
+      "img": "icons/svg/hazard.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        3,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!8cc26e5e0b925f8d.5dd4bb02bd56be90",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.caef4d7a5601311c"
+    },
+    {
+      "_id": "a69950640b5d9f35",
+      "type": "document",
+      "name": "Data Recovery Slowed",
+      "img": "icons/svg/hazard.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        5,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!8cc26e5e0b925f8d.a69950640b5d9f35",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.8117406005b5ad4e"
+    },
+    {
+      "_id": "a10a0b943f258f5d",
+      "type": "document",
+      "name": "Core Programming Altered",
+      "img": "icons/svg/hazard.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        7,
+        8
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!8cc26e5e0b925f8d.a10a0b943f258f5d",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.453f9f01ca5edee4"
+    },
+    {
+      "_id": "ef8243833c4449d6",
+      "type": "document",
+      "name": "Memory Banks Damaged",
+      "img": "icons/svg/hazard.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!8cc26e5e0b925f8d.ef8243833c4449d6",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.fdb4c2cd544ace75"
+    },
+    {
+      "_id": "98bfad2b227d91ca",
+      "type": "document",
+      "name": "System Shutdown",
+      "img": "icons/svg/hazard.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!8cc26e5e0b925f8d.98bfad2b227d91ca",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.80627d6cd39c914b"
+    },
+    {
+      "_id": "e03cf03b85ef58f9",
+      "type": "document",
+      "name": "Offlined",
+      "img": "icons/svg/hazard.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        11,
+        99
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!8cc26e5e0b925f8d.e03cf03b85ef58f9",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.72800796a6ac4f28"
+    }
+  ],
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "eaaa093ca7763f0c",
+  "sort": 2,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!tables!8cc26e5e0b925f8d"
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "64929c36036c795f",
+  "name": "Bleeding shoulder",
+  "type": "injury",
+  "img": "icons/svg/blood.svg",
+  "system": {
+    "kind": "physical",
+    "location": "arm",
+    "lethal": true,
+    "timeLimit": "shift",
+    "effect": "↓1 Step to SHOOT and MELEE with two-handed weapons",
+    "healing": "D6 days",
+    "permanent": false,
+    "description": "<p class=\"ts-stats\"><strong>D10:</strong> P 7-9, S 7-8 · <strong>Fatal:</strong> Yes · <strong>Time limit:</strong> Shift · <strong>Recovery:</strong> D6</p><p>↓1 Step to SHOOT and MELEE with two-handed weapons</p><p><strong>Time limit:</strong> a lethal injury needs an ENDURE roll each time the limit passes, or you die. A successful HEAL roll (taking the same time) raises the time limit one category; a treated shift-limit injury is no longer lethal.</p><p class=\"ts-ref\"><em>Terminal State, p. 246-248</em></p>"
+  },
+  "effects": [],
+  "folder": "7b0d4f1449b1f314",
+  "sort": 6,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!64929c36036c795f"
+}

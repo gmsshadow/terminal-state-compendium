@@ -1,0 +1,32 @@
+{
+  "_id": "748fcbdf4a5dbdb9",
+  "name": "Broken shinbone",
+  "type": "injury",
+  "img": "icons/svg/blood.svg",
+  "system": {
+    "kind": "physical",
+    "location": "leg",
+    "lethal": false,
+    "timeLimit": "",
+    "effect": "Can't run and ↓1 Step to AGILITY",
+    "healing": "3D6 days",
+    "permanent": false,
+    "description": "<p class=\"ts-stats\"><strong>D10:</strong> B 3-4 · <strong>Fatal:</strong> No · <strong>Time limit:</strong> — · <strong>Recovery:</strong> 3D6</p><p>Can&#x27;t run and ↓1 Step to AGILITY</p><p class=\"ts-ref\"><em>Terminal State, p. 246-248</em></p>"
+  },
+  "effects": [],
+  "folder": "fa5ddea407607add",
+  "sort": 3,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!748fcbdf4a5dbdb9"
+}

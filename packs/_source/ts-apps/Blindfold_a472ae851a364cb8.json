@@ -1,0 +1,35 @@
+{
+  "_id": "a472ae851a364cb8",
+  "name": "Blindfold",
+  "type": "app",
+  "img": "icons/svg/lightning.svg",
+  "system": {
+    "bpl": 1,
+    "type": "Puppeteer",
+    "range": "Short",
+    "rt": "Stretch",
+    "lt": "Standard",
+    "skill": "datamine",
+    "description": "<p class=\"ts-stats\"><strong>Type:</strong> Puppeteer · <strong>BPL:</strong> 1 · <strong>Range:</strong> Short · <strong>RT:</strong> Stretch · <strong>LT:</strong> Standard · <strong>Cost:</strong> D8</p><p><em>Temporarily blinds a target.</em></p><p>If successful, the app blinds the victim for the runtime of the app. The effect of the blindness is the same as being in total darkness..</p><p class=\"ts-ref\"><em>Terminal State, p. 125-131</em></p>"
+  },
+  "effects": [],
+  "folder": "8bf31bdde77e42e1",
+  "sort": 1,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!a472ae851a364cb8"
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "c2d8d7733a38f00a",
+  "name": "Performance",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "kind": "professional",
+    "boost": "1 Style",
+    "concept": "",
+    "description": "<p class=\"ts-stats\"><strong>Profession:</strong> Rockstar · <strong>Summary:</strong> ↑1 Step on PERSUADE when performing.</p><p>When on stage, or when invoking your professional persona, you get a ↑1 Step to PERSUADE rolls. Also, you may use extra successes to affect additional targets within range. Each success extending the range level (to a maximum of extreme).</p><p class=\"ts-ref\"><em>Terminal State, p. 68-70</em></p>"
+  },
+  "effects": [],
+  "folder": "74312146319c123d",
+  "sort": 17,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "profession": "Rockstar"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!c2d8d7733a38f00a"
+}

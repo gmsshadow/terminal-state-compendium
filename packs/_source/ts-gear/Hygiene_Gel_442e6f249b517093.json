@@ -1,0 +1,37 @@
+{
+  "_id": "442e6f249b517093",
+  "name": "Hygiene Gel",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "effects": "",
+    "spec": "consumer",
+    "weight": 0.5,
+    "quantity": 1,
+    "accuracy": 0,
+    "accuracyMax": 0,
+    "skill": "",
+    "equipped": true,
+    "description": "<p class=\"ts-stats\"><strong>Weight:</strong> 1/2 · <strong>Cost:</strong> D8</p><p>One bottle replaces soap, shampoo, and deodorant; now usable as an explosive! (see Detcord)</p><p class=\"ts-ref\"><em>Terminal State, p. 114</em></p>"
+  },
+  "effects": [],
+  "folder": "8a639e6e2459627c",
+  "sort": 18,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!442e6f249b517093"
+}

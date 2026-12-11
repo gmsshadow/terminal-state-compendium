@@ -1,0 +1,37 @@
+{
+  "_id": "55a19f1c48c2fa1f",
+  "name": "Nutrition Pills",
+  "type": "gear",
+  "img": "icons/svg/tankard.svg",
+  "system": {
+    "effects": "",
+    "spec": "consumer",
+    "weight": 0.25,
+    "quantity": 1,
+    "accuracy": 0,
+    "accuracyMax": 0,
+    "skill": "",
+    "equipped": true,
+    "description": "<p class=\"ts-stats\"><strong>Weight:</strong> 1/4 · <strong>Cost:</strong> D10</p><p>Daily dose of energy and nutrition compressed into three tiny pills, usually mint- or berry-flavored and designed to provide the user with a sense of being full. Must be taken with fluids or they will cause severe stomach pains and constipation.</p><p class=\"ts-ref\"><em>Terminal State, p. 114</em></p>"
+  },
+  "effects": [],
+  "folder": "5736272d42cc9b62",
+  "sort": 9,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D10"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!55a19f1c48c2fa1f"
+}

@@ -1,0 +1,35 @@
+{
+  "_id": "9dcb73f30340e292",
+  "name": "Hound",
+  "type": "app",
+  "img": "icons/svg/lightning.svg",
+  "system": {
+    "bpl": 3,
+    "type": "Decoder",
+    "range": "Medium",
+    "rt": "Varies",
+    "lt": "Standard",
+    "skill": "datamine",
+    "description": "<p class=\"ts-stats\"><strong>Type:</strong> Decoder · <strong>BPL:</strong> 3 · <strong>Range:</strong> Medium · <strong>RT:</strong> Varies · <strong>LT:</strong> Standard · <strong>Cost:</strong> D12</p><p><em>Create an avatar that can perform its own hacks.</em></p><p>This app creates a loyal avatar that can use BPL 1 apps. HOUND has a pool of successes to spend on these apps equal to its starting BPL plus any extra successes rolled during its launch. Once its pool is spent the HOUND vanishes. HOUNDs are vulnerable to attack by HAMMER, HYDRA, and WARHAMMER as well as SWORD and SENTINEL.</p><p class=\"ts-ref\"><em>Terminal State, p. 125-131</em></p>"
+  },
+  "effects": [],
+  "folder": "c3874ca89476b5a0",
+  "sort": 7,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D12"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!9dcb73f30340e292"
+}

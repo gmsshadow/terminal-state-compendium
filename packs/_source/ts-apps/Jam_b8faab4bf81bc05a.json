@@ -1,0 +1,35 @@
+{
+  "_id": "b8faab4bf81bc05a",
+  "name": "Jam",
+  "type": "app",
+  "img": "icons/svg/lightning.svg",
+  "system": {
+    "bpl": 1,
+    "type": "Basic",
+    "range": "Short",
+    "rt": "Round",
+    "lt": "Standard",
+    "skill": "datamine",
+    "description": "<p class=\"ts-stats\"><strong>Type:</strong> Basic · <strong>BPL:</strong> 1 · <strong>Range:</strong> Short · <strong>RT:</strong> Round · <strong>LT:</strong> Standard · <strong>Cost:</strong> —</p><p><em>Halt the target in its tracks, causing it to lose actions.</em></p><p>JAM is most commonly used against drones, gear, or augments. If successful, the target is jammed and is unable to be used for a number of rounds equivalent to the JAM’s power level. When spoofing, if the power level is boosted to 4+, the target is Broken. You can attempt to JAM a Fabricant, but the target is allowed a DATA roll to resist as a free action.</p><p class=\"ts-ref\"><em>Terminal State, p. 125-131</em></p>"
+  },
+  "effects": [],
+  "folder": "80e6d989105d6048",
+  "sort": 11,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "—"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!b8faab4bf81bc05a"
+}

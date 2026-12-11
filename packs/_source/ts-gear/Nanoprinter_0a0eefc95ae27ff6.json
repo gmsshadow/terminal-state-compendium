@@ -1,0 +1,37 @@
+{
+  "_id": "0a0eefc95ae27ff6",
+  "name": "Nanoprinter",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "effects": "↑1 Step to appropriate skill",
+    "spec": "consumer",
+    "weight": 1.0,
+    "quantity": 1,
+    "accuracy": 0,
+    "accuracyMax": 0,
+    "skill": "",
+    "equipped": true,
+    "description": "<p class=\"ts-stats\"><strong>Effect:</strong> ↑1 Step to appropriate skill · <strong>Weight:</strong> 1 · <strong>Cost:</strong> D10</p><p>A compact, multifunctional fabricator that assembles objects - from weapon components to electronic tools to counterfeit keycards - using programmable nanomaterial. ↑1 Step to the appropriate skill after spending a stretch to print the desired object. A subscription roll is required after each print. The Referee may require a DATA or FIX roll when fabricating illegal, rare, or dangerous components.</p><p class=\"ts-ref\"><em>Terminal State, p. 110-111</em></p>"
+  },
+  "effects": [],
+  "folder": "8625a60141659020",
+  "sort": 15,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D10"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!0a0eefc95ae27ff6"
+}
