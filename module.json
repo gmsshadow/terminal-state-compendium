@@ -2,7 +2,7 @@
   "id": "terminal-state-compendium",
   "title": "Terminal State: Core Compendium",
   "description": "Rules content from the Terminal State (TRMNL.ST8) rulebook for the Terminal State game system: talents, augments, weapons, armor, gear, apps, critical injuries and crit tables, drones, vehicles, NPCs and gear reference tables.",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "compatibility": {
     "minimum": "14",
     "verified": "14.371"
@@ -16,7 +16,7 @@
         "id": "terminal-state",
         "type": "system",
         "manifest": "https://raw.githubusercontent.com/gmsshadow/terminal-state-fvtt/refs/heads/main/system.json",
-        "compatibility": { "minimum": "0.1.0" }
+        "compatibility": { "minimum": "0.2.0" }
       }
     ]
   },
@@ -48,5 +48,7 @@
   "license": "LICENSE.md",
   "readme": "README.md",
   "protected": false,
-  "flags": {}
+  "flags": {
+    "terminal-state": { "chargen": "chargen.json" }
+  }
 }

@@ -33,6 +33,16 @@ https://raw.githubusercontent.com/gmsshadow/terminal-state-compendium/refs/heads
 
 Enable it in your world under **Manage Modules**.
 
+
+## Character creator data
+
+`chargen.json` holds the book's character creation tables for the system's guided creator (Create Character in the
+Actors sidebar, system 0.2.0+): origins and corporate authorities, crew themes, name, age and appearance tables, Neo
+conversions, lifestyle costs, and for each concept its professions (talent, skills, required skill, suggested
+augments), Pride / Problem / Purpose and relationship suggestions, concept abilities and starting gear rows. The
+manifest points the system at it with `"flags": { "terminal-state": { "chargen": "chargen.json" } }`. Gear rows name
+items in this module's packs; `npm test` checks every name and filter resolves.
+
 ## Critical injury tables
 
 The system draws crits from **world** Roll Tables named `Crit: <Location>` and `Crit: Mental`. Import them once per world:
