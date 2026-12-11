@@ -1,0 +1,36 @@
+{
+  "_id": "f1f78c0a31ea5592",
+  "name": "Cerebral Drug Injector",
+  "type": "augment",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+    "kind": "cybernetic",
+    "spec": "consumer",
+    "location": "head",
+    "effects": "Drug injector with nano-factory for direct delivery of your drug of choice.",
+    "load": 1,
+    "shutdown": false,
+    "description": "<p class=\"ts-stats\"><strong>Location:</strong> H · <strong>Spec:</strong> C · <strong>Cost:</strong> D8</p><p><em>Drug injector with nano-factory for direct delivery of your drug of choice.</em></p><p>An inline drug injector wired straight to your brain. Comes equipped with a nano-factory programmed to manufacture your drug of choice. The specific drug must be determined prior to implantation. The nano-factory can be reprogrammed for another drug fairly easily. However, the cerebral injectors may need to be repositioned in order to maximize delivery. Highly addictive. Biomorphic option, COST: D10.</p><p class=\"ts-ref\"><em>Terminal State, p. 77-80</em></p>"
+  },
+  "effects": [],
+  "folder": "ee132e2bbce8c35a",
+  "sort": 4,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8",
+      "location": "H"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!f1f78c0a31ea5592"
+}

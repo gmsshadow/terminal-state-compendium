@@ -1,0 +1,506 @@
+{
+  "_id": "5f2bb8592741a2e5",
+  "name": "Crit: Torso",
+  "img": "icons/svg/d10-grey.svg",
+  "description": "<p>Use the result for the attack's damage type. Drag the injury onto the character sheet.</p>",
+  "results": [
+    {
+      "_id": "f57e24ba2f1ae3e7",
+      "type": "document",
+      "name": "Piercing: Bleeding gut",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Piercing</strong> (fatal, shift): ↓1 Step to ENDURE, any AGILITY roll reopens the wound (+D6 healing time)</p>",
+      "weight": 1,
+      "range": [
+        1,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!5f2bb8592741a2e5.f57e24ba2f1ae3e7",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.cc364ca57236b130"
+    },
+    {
+      "_id": "9b4a971e44164957",
+      "type": "document",
+      "name": "Slashing: Snapped collarbone",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Slashing</strong> (not fatal): ↓1 Step to AGILITY</p>",
+      "weight": 1,
+      "range": [
+        1,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!5f2bb8592741a2e5.9b4a971e44164957",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.becd4590e0d239cc"
+    },
+    {
+      "_id": "0431cd39b2d45cf4",
+      "type": "document",
+      "name": "Blunt: Snapped collarbone",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Blunt</strong> (not fatal): ↓1 Step to AGILITY</p>",
+      "weight": 1,
+      "range": [
+        1,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!5f2bb8592741a2e5.0431cd39b2d45cf4",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.becd4590e0d239cc"
+    },
+    {
+      "_id": "ad0c9db8900ba08a",
+      "type": "document",
+      "name": "Slashing: Bleeding gut",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Slashing</strong> (fatal, shift): ↓1 Step to ENDURE, any AGILITY roll reopens the wound (+D6 healing time)</p>",
+      "weight": 1,
+      "range": [
+        3,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!5f2bb8592741a2e5.ad0c9db8900ba08a",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.cc364ca57236b130"
+    },
+    {
+      "_id": "0e3c35aa62e58a53",
+      "type": "document",
+      "name": "Blunt: Broken ribs",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Blunt</strong> (not fatal): ↓1 Step to ENDURE</p>",
+      "weight": 1,
+      "range": [
+        3,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!5f2bb8592741a2e5.0e3c35aa62e58a53",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.93a499be0633c8d2"
+    },
+    {
+      "_id": "4bba5afeac226a7f",
+      "type": "document",
+      "name": "Piercing: Ruptured kidney",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Piercing</strong> (fatal, shift): 1 damage with any AGILITY roll</p>",
+      "weight": 1,
+      "range": [
+        4,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!5f2bb8592741a2e5.4bba5afeac226a7f",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.5ab5de371e86f4dc"
+    },
+    {
+      "_id": "af0d41eff34b1bf4",
+      "type": "document",
+      "name": "Slashing: Ruptured kidney",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Slashing</strong> (fatal, shift): 1 damage with any AGILITY roll</p>",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!5f2bb8592741a2e5.af0d41eff34b1bf4",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.5ab5de371e86f4dc"
+    },
+    {
+      "_id": "30f2eb903459222d",
+      "type": "document",
+      "name": "Blunt: Cracked pelvis",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Blunt</strong> (not fatal): ↓1 Step to AGILITY</p>",
+      "weight": 1,
+      "range": [
+        5,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!5f2bb8592741a2e5.30f2eb903459222d",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.0128d788bf87497d"
+    },
+    {
+      "_id": "b3a41451ed1cb1dc",
+      "type": "document",
+      "name": "Piercing: Punctured lung",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Piercing</strong> (fatal, shift): ↓2 Step to ENDURE and AGILITY, ↓1 Step while healing</p>",
+      "weight": 1,
+      "range": [
+        6,
+        7
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!5f2bb8592741a2e5.b3a41451ed1cb1dc",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.20dc21c3edc55ac3"
+    },
+    {
+      "_id": "b650da0ba8ed9dff",
+      "type": "document",
+      "name": "Slashing: Punctured lung",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Slashing</strong> (fatal, shift): ↓2 Step to ENDURE and AGILITY, ↓1 Step while healing</p>",
+      "weight": 1,
+      "range": [
+        6,
+        7
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!5f2bb8592741a2e5.b650da0ba8ed9dff",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.20dc21c3edc55ac3"
+    },
+    {
+      "_id": "d3c0afc5cb23f2ed",
+      "type": "document",
+      "name": "Blunt: Ruptured kidney",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Blunt</strong> (fatal, shift): 1 damage with any AGILITY roll</p>",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!5f2bb8592741a2e5.d3c0afc5cb23f2ed",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.5ab5de371e86f4dc"
+    },
+    {
+      "_id": "33bb9299483e83c8",
+      "type": "document",
+      "name": "Piercing: Torn intestines",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Piercing</strong> (fatal, stretch): ↓2 Step to ENDURE and disease virulence 3</p>",
+      "weight": 1,
+      "range": [
+        8,
+        9
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!5f2bb8592741a2e5.33bb9299483e83c8",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.51afb0691ba61222"
+    },
+    {
+      "_id": "fde84bc933519111",
+      "type": "document",
+      "name": "Slashing: Torn intestines",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Slashing</strong> (fatal, stretch): ↓2 Step to ENDURE and disease virulence 3</p>",
+      "weight": 1,
+      "range": [
+        8,
+        9
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!5f2bb8592741a2e5.fde84bc933519111",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.51afb0691ba61222"
+    },
+    {
+      "_id": "8b116d19c113c80e",
+      "type": "document",
+      "name": "Blunt: Cracked spine",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Blunt</strong> (fatal, shift): Prone and immobile</p>",
+      "weight": 1,
+      "range": [
+        8,
+        9
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!5f2bb8592741a2e5.8b116d19c113c80e",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.fcbee6d725b22d67"
+    },
+    {
+      "_id": "9970020d572fea5e",
+      "type": "document",
+      "name": "Piercing: Internal bleeding",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Piercing</strong> (fatal, round): Prone and can only crawl</p>",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!5f2bb8592741a2e5.9970020d572fea5e",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.008073ac13f99c9b"
+    },
+    {
+      "_id": "8cbfe9535afca593",
+      "type": "document",
+      "name": "Slashing: Internal bleeding",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Slashing</strong> (fatal, round): Prone and can only crawl</p>",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!5f2bb8592741a2e5.8cbfe9535afca593",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.008073ac13f99c9b"
+    },
+    {
+      "_id": "71868592660d8418",
+      "type": "document",
+      "name": "Blunt: Internal bleeding",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Blunt</strong> (fatal, round): Prone and can only crawl</p>",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!5f2bb8592741a2e5.71868592660d8418",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.008073ac13f99c9b"
+    },
+    {
+      "_id": "3356cdfed01e5442",
+      "type": "document",
+      "name": "Piercing: Heart impaled or chest crushed",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Piercing</strong> (fatal, instant): Death</p>",
+      "weight": 1,
+      "range": [
+        11,
+        99
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!5f2bb8592741a2e5.3356cdfed01e5442",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.e6422c049f0c7cd8"
+    },
+    {
+      "_id": "4383e659ed4abdc5",
+      "type": "document",
+      "name": "Slashing: Heart impaled or chest crushed",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Slashing</strong> (fatal, instant): Death</p>",
+      "weight": 1,
+      "range": [
+        11,
+        99
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!5f2bb8592741a2e5.4383e659ed4abdc5",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.e6422c049f0c7cd8"
+    },
+    {
+      "_id": "4296ea2726e9ea84",
+      "type": "document",
+      "name": "Blunt: Heart impaled or chest crushed",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Blunt</strong> (fatal, instant): Death</p>",
+      "weight": 1,
+      "range": [
+        11,
+        99
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!5f2bb8592741a2e5.4296ea2726e9ea84",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.e6422c049f0c7cd8"
+    }
+  ],
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "9d0907fc170f7c58",
+  "sort": 2,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!tables!5f2bb8592741a2e5"
+}

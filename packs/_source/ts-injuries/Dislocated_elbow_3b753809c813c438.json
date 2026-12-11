@@ -1,0 +1,32 @@
+{
+  "_id": "3b753809c813c438",
+  "name": "Dislocated elbow",
+  "type": "injury",
+  "img": "icons/svg/blood.svg",
+  "system": {
+    "kind": "physical",
+    "location": "arm",
+    "lethal": false,
+    "timeLimit": "",
+    "effect": "Two-handed weapons can't be used",
+    "healing": "D6 days",
+    "permanent": false,
+    "description": "<p class=\"ts-stats\"><strong>D10:</strong> B 3-4 · <strong>Fatal:</strong> No · <strong>Time limit:</strong> — · <strong>Recovery:</strong> D6</p><p>Two-handed weapons can&#x27;t be used</p><p class=\"ts-ref\"><em>Terminal State, p. 246-248</em></p>"
+  },
+  "effects": [],
+  "folder": "7b0d4f1449b1f314",
+  "sort": 2,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!3b753809c813c438"
+}

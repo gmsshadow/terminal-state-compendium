@@ -1,0 +1,28 @@
+{
+  "_id": "ac691933b1ce993e",
+  "name": "Hard Hitter",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "kind": "general",
+    "boost": "1 Style",
+    "concept": "",
+    "description": "<p class=\"ts-stats\"><strong>Summary:</strong> ↑1 Step to close combat attack by sacrificing your fast action.</p><p>You get a ↑1 Step on your next close combat attack if you sacrifice your fast action.</p><p class=\"ts-ref\"><em>Terminal State, p. 71-73</em></p>"
+  },
+  "effects": [],
+  "folder": "eccfa5e6e4b30849",
+  "sort": 5,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!ac691933b1ce993e"
+}

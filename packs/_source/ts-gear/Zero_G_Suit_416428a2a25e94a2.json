@@ -1,0 +1,37 @@
+{
+  "_id": "416428a2a25e94a2",
+  "name": "Zero-G Suit",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "effects": "Removes the effects of zero-G",
+    "spec": "military",
+    "weight": 1.0,
+    "quantity": 1,
+    "accuracy": 0,
+    "accuracyMax": 0,
+    "skill": "",
+    "equipped": true,
+    "description": "<p class=\"ts-stats\"><strong>Effect:</strong> Removes the effects of zero-G · <strong>Weight:</strong> 1 · <strong>Cost:</strong> D10 · <strong>Spec:</strong> Military</p><p>A lightweight, form-fitting exosuit designed for movement and survival in microgravity environments. Outfitted with adjustable pneumatic thrusters, magnetic grip pads, and reinforced joints, it allows for precise maneuvering in space or zero-gravity zones.</p><p class=\"ts-ref\"><em>Terminal State, p. 110-111</em></p>"
+  },
+  "effects": [],
+  "folder": "8625a60141659020",
+  "sort": 23,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D10"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!416428a2a25e94a2"
+}

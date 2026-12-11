@@ -1,0 +1,35 @@
+{
+  "_id": "75519af1078fe025",
+  "name": "Sword",
+  "type": "app",
+  "img": "icons/svg/lightning.svg",
+  "system": {
+    "bpl": 1,
+    "type": "Decoder",
+    "range": "Short",
+    "rt": "Scene",
+    "lt": "Standard",
+    "skill": "datamine",
+    "description": "<p class=\"ts-stats\"><strong>Type:</strong> Decoder · <strong>BPL:</strong> 1 · <strong>Range:</strong> Short · <strong>RT:</strong> Scene · <strong>LT:</strong> Standard · <strong>Cost:</strong> D8</p><p><em>Cause stress and possibly damage to a target.</em></p><p>Cause stress and possibly inflict damage to an opponent. The target must make a DATA roll with a ↓1 Step. If the target is wearing PLATE MAIL, the SWORD must penetrate that armor first. Each SWORD use weakens the PLATE MAIL by 1. The target can also attempt to evade the attack using CLOAK. When spoofing, any extra successes can be used to inflict additional stress or even physical damage via haptic feedback.</p><p class=\"ts-ref\"><em>Terminal State, p. 125-131</em></p>"
+  },
+  "effects": [],
+  "folder": "c3874ca89476b5a0",
+  "sort": 28,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!75519af1078fe025"
+}

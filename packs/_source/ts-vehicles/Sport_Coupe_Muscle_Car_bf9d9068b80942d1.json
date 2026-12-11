@@ -1,0 +1,65 @@
+{
+  "_id": "bf9d9068b80942d1",
+  "name": "Sport Coupe/Muscle Car",
+  "type": "vehicle",
+  "img": "icons/svg/wingfoot.svg",
+  "system": {
+    "kind": "vehicle",
+    "type": "Sport Coupe/Muscle Car",
+    "maneuverability": 10,
+    "hull": {
+      "value": 4,
+      "max": 4
+    },
+    "armor": 8,
+    "ssp": 4,
+    "speed": 12,
+    "range": "12/4",
+    "fuel": 8,
+    "size": "Midsize",
+    "cc": 6,
+    "cargo": "Occupancy 5",
+    "upgrades": "",
+    "wrecked": false,
+    "description": "<p class=\"ts-stats\"><strong>Speed (on/off-road):</strong> 12/4 · <strong>Occupancy:</strong> 5 · <strong>Spec:</strong> C · <strong>Cost:</strong> D10</p><p>High-performance machines built for speed, power, and style, Sport Coupes/Muscle Cars allow the driver to ignore the first vehicle crit.</p><p class=\"ts-ref\"><em>Terminal State, p. 104-106</em></p>"
+  },
+  "items": [],
+  "effects": [],
+  "folder": "8c9670581f35a945",
+  "sort": 7,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D10"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!actors!bf9d9068b80942d1",
+  "prototypeToken": {
+    "name": "Sport Coupe/Muscle Car",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/wingfoot.svg"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "hull"
+    },
+    "bar2": {
+      "attribute": null
+    }
+  }
+}

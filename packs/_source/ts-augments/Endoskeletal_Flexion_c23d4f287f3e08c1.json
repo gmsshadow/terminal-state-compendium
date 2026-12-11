@@ -1,0 +1,36 @@
+{
+  "_id": "c23d4f287f3e08c1",
+  "name": "Endoskeletal Flexion",
+  "type": "augment",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+    "kind": "biomorphic",
+    "spec": "consumer",
+    "location": "arm",
+    "effects": "Armor rating D12 versus impact damage and reduced chance of fall damage.",
+    "load": 1,
+    "shutdown": false,
+    "description": "<p class=\"ts-stats\"><strong>Location:</strong> A*/T/L* · <strong>Cost:</strong> D10</p><p><em>Armor rating D12 versus impact damage and reduced chance of fall damage.</em></p><p>Your bones have been modified to be more flexible, allowing your body to absorb impacts more effectively — you bend rather than break. All falls are treated as half the actual height and you have an armor rating D12 versus any blunt, impact, or concussive damage and a ↑1 Step to AR versus all other damage where armor is applicable.</p><p class=\"ts-ref\"><em>Terminal State, p. 80-81</em></p>"
+  },
+  "effects": [],
+  "folder": "ec4b8a0ca00e31bc",
+  "sort": 4,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D10",
+      "location": "A*/T/L*"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!c23d4f287f3e08c1"
+}

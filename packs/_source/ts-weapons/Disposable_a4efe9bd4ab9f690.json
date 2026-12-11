@@ -1,0 +1,50 @@
+{
+  "_id": "a4efe9bd4ab9f690",
+  "name": "Disposable",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "category": "ranged",
+    "type": "Disposable",
+    "skill": "shoot",
+    "damage": 2,
+    "critThreshold": 4,
+    "accuracy": 0,
+    "accuracyMax": 0,
+    "ammo": 6,
+    "reloads": {
+      "value": 0,
+      "max": 0
+    },
+    "projectile": "Standard",
+    "range": "Medium",
+    "size": "tiny",
+    "grip": "Palm",
+    "spec": "street",
+    "upgrades": "",
+    "features": "",
+    "equipped": true,
+    "description": "<p class=\"ts-stats\"><strong>Damage:</strong> 2 · <strong>CT:</strong> 4 · <strong>ACC/REL:</strong> 0 · <strong>Ammo:</strong> D6 · <strong>Range:</strong> Medium · <strong>Size:</strong> Tiny · <strong>Grip:</strong> Palm · <strong>Spec:</strong> S · <strong>Cost:</strong> D6</p><p>Disposable firearms are street spec and can't be repaired when broken. If you roll a mishap when firing a disposable, you must make a successful AGILITY check in order to throw the weapon before it explodes (blast D6).</p><p class=\"ts-ref\"><em>Terminal State, p. 88-89</em></p>"
+  },
+  "effects": [],
+  "folder": "720380504135b46b",
+  "sort": 1,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D6",
+      "weight": "Tiny"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!a4efe9bd4ab9f690"
+}

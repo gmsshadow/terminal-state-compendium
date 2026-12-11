@@ -1,0 +1,32 @@
+{
+  "_id": "80627d6cd39c914b",
+  "name": "System Shutdown",
+  "type": "injury",
+  "img": "icons/svg/hazard.svg",
+  "system": {
+    "kind": "fabricant",
+    "location": "",
+    "lethal": false,
+    "timeLimit": "",
+    "effect": "Central \"nervous\" system malfunction. A DATA roll is required to communicate with the Fabricant. A new chassis is required.",
+    "healing": "",
+    "permanent": false,
+    "description": "<p class=\"ts-stats\"><strong>D10:</strong> 10 · <strong>Repair time:</strong> —</p><p>Central &quot;nervous&quot; system malfunction. A DATA roll is required to communicate with the Fabricant. A new chassis is required.</p><p class=\"ts-ref\"><em>Terminal State, p. 249</em></p>"
+  },
+  "effects": [],
+  "folder": "510f4b4b72c02843",
+  "sort": 5,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!80627d6cd39c914b"
+}

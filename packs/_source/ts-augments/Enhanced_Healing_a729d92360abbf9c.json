@@ -1,0 +1,36 @@
+{
+  "_id": "a729d92360abbf9c",
+  "name": "Enhanced Healing",
+  "type": "augment",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+    "kind": "biomorphic",
+    "spec": "consumer",
+    "location": "torso",
+    "effects": "The recovery time of critical injuries is halved.",
+    "load": 1,
+    "shutdown": false,
+    "description": "<p class=\"ts-stats\"><strong>Location:</strong> T · <strong>Cost:</strong> D10</p><p><em>The recovery time of critical injuries is halved.</em></p><p>You have been genetically encoded with a bio-factory and recover quickly from injuries. The healing time of critical injuries is halved for you and have -1 to all critical injury rolls.</p><p class=\"ts-ref\"><em>Terminal State, p. 80-81</em></p>"
+  },
+  "effects": [],
+  "folder": "ec4b8a0ca00e31bc",
+  "sort": 5,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D10",
+      "location": "T"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!a729d92360abbf9c"
+}

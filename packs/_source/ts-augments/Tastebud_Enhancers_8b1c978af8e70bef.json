@@ -1,0 +1,37 @@
+{
+  "_id": "8b1c978af8e70bef",
+  "name": "Tastebud Enhancers",
+  "type": "augment",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+    "kind": "cosmetic",
+    "spec": "consumer",
+    "location": "head",
+    "effects": "Implants that can enhance your sense of taste (and smell), allowing you to detect flavors and scents that others can't.",
+    "load": 0,
+    "shutdown": false,
+    "description": "<p class=\"ts-stats\"><strong>Location:</strong> H · <strong>Cost:</strong> D8 · <strong>AL:</strong> ¼ slot</p><p>Implants that can enhance your sense of taste (and smell), allowing you to detect flavors and scents that others can&#x27;t.</p><p>Cosmetic augments have no in-game effect. They cost a quarter of an Augmentation Limit slot.</p><p class=\"ts-ref\"><em>Terminal State, p. 82</em></p>"
+  },
+  "effects": [],
+  "folder": "6bc5531b075c58d0",
+  "sort": 10,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8",
+      "location": "H",
+      "load": 0.25
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!8b1c978af8e70bef"
+}

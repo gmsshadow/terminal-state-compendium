@@ -1,0 +1,35 @@
+{
+  "_id": "d553f493d7af892c",
+  "name": "Triangulate",
+  "type": "app",
+  "img": "icons/svg/lightning.svg",
+  "system": {
+    "bpl": 1,
+    "type": "Hijacker",
+    "range": "Long",
+    "rt": "Instant",
+    "lt": "Active Code",
+    "skill": "datamine",
+    "description": "<p class=\"ts-stats\"><strong>Type:</strong> Hijacker · <strong>BPL:</strong> 1 · <strong>Range:</strong> Long · <strong>RT:</strong> Instant · <strong>LT:</strong> Active Code · <strong>Cost:</strong> D8</p><p><em>Determine the target&#x27;s point of origin, final destination, and intended route.</em></p><p>This app allows you to access the target vehicle or drone’s onboard GPS, allowing you to determine the target’s point of origin, final destination, and intended route.</p><p class=\"ts-ref\"><em>Terminal State, p. 125-131</em></p>"
+  },
+  "effects": [],
+  "folder": "4a988892afacdd73",
+  "sort": 30,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!d553f493d7af892c"
+}

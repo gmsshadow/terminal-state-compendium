@@ -1,0 +1,20 @@
+{
+  "_id": "e0fe99736ff97ccd",
+  "name": "Grells",
+  "type": "Actor",
+  "folder": null,
+  "sorting": "a",
+  "sort": 4,
+  "color": null,
+  "description": "",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!folders!e0fe99736ff97ccd"
+}

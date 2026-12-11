@@ -1,0 +1,32 @@
+{
+  "_id": "2983dd2518657205",
+  "name": "Protect Others",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "kind": "professional",
+    "boost": "1 Style",
+    "concept": "",
+    "description": "<p class=\"ts-stats\"><strong>Profession:</strong> Bodyguard · <strong>Summary:</strong> Take the hit for allies within short range.</p><p>You are skilled at protecting others from bodily harm. If someone within short range of you is going to be hit by an attack, you can dive in front of them. Roll AGILITY. It counts as your action. If you roll one or more successes, you take the damage instead of the original target.</p><p class=\"ts-ref\"><em>Terminal State, p. 68-70</em></p>"
+  },
+  "effects": [],
+  "folder": "74312146319c123d",
+  "sort": 19,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "profession": "Bodyguard"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!2983dd2518657205"
+}

@@ -1,0 +1,168 @@
+{
+  "_id": "3ba467a910b4791a",
+  "name": "Repossessor",
+  "type": "npc",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "attributes": {
+      "body": {
+        "max": 10
+      },
+      "flex": {
+        "max": 10
+      },
+      "tech": {
+        "max": 8
+      },
+      "cool": {
+        "max": 12
+      }
+    },
+    "skills": {
+      "endure": {
+        "value": 0
+      },
+      "force": {
+        "value": 0
+      },
+      "melee": {
+        "value": 10
+      },
+      "agility": {
+        "value": 0
+      },
+      "shoot": {
+        "value": 12
+      },
+      "stealth": {
+        "value": 0
+      },
+      "datamine": {
+        "value": 0
+      },
+      "fix": {
+        "value": 0
+      },
+      "heal": {
+        "value": 0
+      },
+      "observe": {
+        "value": 0
+      },
+      "persuade": {
+        "value": 0
+      },
+      "street": {
+        "value": 10
+      },
+      "drive": {
+        "value": 0
+      }
+    },
+    "health": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "resolve": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "firewall": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "conditions": {
+      "wounded": false,
+      "fatigued": false,
+      "confused": false,
+      "unnerved": false
+    },
+    "initiativeBonus": 0,
+    "role": "Repossessor",
+    "armor": 10,
+    "minor": true,
+    "description": "<p class=\"ts-stats\"><strong>Key skills:</strong> Melee 10, Shoot 12, Street 10 · <strong>Attack:</strong> DMG 2 / CT 3 / ACC/REL D8</p><p class=\"ts-ref\"><em>Terminal State, p. 265</em></p>",
+    "notes": ""
+  },
+  "items": [
+    {
+      "name": "Melee Attack",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "effects": [],
+      "sort": 0,
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "system": {
+        "description": "",
+        "category": "melee",
+        "type": "Melee Attack",
+        "skill": "melee",
+        "damage": 2,
+        "critThreshold": 3,
+        "accuracy": 8,
+        "accuracyMax": 8,
+        "ammo": 0,
+        "reloads": {
+          "value": 0,
+          "max": 0
+        },
+        "projectile": "",
+        "range": "Short",
+        "size": "standard",
+        "grip": "",
+        "spec": "consumer",
+        "upgrades": "",
+        "features": "",
+        "equipped": true
+      },
+      "_id": "43f4ada2586b3ee4",
+      "_key": "!actors.items!3ba467a910b4791a.43f4ada2586b3ee4",
+      "folder": null
+    }
+  ],
+  "effects": [],
+  "folder": "00fa3378b9a147a5",
+  "sort": 14,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!actors!3ba467a910b4791a",
+  "prototypeToken": {
+    "name": "Repossessor",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "resolve"
+    }
+  }
+}

@@ -1,0 +1,279 @@
+{
+  "_id": "83d8e0acdafcb7fd",
+  "name": "Hacking Glitches",
+  "img": "icons/svg/d10-grey.svg",
+  "description": "<p>Roll once per hack or app launched when a pushed hacking roll shows a bane. Extra banes add +1 to the roll.</p>",
+  "results": [
+    {
+      "_id": "581e90ab9b3d8adc",
+      "type": "text",
+      "name": "Glitch 1",
+      "img": "icons/svg/d20-black.svg",
+      "description": "<p>The app is erased. If spoofing, lose 1 Style. If neither apply, roll again with a +1.</p>",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!83d8e0acdafcb7fd.581e90ab9b3d8adc"
+    },
+    {
+      "_id": "80fe53d4cfae1a93",
+      "type": "text",
+      "name": "You suddenly, and inexplicably, feel Fatigued",
+      "img": "icons/svg/d20-black.svg",
+      "description": "<p>You suddenly, and inexplicably, feel Fatigued.</p>",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!83d8e0acdafcb7fd.80fe53d4cfae1a93"
+    },
+    {
+      "_id": "7c63e03efb672690",
+      "type": "text",
+      "name": "Glitch 3",
+      "img": "icons/svg/d20-black.svg",
+      "description": "<p>That should have worked, but for some reason it didn&#x27;t. You are Confused.</p>",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!83d8e0acdafcb7fd.7c63e03efb672690"
+    },
+    {
+      "_id": "6f67a829f3ee60e5",
+      "type": "text",
+      "name": "The hack briefly leads you into the Deep Web, leaving you Un",
+      "img": "icons/svg/d20-black.svg",
+      "description": "<p>The hack briefly leads you into the Deep Web, leaving you Unnerved.</p>",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!83d8e0acdafcb7fd.6f67a829f3ee60e5"
+    },
+    {
+      "_id": "28b32eb6c7c3ca7b",
+      "type": "text",
+      "name": "Haptic feedback",
+      "img": "icons/svg/d20-black.svg",
+      "description": "<p>Haptic feedback. You are Wounded.</p>",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!83d8e0acdafcb7fd.28b32eb6c7c3ca7b"
+    },
+    {
+      "_id": "23656eeee841ec8f",
+      "type": "text",
+      "name": "Bioelectric feedback blinds you for a shift",
+      "img": "icons/svg/d20-black.svg",
+      "description": "<p>Bioelectric feedback blinds you for a shift.</p>",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!83d8e0acdafcb7fd.23656eeee841ec8f"
+    },
+    {
+      "_id": "35feae6886e2aa77",
+      "type": "text",
+      "name": "You set off an alarm in the system",
+      "img": "icons/svg/d20-black.svg",
+      "description": "<p>You set off an alarm in the system. Sysops immediately detect you.</p>",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!83d8e0acdafcb7fd.35feae6886e2aa77"
+    },
+    {
+      "_id": "bb6783e080785078",
+      "type": "text",
+      "name": "Draw/roll a Mesh, Overnet & Deep Web Encounter",
+      "img": "icons/svg/d20-black.svg",
+      "description": "<p>Draw/roll a Mesh, Overnet &amp; Deep Web Encounter.</p>",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!83d8e0acdafcb7fd.bb6783e080785078"
+    },
+    {
+      "_id": "7fc4abbf5257fe08",
+      "type": "text",
+      "name": "Glitch 9",
+      "img": "icons/svg/d20-black.svg",
+      "description": "<p>The hack backfires. Offensive hacks affect you instead of your intended target, protective hacks damage the target, etc.</p>",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!83d8e0acdafcb7fd.7fc4abbf5257fe08"
+    },
+    {
+      "_id": "7640c4efdfffaedf",
+      "type": "text",
+      "name": "Glitch 10",
+      "img": "icons/svg/d20-black.svg",
+      "description": "<p>The hack awakens the system AI. It is now one step closer to gaining sapience. It gains +1 Sentience, then roll D6. 1: The AI is friendly and offers to help you. ↑1 Step to your next action. 2: The AI is curious, asking a lot of questions. ↓1 Step to your next action. 3: The AI is ambivalent to your presence. 4: The AI possesses you for D6 rounds. 5: The AI is scared and kicks you out. You must Breach again to regain access. 6: The AI is angry and summons a daemon.</p>",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!83d8e0acdafcb7fd.7640c4efdfffaedf"
+    },
+    {
+      "_id": "30e1b8bd54efbe89",
+      "type": "text",
+      "name": "Glitch 11+",
+      "img": "icons/svg/d20-black.svg",
+      "description": "<p>Death (maybe). Roll D6. 1-2: Your consciousness is ripped from your body. If you have a backup, you just need a new body. If not... 3-4: Your mind is lost in the Deep Web. You could come back as an AI. 5-6: Dead (for real).</p>",
+      "weight": 1,
+      "range": [
+        11,
+        99
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!83d8e0acdafcb7fd.30e1b8bd54efbe89"
+    }
+  ],
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "eaaa093ca7763f0c",
+  "sort": 3,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!tables!83d8e0acdafcb7fd"
+}

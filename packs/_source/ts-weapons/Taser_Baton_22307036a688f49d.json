@@ -1,0 +1,50 @@
+{
+  "_id": "22307036a688f49d",
+  "name": "Taser Baton",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "category": "melee",
+    "type": "Baton/Club",
+    "skill": "melee",
+    "damage": 2,
+    "critThreshold": 3,
+    "accuracy": 6,
+    "accuracyMax": 6,
+    "ammo": 0,
+    "reloads": {
+      "value": 0,
+      "max": 0
+    },
+    "projectile": "",
+    "range": "Engaged",
+    "size": "light",
+    "grip": "1H",
+    "spec": "consumer",
+    "upgrades": "Collapsible, Stun",
+    "features": "Blunt, Stun",
+    "equipped": true,
+    "description": "<p class=\"ts-stats\"><strong>Damage:</strong> 2 · <strong>CT:</strong> 3 · <strong>ACC/REL:</strong> D6 · <strong>Range:</strong> Engaged · <strong>Size:</strong> Light · <strong>Grip:</strong> 1H · <strong>Spec:</strong> C · <strong>Cost:</strong> D8</p><p class=\"ts-stats\"><strong>Features:</strong> Blunt, Stun</p><p class=\"ts-stats\"><strong>Upgrades:</strong> Collapsible, Stun</p><p>The preferred weapon of corpsec, used for crowd control or just to \"get your attention.\" Manufacturer: Kanopy.</p><p class=\"ts-ref\"><em>Terminal State, p. 92, 96</em></p>"
+  },
+  "effects": [],
+  "folder": "d4081adc9346a858",
+  "sort": 7,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8",
+      "weight": "Light"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!22307036a688f49d"
+}

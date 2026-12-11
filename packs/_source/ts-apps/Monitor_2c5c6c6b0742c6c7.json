@@ -1,0 +1,35 @@
+{
+  "_id": "2c5c6c6b0742c6c7",
+  "name": "Monitor",
+  "type": "app",
+  "img": "icons/svg/lightning.svg",
+  "system": {
+    "bpl": 1,
+    "type": "Basic",
+    "range": "Medium",
+    "rt": "Instant",
+    "lt": "Active Code",
+    "skill": "datamine",
+    "description": "<p class=\"ts-stats\"><strong>Type:</strong> Basic · <strong>BPL:</strong> 1 · <strong>Range:</strong> Medium · <strong>RT:</strong> Instant · <strong>LT:</strong> Active Code · <strong>Cost:</strong> —</p><p><em>Sense whenever someone uses apps within range. Runs as Active Code.</em></p><p>MONITOR passively senses whenever someone uses apps within medium range. Once detected, you can actively use MONITOR (as your slow action, DATA roll) to know what app was used. You must use one of the more powerful variants, SCRY or WIZARD, to detect a VIRUS.</p><p class=\"ts-ref\"><em>Terminal State, p. 125-131</em></p>"
+  },
+  "effects": [],
+  "folder": "80e6d989105d6048",
+  "sort": 14,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "—"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!2c5c6c6b0742c6c7"
+}

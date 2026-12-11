@@ -1,0 +1,16 @@
+{
+  "name": "terminal-state-compendium",
+  "version": "0.1.0",
+  "description": "Terminal State rules compendium for the terminal-state Foundry VTT system",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build-packs.mjs",
+    "extract": "node tools/build-packs.mjs --extract",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "devDependencies": {
+    "@foundryvtt/foundryvtt-cli": "^3.0.5"
+  },
+  "license": "SEE LICENSE IN LICENSE.md"
+}

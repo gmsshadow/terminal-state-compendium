@@ -1,0 +1,50 @@
+{
+  "_id": "ebab41599a926a8b",
+  "name": "Blowpipe",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "category": "ranged",
+    "type": "Blowpipe",
+    "skill": "shoot",
+    "damage": 1,
+    "critThreshold": 4,
+    "accuracy": 8,
+    "accuracyMax": 8,
+    "ammo": 0,
+    "reloads": {
+      "value": 0,
+      "max": 0
+    },
+    "projectile": "Standard",
+    "range": "Medium",
+    "size": "light",
+    "grip": "1H",
+    "spec": "street",
+    "upgrades": "",
+    "features": "Archaic, One-shot",
+    "equipped": true,
+    "description": "<p class=\"ts-stats\"><strong>Damage:</strong> 1 · <strong>CT:</strong> 4 · <strong>ACC/REL:</strong> D8 · <strong>Ammo:</strong> One-shot · <strong>Range:</strong> Medium · <strong>Size:</strong> Light · <strong>Grip:</strong> 1H · <strong>Spec:</strong> S · <strong>Cost:</strong> D6</p><p class=\"ts-stats\"><strong>Features:</strong> Archaic</p><p>In a world where guns can be hacked and leave forensic traces, archaic ranged weapons offer a brutal, analog alternative. Archaic ranged weapons are all considered unhackable and silenced and can't be modified in any way, except:</p><ul><li>Short bows, combat bows, and crossbows are two-handed but are not considered heavy weapons.</li><li>Combat bows are equipped with the Versatile upgrade by default. PCs still need to purchase versatile projectiles to utilize this capability. Combat bows are also hackable, with SSP calculated the same as a modern ranged weapon, and are eligible for the Secured upgrade.</li><li>Archaic weapon projectiles can have drugs and toxins applied to their tips for added effects.</li><li>Spears and throwing axes/knives/stars can be equipped with upgrades like melee weapons.</li></ul><p class=\"ts-ref\"><em>Terminal State, p. 88, 90</em></p>"
+  },
+  "effects": [],
+  "folder": "ec3ef8a9a5859fcf",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D6",
+      "weight": "Light"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!ebab41599a926a8b"
+}

@@ -1,0 +1,28 @@
+{
+  "_id": "2a4f955bb68190b3",
+  "name": "Signature Weapon",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "kind": "general",
+    "boost": "1 Style",
+    "concept": "",
+    "description": "<p class=\"ts-stats\"><strong>Summary:</strong> ↑1 Step on attacks made with a specified weapon type.</p><p>You’re an expert at using a specific weapon type — choose one from the weapon lists. When you use this weapon, you get a ↑1 Step. You can choose this talent several times, once per weapon type. You can be a specialist at fighting unarmed.</p><p class=\"ts-ref\"><em>Terminal State, p. 71-73</em></p>"
+  },
+  "effects": [],
+  "folder": "eccfa5e6e4b30849",
+  "sort": 21,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!2a4f955bb68190b3"
+}

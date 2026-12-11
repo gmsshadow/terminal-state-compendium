@@ -1,0 +1,122 @@
+{
+  "_id": "fda828d461d8d1e8",
+  "name": "Bambi Prate",
+  "type": "npc",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "attributes": {
+      "body": {
+        "max": 12
+      },
+      "flex": {
+        "max": 12
+      },
+      "tech": {
+        "max": 8
+      },
+      "cool": {
+        "max": 10
+      }
+    },
+    "skills": {
+      "endure": {
+        "value": 10
+      },
+      "force": {
+        "value": 12
+      },
+      "melee": {
+        "value": 10
+      },
+      "agility": {
+        "value": 10
+      },
+      "shoot": {
+        "value": 0
+      },
+      "stealth": {
+        "value": 0
+      },
+      "datamine": {
+        "value": 0
+      },
+      "fix": {
+        "value": 0
+      },
+      "heal": {
+        "value": 0
+      },
+      "observe": {
+        "value": 0
+      },
+      "persuade": {
+        "value": 0
+      },
+      "street": {
+        "value": 0
+      },
+      "drive": {
+        "value": 0
+      }
+    },
+    "health": {
+      "damage": 0,
+      "bonus": 1
+    },
+    "resolve": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "firewall": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "conditions": {
+      "wounded": false,
+      "fatigued": false,
+      "confused": false,
+      "unnerved": false
+    },
+    "initiativeBonus": 0,
+    "role": "NEO / CITIZEN / BODYGUARD",
+    "armor": 12,
+    "minor": false,
+    "description": "<p class=\"ts-stats\"><strong>Type:</strong> NEO / CITIZEN / BODYGUARD · <strong>Talents:</strong> Tactics, Protect Others, Tough · <strong>Augments:</strong> Artificial Muscles, Mental Block, Subdermal Armor · <strong>Rep / Cred / Lifestyle:</strong> D10 / D10 / D10</p><p>Bambi Prate is the immovable shadow at the right hand of Han Dae-Sung, the mercurial CEO of Geodaehan. She speaks rarely, moves minimally, and watches constantly. Unknown even to her employer, Bambi is an illegal Neo created from the genetic template belonging to Lexicon Brubaker. Despite this secret, Bambi is unwavering in her role. But if someone discovers what she truly is (or worse, who she comes from) she will be forced to choose between the life she was made for and the identity she was never allowed to have.</p><p class=\"ts-ref\"><em>Terminal State, p. 260-266</em></p>",
+    "notes": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "35a72f79542e85f1",
+  "sort": 1,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!actors!fda828d461d8d1e8",
+  "prototypeToken": {
+    "name": "Bambi Prate",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "resolve"
+    }
+  }
+}

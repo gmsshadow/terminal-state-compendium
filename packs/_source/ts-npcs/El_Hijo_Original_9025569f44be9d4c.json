@@ -1,0 +1,122 @@
+{
+  "_id": "9025569f44be9d4c",
+  "name": "El Hijo Original",
+  "type": "npc",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "attributes": {
+      "body": {
+        "max": 12
+      },
+      "flex": {
+        "max": 12
+      },
+      "tech": {
+        "max": 8
+      },
+      "cool": {
+        "max": 8
+      }
+    },
+    "skills": {
+      "endure": {
+        "value": 10
+      },
+      "force": {
+        "value": 12
+      },
+      "melee": {
+        "value": 10
+      },
+      "agility": {
+        "value": 0
+      },
+      "shoot": {
+        "value": 0
+      },
+      "stealth": {
+        "value": 0
+      },
+      "datamine": {
+        "value": 0
+      },
+      "fix": {
+        "value": 0
+      },
+      "heal": {
+        "value": 0
+      },
+      "observe": {
+        "value": 0
+      },
+      "persuade": {
+        "value": 0
+      },
+      "street": {
+        "value": 10
+      },
+      "drive": {
+        "value": 0
+      }
+    },
+    "health": {
+      "damage": 0,
+      "bonus": 2
+    },
+    "resolve": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "firewall": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "conditions": {
+      "wounded": false,
+      "fatigued": false,
+      "confused": false,
+      "unnerved": false
+    },
+    "initiativeBonus": 0,
+    "role": "NEO / CORP / COMBATHLETE",
+    "armor": 10,
+    "minor": false,
+    "description": "<p class=\"ts-stats\"><strong>Type:</strong> NEO / CORP / COMBATHLETE · <strong>Talents:</strong> Brawler, Hardhitter, Lucky, Tactics, Tough (x2) · <strong>Augments:</strong> Artificial Muscles, Cerebral Drug Injectors (Roids), Exoskeleton, Subdermal Armor · <strong>Rep / Cred / Lifestyle:</strong> D12 / D12 / D12</p><p>El Hijo Original is the uncontested king of K3 armored combat sports. A walking avalanche of chrome and muscle. He is a brutally elegant amalgam of impact-absorbent plating, servo-muscle actuators, and a visage shaped like a snarling idol. The arena lights worship him. The crowds chant his name. Sponsors clawat each other for a chance to slap their logo on his fists. But K3 doesn’t reward loyalty. It rewards violence, spectacle, and survival. El Hijo knows that every fighter beneath him wants the throne. Every sponsor wants a newer, shinier face. Every match could be the one that ends his brand.</p><p class=\"ts-ref\"><em>Terminal State, p. 260-266</em></p>",
+    "notes": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "35a72f79542e85f1",
+  "sort": 4,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!actors!9025569f44be9d4c",
+  "prototypeToken": {
+    "name": "El Hijo Original",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "resolve"
+    }
+  }
+}

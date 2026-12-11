@@ -1,0 +1,57 @@
+{
+  "_id": "d576eea7eab46917",
+  "name": "Terminal State Compendium: Read Me",
+  "pages": [
+    {
+      "_id": "e37e1d3142382d6d",
+      "name": "How to use this compendium",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "\n<h1>Terminal State Compendium</h1>\n<p>This module adds the rules content of the <em>Terminal State</em> (TRMNL.ST8) rulebook to the <strong>Terminal State</strong> game system for Foundry VTT.\nEverything is in the Compendium Packs sidebar under the <strong>Terminal State</strong> folder.</p>\n<h2>What's inside</h2>\n<ul>\n<li><strong>Talents</strong>: the nine concept talents (with their three abilities each), professional talents and general talents.</li>\n<li><strong>Augments</strong>: cybernetics, biomorphics, cosmetic augments and Datalink specs.</li>\n<li><strong>Weapons</strong>: ranged, archaic ranged and melee weapons, the example loadouts, and explosives &amp; grenades.</li>\n<li><strong>Armor &amp; Shields</strong>.</li>\n<li><strong>Gear</strong>: standard equipment, archaic items, starting kits, consumer goods, repair and medical equipment, and drugs.</li>\n<li><strong>Apps</strong>: every basic, decoder, hijacker and puppeteer app with BPL, range, runtime and load time.</li>\n<li><strong>Critical Injuries</strong>: every physical injury, mental trauma and Fabricant system failure as an Injury item you can drag onto a character.</li>\n<li><strong>Roll Tables</strong>: critical injury tables, Fabricant failures, hacking Glitches and vehicle critical damage.</li>\n<li><strong>Drones &amp; Vehicles</strong> and <strong>NPCs</strong> (typical NPCs, drones &amp; automatons, VIPs and Grells).</li>\n<li><strong>Rules Reference</strong>: upgrade lists, projectile types, size standards and hacking opposition.</li>\n</ul>\n<h2>Setting up critical injuries</h2>\n<p>When a character suffers a crit, the system rolls hit location and then draws from a <em>world</em> Roll Table named after the location.\nTo make that work, import the crit tables into your world once:</p>\n<ol>\n<li>Open the <strong>Compendium Packs</strong> sidebar tab and expand <strong>Terminal State</strong>, then open <strong>Roll Tables</strong>.</li>\n<li>Right-click the pack and choose <strong>Import All Content</strong> (or drag <em>Crit: Leg</em>, <em>Crit: Arm</em>, <em>Crit: Torso</em>, <em>Crit: Head</em> and <em>Crit: Mental</em> into the Roll Tables sidebar).</li>\n<li>Keep the table names exactly as they are. If you changed the system's <em>Crit table prefix</em> setting, rename the tables to match (for example \"Gore: Leg\").</li>\n</ol>\n<p>The physical tables list one result per damage type for every roll, so each draw shows the Piercing, Slashing and Blunt outcome together. Use the line that matches the attack.\nEach result links to its Injury item: drag it from the chat card onto the character sheet to record the crit with its time limit, effect and recovery time.</p>\n<p>Fabricants use the two <em>Fabricant</em> tables instead of the crit tables; draw them by hand from the Roll Tables sidebar.</p>\n<h2>Notes</h2>\n<ul>\n<li>Costs are listed in each item's description (the system has no cost field). Weights and Carrying Capacity follow the book.</li>\n<li>Augments with more than one possible location use the first location listed; the full list is in the description.</li>\n<li>Typical NPC Health, Resolve and Firewall match the book's table: the difference from the derived value is stored as a bonus on each track.</li>\n</ul>\n"
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!journal.pages!d576eea7eab46917.e37e1d3142382d6d",
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "category": null
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!journal!d576eea7eab46917",
+  "categories": []
+}

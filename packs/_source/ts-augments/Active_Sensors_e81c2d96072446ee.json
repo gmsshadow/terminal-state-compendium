@@ -1,0 +1,36 @@
+{
+  "_id": "e81c2d96072446ee",
+  "name": "Active Sensors",
+  "type": "augment",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+    "kind": "cybernetic",
+    "spec": "consumer",
+    "location": "head",
+    "effects": "Use OBSERVE at extreme range.",
+    "load": 1,
+    "shutdown": false,
+    "description": "<p class=\"ts-stats\"><strong>Location:</strong> H/T · <strong>Spec:</strong> C · <strong>Cost:</strong> D8</p><p><em>Use OBSERVE at extreme range.</em></p><p>ACTIVE SENSORS are implanted in your body. The sensors allow you to test OBSERVE to find hidden people or things at up to extreme range. However, the use of active sensors is easy to detect (opponents have a ↑1 Step to DATA rolls to detect). See Proximity Sensor.</p><p class=\"ts-ref\"><em>Terminal State, p. 77-80</em></p>"
+  },
+  "effects": [],
+  "folder": "ee132e2bbce8c35a",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8",
+      "location": "H/T"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!e81c2d96072446ee"
+}

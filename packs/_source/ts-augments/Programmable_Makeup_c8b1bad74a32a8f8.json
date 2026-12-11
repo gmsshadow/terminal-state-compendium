@@ -1,0 +1,37 @@
+{
+  "_id": "c8b1bad74a32a8f8",
+  "name": "Programmable Makeup",
+  "type": "augment",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+    "kind": "cosmetic",
+    "spec": "consumer",
+    "location": "head",
+    "effects": "A cosmetic technology that allows a person to change their makeup in real-time. Including finger- and toenail color.",
+    "load": 0,
+    "shutdown": false,
+    "description": "<p class=\"ts-stats\"><strong>Location:</strong> H/A* · <strong>Cost:</strong> D8 · <strong>AL:</strong> ¼ slot</p><p>A cosmetic technology that allows a person to change their makeup in real-time. Including finger- and toenail color.</p><p>Cosmetic augments have no in-game effect. They cost a quarter of an Augmentation Limit slot.</p><p class=\"ts-ref\"><em>Terminal State, p. 82</em></p>"
+  },
+  "effects": [],
+  "folder": "6bc5531b075c58d0",
+  "sort": 6,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8",
+      "location": "H/A*",
+      "load": 0.25
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!c8b1bad74a32a8f8"
+}

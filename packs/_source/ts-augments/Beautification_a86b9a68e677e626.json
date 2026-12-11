@@ -1,0 +1,36 @@
+{
+  "_id": "a86b9a68e677e626",
+  "name": "Beautification",
+  "type": "augment",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+    "kind": "biomorphic",
+    "spec": "consumer",
+    "location": "head",
+    "effects": "↑1 Step to PERSUADE where appropriate.",
+    "load": 1,
+    "shutdown": false,
+    "description": "<p class=\"ts-stats\"><strong>Location:</strong> H/T · <strong>Cost:</strong> D10</p><p><em>↑1 Step to PERSUADE where appropriate.</em></p><p>Your beauty - whether classically refined or strikingly unique - is breathtaking and turns heads wherever you go. Your looks give you a ↑1 Step to PERSUADE whenever they can affect the situation.</p><p class=\"ts-ref\"><em>Terminal State, p. 80-81</em></p>"
+  },
+  "effects": [],
+  "folder": "ec4b8a0ca00e31bc",
+  "sort": 2,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D10",
+      "location": "H/T"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!a86b9a68e677e626"
+}

@@ -1,0 +1,36 @@
+{
+  "_id": "34b8c7ed57dcc21f",
+  "name": "Drone Controller",
+  "type": "augment",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+    "kind": "cybernetic",
+    "spec": "consumer",
+    "location": "head",
+    "effects": "Remote control a drone from a distance equivalent to its maximum range.",
+    "load": 1,
+    "shutdown": false,
+    "description": "<p class=\"ts-stats\"><strong>Location:</strong> H · <strong>Spec:</strong> C · <strong>Cost:</strong> D10</p><p><em>Remote control a drone from a distance equivalent to its maximum range.</em></p><p>Normally you receive the benefits from a drone only when it is directly assisting you in the task it was designed for. However, with a DRONE CONTROLLER you can receive those same benefits while working remote – up to the maximum range of the drone – as a fast action. Multiple d-cons allow for remote control of multiple drones in the same round.</p><p class=\"ts-ref\"><em>Terminal State, p. 77-80</em></p>"
+  },
+  "effects": [],
+  "folder": "ee132e2bbce8c35a",
+  "sort": 6,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D10",
+      "location": "H"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!34b8c7ed57dcc21f"
+}

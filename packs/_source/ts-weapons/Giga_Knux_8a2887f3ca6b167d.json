@@ -1,0 +1,50 @@
+{
+  "_id": "8a2887f3ca6b167d",
+  "name": "Giga-Knux",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "category": "melee",
+    "type": "Knux",
+    "skill": "melee",
+    "damage": 3,
+    "critThreshold": 3,
+    "accuracy": 10,
+    "accuracyMax": 10,
+    "ammo": 0,
+    "reloads": {
+      "value": 0,
+      "max": 0
+    },
+    "projectile": "",
+    "range": "Engaged",
+    "size": "standard",
+    "grip": "1H",
+    "spec": "consumer",
+    "upgrades": "Oversized, EM Pulse",
+    "features": "Blunt",
+    "equipped": true,
+    "description": "<p class=\"ts-stats\"><strong>Damage:</strong> 3 · <strong>CT:</strong> 3 · <strong>ACC/REL:</strong> D10 · <strong>Range:</strong> Engaged · <strong>Size:</strong> Standard · <strong>Grip:</strong> 1H · <strong>Spec:</strong> C · <strong>Cost:</strong> D10</p><p class=\"ts-stats\"><strong>Features:</strong> Blunt</p><p class=\"ts-stats\"><strong>Upgrades:</strong> Oversized, EM Pulse</p><p>Super-sized cybernetic gauntlets used to pummel the target's Firewall or SSP. Manufacturer: Stalingrath.</p><p class=\"ts-ref\"><em>Terminal State, p. 92, 96</em></p>"
+  },
+  "effects": [],
+  "folder": "d4081adc9346a858",
+  "sort": 6,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D10",
+      "weight": "Standard"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!8a2887f3ca6b167d"
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "7e897527b0ce8ec9",
+  "name": "Sharpshooter",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "kind": "professional",
+    "boost": "1 Style",
+    "concept": "",
+    "description": "<p class=\"ts-stats\"><strong>Profession:</strong> Sniper · <strong>Summary:</strong> You are exceedingly skilled at ranged combat.</p><p>You have a ↑1 Step to all ranged attack rolls. This means you can also shoot at medium and long range without a ↓1 Step. When combined with a TARGETING EYE this range is increased to extreme.</p><p class=\"ts-ref\"><em>Terminal State, p. 68-70</em></p>"
+  },
+  "effects": [],
+  "folder": "74312146319c123d",
+  "sort": 21,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "profession": "Sniper"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!7e897527b0ce8ec9"
+}

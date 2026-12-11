@@ -1,0 +1,122 @@
+{
+  "_id": "b85f008ad96e7549",
+  "name": "Father Bishop",
+  "type": "npc",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "attributes": {
+      "body": {
+        "max": 8
+      },
+      "flex": {
+        "max": 12
+      },
+      "tech": {
+        "max": 10
+      },
+      "cool": {
+        "max": 10
+      }
+    },
+    "skills": {
+      "endure": {
+        "value": 0
+      },
+      "force": {
+        "value": 0
+      },
+      "melee": {
+        "value": 0
+      },
+      "agility": {
+        "value": 0
+      },
+      "shoot": {
+        "value": 10
+      },
+      "stealth": {
+        "value": 12
+      },
+      "datamine": {
+        "value": 0
+      },
+      "fix": {
+        "value": 0
+      },
+      "heal": {
+        "value": 0
+      },
+      "observe": {
+        "value": 10
+      },
+      "persuade": {
+        "value": 10
+      },
+      "street": {
+        "value": 0
+      },
+      "drive": {
+        "value": 0
+      }
+    },
+    "health": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "resolve": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "firewall": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "conditions": {
+      "wounded": false,
+      "fatigued": false,
+      "confused": false,
+      "unnerved": false
+    },
+    "initiativeBonus": 0,
+    "role": "HUMAN / CORP / SPYDER",
+    "armor": 10,
+    "minor": false,
+    "description": "<p class=\"ts-stats\"><strong>Type:</strong> HUMAN / CORP / SPYDER · <strong>Talents:</strong> Self Defense, Silver-Tongue, Subterfuge · <strong>Augments:</strong> Hidden Compartments, Mental Block, Polygraph Unit · <strong>Rep / Cred / Lifestyle:</strong> D12 / D12 / D12</p><p>Father Bishop is the serene, inscrutable leader of the Genitori Council, the moral and operational core of Monte di Pietà Globale. Under his guidance, MPG has become a place where repentance is quantified, compassion is codified, and mercy is always available at a steep interest rate. He sees leverage the way others see sin. He sees people the way others see accounts. And he sees the future clearly: a world where debt is faith and obligation is sacrament. Because in the world he is building, redemption is a product, and he is the one who decides the price.</p><p class=\"ts-ref\"><em>Terminal State, p. 260-266</em></p>",
+    "notes": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "35a72f79542e85f1",
+  "sort": 5,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!actors!b85f008ad96e7549",
+  "prototypeToken": {
+    "name": "Father Bishop",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "resolve"
+    }
+  }
+}

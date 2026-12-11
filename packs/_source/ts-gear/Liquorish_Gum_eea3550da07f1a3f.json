@@ -1,0 +1,37 @@
+{
+  "_id": "eea3550da07f1a3f",
+  "name": "Liquorish Gum",
+  "type": "gear",
+  "img": "icons/svg/tankard.svg",
+  "system": {
+    "effects": "",
+    "spec": "consumer",
+    "weight": 0.25,
+    "quantity": 1,
+    "accuracy": 0,
+    "accuracyMax": 0,
+    "skill": "",
+    "equipped": true,
+    "description": "<p class=\"ts-stats\"><strong>Weight:</strong> 1/4 · <strong>Cost:</strong> D6</p><p>Alcoholic chewing gum. Addictive. Candy is dandy: Alcoholucinogenic beverages, Liquorish Gum, and Soygarettes are addictive but they also reduce stress by 1 point per dose. However, this recovery is psychosomatic and will manifest as damage once the intoxicating effects dissipate. Duration may vary but generally lasts D6 stretches.</p><p class=\"ts-ref\"><em>Terminal State, p. 114</em></p>"
+  },
+  "effects": [],
+  "folder": "5736272d42cc9b62",
+  "sort": 6,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D6"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!eea3550da07f1a3f"
+}

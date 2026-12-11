@@ -1,0 +1,65 @@
+{
+  "_id": "e4adebffa8e34e3f",
+  "name": "Tank/AFV",
+  "type": "vehicle",
+  "img": "icons/svg/wingfoot.svg",
+  "system": {
+    "kind": "vehicle",
+    "type": "Tank/AFV",
+    "maneuverability": 6,
+    "hull": {
+      "value": 10,
+      "max": 10
+    },
+    "armor": 12,
+    "ssp": 6,
+    "speed": 6,
+    "range": "6/6",
+    "fuel": 6,
+    "size": "Heavy-Duty",
+    "cc": 12,
+    "cargo": "Occupancy 5",
+    "upgrades": "",
+    "wrecked": false,
+    "description": "<p class=\"ts-stats\"><strong>Speed (on/off-road):</strong> 6/6 · <strong>Occupancy:</strong> 5 · <strong>Spec:</strong> M · <strong>Cost:</strong> D12</p><p>Tanks/AFVs can ignore a chase obstacle by taking 1 point of Hull damage instead. Receives the AWD/Treads upgrade for free.</p><p class=\"ts-ref\"><em>Terminal State, p. 104-106</em></p>"
+  },
+  "items": [],
+  "effects": [],
+  "folder": "8c9670581f35a945",
+  "sort": 9,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D12"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!actors!e4adebffa8e34e3f",
+  "prototypeToken": {
+    "name": "Tank/AFV",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/wingfoot.svg"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "hull"
+    },
+    "bar2": {
+      "attribute": null
+    }
+  }
+}

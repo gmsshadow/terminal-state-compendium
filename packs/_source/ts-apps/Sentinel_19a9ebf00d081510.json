@@ -1,0 +1,35 @@
+{
+  "_id": "19a9ebf00d081510",
+  "name": "Sentinel",
+  "type": "app",
+  "img": "icons/svg/lightning.svg",
+  "system": {
+    "bpl": 3,
+    "type": "Decoder",
+    "range": "Short",
+    "rt": "Scene",
+    "lt": "Standard",
+    "skill": "datamine",
+    "description": "<p class=\"ts-stats\"><strong>Type:</strong> Decoder · <strong>BPL:</strong> 3 · <strong>Range:</strong> Short · <strong>RT:</strong> Scene · <strong>LT:</strong> Standard · <strong>Cost:</strong> D12</p><p><em>A protector avatar armed with a SWORD and PLATE MAIL.</em></p><p>Armed with a SWORD (BPL 1) and PLATE MAIL (BPL 2), the SENTINEL will defend you, allowing you to perform other hacks with confidence and security.</p><p class=\"ts-ref\"><em>Terminal State, p. 125-131</em></p>"
+  },
+  "effects": [],
+  "folder": "c3874ca89476b5a0",
+  "sort": 24,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D12"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!19a9ebf00d081510"
+}

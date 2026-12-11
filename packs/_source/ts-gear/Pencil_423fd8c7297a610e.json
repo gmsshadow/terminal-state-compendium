@@ -1,0 +1,37 @@
+{
+  "_id": "423fd8c7297a610e",
+  "name": "Pencil",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "effects": "",
+    "spec": "consumer",
+    "weight": 0.25,
+    "quantity": 1,
+    "accuracy": 0,
+    "accuracyMax": 0,
+    "skill": "",
+    "equipped": true,
+    "description": "<p class=\"ts-stats\"><strong>Weight:</strong> 1/4 · <strong>Cost:</strong> D6</p><p>Often overlooked in a digital world, making them invaluable for making discreet notes or leaving behind coded messages. In a pinch, a pencil might even serve as an improvised weapon in close-quarters combat.</p><p class=\"ts-ref\"><em>Terminal State, p. 112</em></p>"
+  },
+  "effects": [],
+  "folder": "7e2eb24a217ac187",
+  "sort": 15,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D6"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!423fd8c7297a610e"
+}

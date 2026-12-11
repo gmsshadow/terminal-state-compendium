@@ -1,0 +1,28 @@
+{
+  "_id": "2929dc0529f02e71",
+  "name": "Blindside",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "kind": "general",
+    "boost": "1 Style",
+    "concept": "",
+    "description": "<p class=\"ts-stats\"><strong>Summary:</strong> Use STEALTH when performing a sneak attack.</p><p>You can roll using STEALTH rather than MELEE or SHOOT when performing a sneak attack. This talent can be used when engaging in a ranged combat sneak attack, not just close combat.</p><p class=\"ts-ref\"><em>Terminal State, p. 71-73</em></p>"
+  },
+  "effects": [],
+  "folder": "eccfa5e6e4b30849",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!2929dc0529f02e71"
+}

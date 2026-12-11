@@ -1,0 +1,36 @@
+{
+  "_id": "d279de5fe9a9bda2",
+  "name": "Mental Block",
+  "type": "augment",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+    "kind": "biomorphic",
+    "spec": "consumer",
+    "location": "head",
+    "effects": "↑1 Step versus lie detection and being puppeted.",
+    "load": 1,
+    "shutdown": false,
+    "description": "<p class=\"ts-stats\"><strong>Location:</strong> H · <strong>Cost:</strong> D10</p><p><em>↑1 Step versus lie detection and being puppeted.</em></p><p>Your neural pathways have been enhanced to prevent unauthorized access to your cortical node and nervous system. You receive a ↑1 Step to all saves versus puppeteering or other forms of mental attack (including POLYGRAPH UNIT tests).</p><p class=\"ts-ref\"><em>Terminal State, p. 80-81</em></p>"
+  },
+  "effects": [],
+  "folder": "ec4b8a0ca00e31bc",
+  "sort": 9,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D10",
+      "location": "H"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!d279de5fe9a9bda2"
+}

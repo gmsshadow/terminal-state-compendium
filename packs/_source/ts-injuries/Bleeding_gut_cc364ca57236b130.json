@@ -1,0 +1,32 @@
+{
+  "_id": "cc364ca57236b130",
+  "name": "Bleeding gut",
+  "type": "injury",
+  "img": "icons/svg/blood.svg",
+  "system": {
+    "kind": "physical",
+    "location": "torso",
+    "lethal": true,
+    "timeLimit": "shift",
+    "effect": "↓1 Step to ENDURE, any AGILITY roll reopens the wound (+D6 healing time)",
+    "healing": "2D6 days",
+    "permanent": false,
+    "description": "<p class=\"ts-stats\"><strong>D10:</strong> P 1-3, S 3-4 · <strong>Fatal:</strong> Yes · <strong>Time limit:</strong> Shift · <strong>Recovery:</strong> 2D6</p><p>↓1 Step to ENDURE, any AGILITY roll reopens the wound (+D6 healing time)</p><p><strong>Time limit:</strong> a lethal injury needs an ENDURE roll each time the limit passes, or you die. A successful HEAL roll (taking the same time) raises the time limit one category; a treated shift-limit injury is no longer lethal.</p><p class=\"ts-ref\"><em>Terminal State, p. 246-248</em></p>"
+  },
+  "effects": [],
+  "folder": "b6aced59bdc763a6",
+  "sort": 3,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!cc364ca57236b130"
+}

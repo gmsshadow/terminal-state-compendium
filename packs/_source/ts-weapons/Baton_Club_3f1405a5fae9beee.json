@@ -1,0 +1,50 @@
+{
+  "_id": "3f1405a5fae9beee",
+  "name": "Baton/Club",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "category": "melee",
+    "type": "Baton/Club",
+    "skill": "melee",
+    "damage": 2,
+    "critThreshold": 3,
+    "accuracy": 8,
+    "accuracyMax": 8,
+    "ammo": 0,
+    "reloads": {
+      "value": 0,
+      "max": 0
+    },
+    "projectile": "",
+    "range": "Engaged",
+    "size": "light",
+    "grip": "1H",
+    "spec": "consumer",
+    "upgrades": "",
+    "features": "Blunt",
+    "equipped": true,
+    "description": "<p class=\"ts-stats\"><strong>Damage:</strong> 2 · <strong>CT:</strong> 3 · <strong>ACC/REL:</strong> D8 · <strong>Range:</strong> Engaged · <strong>Size:</strong> Light · <strong>Grip:</strong> 1H · <strong>Spec:</strong> C · <strong>Cost:</strong> D8</p><p class=\"ts-stats\"><strong>Features:</strong> Blunt</p><p>Piercing and slashing melee weapons can have drugs and toxins applied for added effects. Melee weapons are all unhackable and are considered Silenced.</p><p class=\"ts-ref\"><em>Terminal State, p. 94-95</em></p>"
+  },
+  "effects": [],
+  "folder": "82232a68cd81a7fc",
+  "sort": 1,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8",
+      "weight": "Light"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!3f1405a5fae9beee"
+}

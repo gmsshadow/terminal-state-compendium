@@ -1,0 +1,37 @@
+{
+  "_id": "f85b17dad68ca940",
+  "name": "Orbital Travel Case",
+  "type": "gear",
+  "img": "icons/svg/chest.svg",
+  "system": {
+    "effects": "",
+    "spec": "consumer",
+    "weight": 2.0,
+    "quantity": 1,
+    "accuracy": 0,
+    "accuracyMax": 0,
+    "skill": "",
+    "equipped": true,
+    "description": "<p class=\"ts-stats\"><strong>Weight:</strong> 2 · <strong>Cost:</strong> D10</p><p>Packed with everything you need for the journey to the Near-Orbital Rings (NOR). Decrease the surveillance or survival level -1 when located on the NOR once per session.</p><ul><li>Transit Pass (1 way trip, terminal of choice)</li><li>Liquorish Gum (2 packs)</li><li>Telescope (collapsible)</li><li>Nutrition Pills (1 dose)</li><li>Zero-G Suit (disposable, D3 uses)</li></ul><p class=\"ts-ref\"><em>Terminal State, p. 113</em></p>"
+  },
+  "effects": [],
+  "folder": "5b5b5e6e1e07d475",
+  "sort": 3,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D10"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!f85b17dad68ca940"
+}

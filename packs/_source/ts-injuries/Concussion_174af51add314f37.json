@@ -1,0 +1,32 @@
+{
+  "_id": "174af51add314f37",
+  "name": "Concussion",
+  "type": "injury",
+  "img": "icons/svg/blood.svg",
+  "system": {
+    "kind": "physical",
+    "location": "head",
+    "lethal": false,
+    "timeLimit": "",
+    "effect": "Lose initiative",
+    "healing": "D6 days",
+    "permanent": false,
+    "description": "<p class=\"ts-stats\"><strong>D10:</strong> B 2 · <strong>Fatal:</strong> No · <strong>Time limit:</strong> — · <strong>Recovery:</strong> D6</p><p>Lose initiative</p><p class=\"ts-ref\"><em>Terminal State, p. 246-248</em></p>"
+  },
+  "effects": [],
+  "folder": "a808274f6d46ff5a",
+  "sort": 1,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!174af51add314f37"
+}

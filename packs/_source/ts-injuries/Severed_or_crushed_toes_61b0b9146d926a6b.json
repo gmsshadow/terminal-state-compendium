@@ -1,0 +1,32 @@
+{
+  "_id": "61b0b9146d926a6b",
+  "name": "Severed or crushed toes",
+  "type": "injury",
+  "img": "icons/svg/blood.svg",
+  "system": {
+    "kind": "physical",
+    "location": "leg",
+    "lethal": false,
+    "timeLimit": "",
+    "effect": "Running is a slow action",
+    "healing": "2D6 days",
+    "permanent": false,
+    "description": "<p class=\"ts-stats\"><strong>D10:</strong> P 1-2, S 1-3, B 1 · <strong>Fatal:</strong> No · <strong>Time limit:</strong> — · <strong>Recovery:</strong> 2D6</p><p>Running is a slow action</p><p class=\"ts-ref\"><em>Terminal State, p. 246-248</em></p>"
+  },
+  "effects": [],
+  "folder": "fa5ddea407607add",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!61b0b9146d926a6b"
+}

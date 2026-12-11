@@ -1,0 +1,36 @@
+{
+  "_id": "e5eb149021ced798",
+  "name": "Satellite Uplink",
+  "type": "augment",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+    "kind": "cybernetic",
+    "spec": "military",
+    "location": "torso",
+    "effects": "+1 Firewall to all communications (including hacking) made via uplink.",
+    "load": 1,
+    "shutdown": false,
+    "description": "<p class=\"ts-stats\"><strong>Location:</strong> T · <strong>Spec:</strong> M · <strong>Cost:</strong> D10</p><p><em>+1 Firewall to all communications (including hacking) made via uplink.</em></p><p>+1 Firewall to all communications made via the uplink (including all forms of hacking). Can be daisy chained with a Satcomm Device for increased security. Also equipped with a failsafe protocol that will backup the user's consciousness to an offshore datastore in the event of their death.</p><p class=\"ts-ref\"><em>Terminal State, p. 77-80</em></p>"
+  },
+  "effects": [],
+  "folder": "ee132e2bbce8c35a",
+  "sort": 21,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D10",
+      "location": "T"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!e5eb149021ced798"
+}

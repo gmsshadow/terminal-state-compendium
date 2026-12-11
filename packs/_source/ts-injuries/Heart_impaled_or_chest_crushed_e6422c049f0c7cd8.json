@@ -1,0 +1,32 @@
+{
+  "_id": "e6422c049f0c7cd8",
+  "name": "Heart impaled or chest crushed",
+  "type": "injury",
+  "img": "icons/svg/blood.svg",
+  "system": {
+    "kind": "physical",
+    "location": "torso",
+    "lethal": true,
+    "timeLimit": "",
+    "effect": "Death",
+    "healing": "",
+    "permanent": false,
+    "description": "<p class=\"ts-stats\"><strong>D10:</strong> P 11+, S 11+, B 11+ · <strong>Fatal:</strong> Yes · <strong>Time limit:</strong> Instant (no ENDURE roll) · <strong>Recovery:</strong> —</p><p>Death</p><p class=\"ts-ref\"><em>Terminal State, p. 246-248</em></p>"
+  },
+  "effects": [],
+  "folder": "b6aced59bdc763a6",
+  "sort": 9,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!e6422c049f0c7cd8"
+}

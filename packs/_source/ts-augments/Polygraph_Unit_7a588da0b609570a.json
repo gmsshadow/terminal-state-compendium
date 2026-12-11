@@ -1,0 +1,36 @@
+{
+  "_id": "7a588da0b609570a",
+  "name": "Polygraph Unit",
+  "type": "augment",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+    "kind": "cybernetic",
+    "spec": "consumer",
+    "location": "arm",
+    "effects": "↑1 Step to OBSERVE when testing if someone is lying.",
+    "load": 1,
+    "shutdown": false,
+    "description": "<p class=\"ts-stats\"><strong>Location:</strong> A · <strong>Spec:</strong> C · <strong>Cost:</strong> D8</p><p><em>↑1 Step to OBSERVE when testing if someone is lying.</em></p><p>You have a built-in lie detector. Test OBSERVE with a ↑1 Step (not an opposed roll). If you succeed, you can tell if the person is lying or not. Biomorphic option, COST: D10.</p><p class=\"ts-ref\"><em>Terminal State, p. 77-80</em></p>"
+  },
+  "effects": [],
+  "folder": "ee132e2bbce8c35a",
+  "sort": 20,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8",
+      "location": "A"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!7a588da0b609570a"
+}

@@ -1,0 +1,20 @@
+{
+  "_id": "82232a68cd81a7fc",
+  "name": "Melee Weapons",
+  "type": "Item",
+  "folder": null,
+  "sorting": "a",
+  "sort": 3,
+  "color": null,
+  "description": "",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!folders!82232a68cd81a7fc"
+}

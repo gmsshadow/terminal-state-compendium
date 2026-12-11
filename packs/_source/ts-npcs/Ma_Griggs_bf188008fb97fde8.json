@@ -1,0 +1,122 @@
+{
+  "_id": "bf188008fb97fde8",
+  "name": "Ma Griggs",
+  "type": "npc",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "attributes": {
+      "body": {
+        "max": 10
+      },
+      "flex": {
+        "max": 10
+      },
+      "tech": {
+        "max": 8
+      },
+      "cool": {
+        "max": 12
+      }
+    },
+    "skills": {
+      "endure": {
+        "value": 0
+      },
+      "force": {
+        "value": 0
+      },
+      "melee": {
+        "value": 0
+      },
+      "agility": {
+        "value": 0
+      },
+      "shoot": {
+        "value": 0
+      },
+      "stealth": {
+        "value": 0
+      },
+      "datamine": {
+        "value": 10
+      },
+      "fix": {
+        "value": 0
+      },
+      "heal": {
+        "value": 10
+      },
+      "observe": {
+        "value": 0
+      },
+      "persuade": {
+        "value": 12
+      },
+      "street": {
+        "value": 10
+      },
+      "drive": {
+        "value": 0
+      }
+    },
+    "health": {
+      "damage": 0,
+      "bonus": -1
+    },
+    "resolve": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "firewall": {
+      "damage": 0,
+      "bonus": 1
+    },
+    "conditions": {
+      "wounded": false,
+      "fatigued": false,
+      "confused": false,
+      "unnerved": false
+    },
+    "initiativeBonus": 0,
+    "role": "HUMAN / CITIZEN / DRUGGIST",
+    "armor": 8,
+    "minor": false,
+    "description": "<p class=\"ts-stats\"><strong>Type:</strong> HUMAN / CITIZEN / DRUGGIST · <strong>Talents:</strong> Diagnose, Pharmatoxicology, Social Vampire · <strong>Augments:</strong> Cerebral Drug Injector (Stims), Polygraph Unit · <strong>Rep / Cred / Lifestyle:</strong> D10 / D10 / D8</p><p>When Ma Griggs speaks, her followers listen with bowed heads and held breaths. Her voice has a commanding resonance that makes you want to obey, whether or not you agree. Every instruction is a sermon. Every movement a ritual. Every stare a judgment. She built the Thoht Gang's symbolic structure: the rites, the totems, the whispered creeds. Some laugh at the theatrics until they realize how effective the rituals are at forging unity, loyalty, and absolute obedience. Ma Griggs knows how people break and how they can be reshaped.</p><p class=\"ts-ref\"><em>Terminal State, p. 260-266</em></p>",
+    "notes": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "35a72f79542e85f1",
+  "sort": 12,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!actors!bf188008fb97fde8",
+  "prototypeToken": {
+    "name": "Ma Griggs",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "resolve"
+    }
+  }
+}

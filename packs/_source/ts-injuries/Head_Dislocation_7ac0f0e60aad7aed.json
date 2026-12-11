@@ -1,0 +1,32 @@
+{
+  "_id": "7ac0f0e60aad7aed",
+  "name": "Head Dislocation",
+  "type": "injury",
+  "img": "icons/svg/hazard.svg",
+  "system": {
+    "kind": "fabricant",
+    "location": "",
+    "lethal": false,
+    "timeLimit": "",
+    "effect": "The Fabricant's neck is severely fractured and its head placed in an unnatural position. All actions become slow actions.",
+    "healing": "2D6 days",
+    "permanent": false,
+    "description": "<p class=\"ts-stats\"><strong>D10:</strong> 7-8 · <strong>Repair time:</strong> 2D6</p><p>The Fabricant&#x27;s neck is severely fractured and its head placed in an unnatural position. All actions become slow actions.</p><p class=\"ts-ref\"><em>Terminal State, p. 249</em></p>"
+  },
+  "effects": [],
+  "folder": "62402ba754c933b7",
+  "sort": 3,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!7ac0f0e60aad7aed"
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "701807faac35251f",
+  "name": "Ruptured Fluid Pump",
+  "type": "injury",
+  "img": "icons/svg/hazard.svg",
+  "system": {
+    "kind": "fabricant",
+    "location": "",
+    "lethal": false,
+    "timeLimit": "",
+    "effect": "Lose your next slow action.",
+    "healing": "1 Round",
+    "permanent": false,
+    "description": "<p class=\"ts-stats\"><strong>D10:</strong> 1-2 · <strong>Repair time:</strong> 1 Round</p><p>Lose your next slow action.</p><p class=\"ts-ref\"><em>Terminal State, p. 249</em></p>"
+  },
+  "effects": [],
+  "folder": "62402ba754c933b7",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!701807faac35251f"
+}

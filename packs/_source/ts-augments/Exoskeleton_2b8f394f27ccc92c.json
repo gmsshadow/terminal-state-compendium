@@ -1,0 +1,36 @@
+{
+  "_id": "2b8f394f27ccc92c",
+  "name": "Exoskeleton",
+  "type": "augment",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+    "kind": "cybernetic",
+    "spec": "military",
+    "location": "arm",
+    "effects": "↑1 Step to FORCE for lift/carry, +2 to Carrying Capacity and unarmed damage increased to 2.",
+    "load": 1,
+    "shutdown": false,
+    "description": "<p class=\"ts-stats\"><strong>Location:</strong> A*/T/L* · <strong>Spec:</strong> M · <strong>Cost:</strong> D10</p><p><em>↑1 Step to FORCE for lift/carry, +2 to Carrying Capacity and unarmed damage increased to 2.</em></p><p>An EXOSKELETON with powerful hydraulics and strong alloys supports your body, making you considerably stronger than others. You get a ↑1 Step to FORCE for heavy lifting and +2 to Carrying Capacity. The damage of your unarmed attacks is increased to 2. If combined with ARTIFICIAL MUSCLES, unarmed damage increases to 3.</p><p class=\"ts-ref\"><em>Terminal State, p. 77-80</em></p>"
+  },
+  "effects": [],
+  "folder": "ee132e2bbce8c35a",
+  "sort": 9,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D10",
+      "location": "A*/T/L*"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!2b8f394f27ccc92c"
+}

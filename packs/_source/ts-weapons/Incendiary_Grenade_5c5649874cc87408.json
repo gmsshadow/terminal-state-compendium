@@ -1,0 +1,50 @@
+{
+  "_id": "5c5649874cc87408",
+  "name": "Incendiary Grenade",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "category": "ranged",
+    "type": "Grenade",
+    "skill": "agility",
+    "damage": 2,
+    "critThreshold": 1,
+    "accuracy": 0,
+    "accuracyMax": 0,
+    "ammo": 0,
+    "reloads": {
+      "value": 0,
+      "max": 0
+    },
+    "projectile": "",
+    "range": "Medium",
+    "size": "standard",
+    "grip": "1H",
+    "spec": "consumer",
+    "upgrades": "",
+    "features": "Hazard damage (Fire)",
+    "equipped": true,
+    "description": "<p class=\"ts-stats\"><strong>Damage:</strong> 2 · <strong>CT:</strong> 1 · <strong>ACC/REL:</strong> 0 · <strong>Ammo:</strong> — · <strong>Range:</strong> Medium · <strong>Size:</strong> Standard · <strong>Grip:</strong> 1H · <strong>Spec:</strong> C · <strong>Cost:</strong> D8 · <strong>Blast:</strong> D10 · <strong>Radius:</strong> Medium</p><p class=\"ts-stats\"><strong>Features:</strong> Hazard damage (Fire)</p><p>Roll two blast dice (i.e. 2D8 for blast D8). Any die that shows 6+ is a success. A roll of 10 or higher on a single die counts as two successes. Each additional success increases the damage +1. If the blast is successful, the listed damage is applied to all targets (friend or foe) in the blast radius. The radius of the blast is measured in all directions from the origin point of the explosion. If the explosive also inflicts radiation, the radiation level is decreased ↓1 Step every range level beyond short (to a minimum of weak). Bulk explosives use an electronic detonator and are hackable; grenades use a mechanical detonator and are unhackable.</p><p class=\"ts-ref\"><em>Terminal State, p. 98-99</em></p>"
+  },
+  "effects": [],
+  "folder": "29c84385a6d96499",
+  "sort": 7,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8",
+      "weight": "Standard"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!5c5649874cc87408"
+}

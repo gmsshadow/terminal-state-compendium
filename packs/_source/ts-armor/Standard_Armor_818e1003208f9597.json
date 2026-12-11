@@ -1,0 +1,37 @@
+{
+  "_id": "818e1003208f9597",
+  "name": "Standard Armor",
+  "type": "armor",
+  "img": "icons/svg/shield.svg",
+  "system": {
+    "rating": 10,
+    "ratingMax": 10,
+    "spec": "consumer",
+    "shield": false,
+    "upgrades": "",
+    "weight": 1,
+    "equipped": true,
+    "description": "<p class=\"ts-stats\"><strong>AR:</strong> D10 · <strong>Upgrades:</strong> 2 · <strong>Spec:</strong> C · <strong>Cost:</strong> D10</p><p>↓1 Step to AGILITY.</p><p>Ordinary armor is designed to protect against common weapon types, and is based on flexible but tough weaves of ballistic-resistant or similar materials. The heavier types have extra plating and reinforcements in sensitive areas.</p><p class=\"ts-ref\"><em>Terminal State, p. 99</em></p>"
+  },
+  "effects": [],
+  "folder": "ed076247b77b5cc6",
+  "sort": 2,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D10",
+      "upgradeSlots": "2"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!818e1003208f9597"
+}

@@ -1,0 +1,35 @@
+{
+  "_id": "b1a68aec0ed41382",
+  "name": "Nightmare",
+  "type": "app",
+  "img": "icons/svg/lightning.svg",
+  "system": {
+    "bpl": 2,
+    "type": "Puppeteer",
+    "range": "Medium",
+    "rt": "Round",
+    "lt": "Exploit",
+    "skill": "datamine",
+    "description": "<p class=\"ts-stats\"><strong>Type:</strong> Puppeteer · <strong>BPL:</strong> 2 · <strong>Range:</strong> Medium · <strong>RT:</strong> Round · <strong>LT:</strong> Exploit · <strong>Cost:</strong> D10</p><p><em>Cause the target stress.</em></p><p>NIGHTMARE forces the victim into a heightened state of distress, making them prone to panic, hesitation, or outright retreat by awakening primal fear in its victim, who suffers stress equal to the power level of the app.</p><p class=\"ts-ref\"><em>Terminal State, p. 125-131</em></p>"
+  },
+  "effects": [],
+  "folder": "8bf31bdde77e42e1",
+  "sort": 15,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D10"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!b1a68aec0ed41382"
+}

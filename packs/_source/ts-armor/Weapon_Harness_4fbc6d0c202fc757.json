@@ -1,0 +1,37 @@
+{
+  "_id": "4fbc6d0c202fc757",
+  "name": "Weapon Harness",
+  "type": "armor",
+  "img": "icons/svg/shield.svg",
+  "system": {
+    "rating": 0,
+    "ratingMax": 0,
+    "spec": "military",
+    "shield": false,
+    "upgrades": "",
+    "weight": 1,
+    "equipped": true,
+    "description": "<p class=\"ts-stats\"><strong>AR:</strong> ↑1 · <strong>Upgrades:</strong> 0 · <strong>Spec:</strong> M · <strong>Cost:</strong> D8</p><p>AR ↑1. Used with bulky weapons. Can be worn over armor, AR stacks.</p><p>Ordinary armor is designed to protect against common weapon types, and is based on flexible but tough weaves of ballistic-resistant or similar materials. The heavier types have extra plating and reinforcements in sensitive areas.</p><p class=\"ts-ref\"><em>Terminal State, p. 99</em></p>"
+  },
+  "effects": [],
+  "folder": "ed076247b77b5cc6",
+  "sort": 4,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8",
+      "upgradeSlots": "0"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!4fbc6d0c202fc757"
+}

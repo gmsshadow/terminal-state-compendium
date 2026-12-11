@@ -1,0 +1,50 @@
+{
+  "_id": "9b63341ec17e0c10",
+  "name": "Pistol/Handgun",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "category": "ranged",
+    "type": "Pistol/Handgun",
+    "skill": "shoot",
+    "damage": 3,
+    "critThreshold": 3,
+    "accuracy": 8,
+    "accuracyMax": 8,
+    "ammo": 8,
+    "reloads": {
+      "value": 0,
+      "max": 0
+    },
+    "projectile": "Standard",
+    "range": "Medium",
+    "size": "light",
+    "grip": "1H",
+    "spec": "consumer",
+    "upgrades": "",
+    "features": "",
+    "equipped": true,
+    "description": "<p class=\"ts-stats\"><strong>Damage:</strong> 3 · <strong>CT:</strong> 3 · <strong>ACC/REL:</strong> D8 · <strong>Ammo:</strong> D8 · <strong>Range:</strong> Medium · <strong>Size:</strong> Light · <strong>Grip:</strong> 1H · <strong>Spec:</strong> C · <strong>Cost:</strong> D8</p><p>Pistols/Handguns are easier to wield in close combat than larger firearms. As such, users only suffer a ↓1 Step when in engaged range.</p><p class=\"ts-ref\"><em>Terminal State, p. 88-89</em></p>"
+  },
+  "effects": [],
+  "folder": "720380504135b46b",
+  "sort": 4,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8",
+      "weight": "Light"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!9b63341ec17e0c10"
+}

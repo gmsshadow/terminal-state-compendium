@@ -1,0 +1,35 @@
+{
+  "_id": "0681e8912d48e11b",
+  "name": "Trace",
+  "type": "app",
+  "img": "icons/svg/lightning.svg",
+  "system": {
+    "bpl": 1,
+    "type": "Basic",
+    "range": "Varies",
+    "rt": "Instant",
+    "lt": "Standard",
+    "skill": "datamine",
+    "description": "<p class=\"ts-stats\"><strong>Type:</strong> Basic · <strong>BPL:</strong> 1 · <strong>Range:</strong> Varies · <strong>RT:</strong> Instant · <strong>LT:</strong> Standard · <strong>Cost:</strong> —</p><p><em>Pierce encryption to discover a hack&#x27;s source location.</em></p><p>Use this app to pierce through an opponent’s encryption to TRACE the source location, up to extreme range. Each range level beyond medium takes one round to TRACE. No other information is obtainable with TRACE other than the location.</p><p class=\"ts-ref\"><em>Terminal State, p. 125-131</em></p>"
+  },
+  "effects": [],
+  "folder": "80e6d989105d6048",
+  "sort": 29,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "—"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!0681e8912d48e11b"
+}

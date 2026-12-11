@@ -1,0 +1,36 @@
+{
+  "_id": "cfbdd9e1bb8883a8",
+  "name": "Empathy Switch",
+  "type": "augment",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+    "kind": "biomorphic",
+    "spec": "consumer",
+    "location": "head",
+    "effects": "The switch can be toggled to the \"on\" or \"off\" position when implanted.",
+    "load": 1,
+    "shutdown": false,
+    "description": "<p class=\"ts-stats\"><strong>Location:</strong> H · <strong>Cost:</strong> D10</p><p><em>The switch can be toggled to the &quot;on&quot; or &quot;off&quot; position when implanted.</em></p><p>The nervous impulses to your moral compass can either be enhanced or suppressed — turned on or off. Resulting in a heightened or hindered sense of empathy. Empathy Switch (On) allows you to read others as if they were open books, giving you an approachable quality that makes people open up to you. You get a ↑1 Step to PERSUADE when treating someone who has been Broken by stress. Empathy Switch (Off) makes you completely callous. You can kill defenseless enemies without so much as a second’s hesitation and can perform a Kill Shot without suffering any loss of Resolve. The “position” of the switch must be selected during implantation but can be toggled with a simple surgical procedure.</p><p class=\"ts-ref\"><em>Terminal State, p. 80-81</em></p>"
+  },
+  "effects": [],
+  "folder": "ec4b8a0ca00e31bc",
+  "sort": 3,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D10",
+      "location": "H"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!cfbdd9e1bb8883a8"
+}

@@ -1,0 +1,168 @@
+{
+  "_id": "afec86e7cae02d79",
+  "name": "Bodybagger",
+  "type": "npc",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "attributes": {
+      "body": {
+        "max": 8
+      },
+      "flex": {
+        "max": 8
+      },
+      "tech": {
+        "max": 8
+      },
+      "cool": {
+        "max": 8
+      }
+    },
+    "skills": {
+      "endure": {
+        "value": 0
+      },
+      "force": {
+        "value": 0
+      },
+      "melee": {
+        "value": 0
+      },
+      "agility": {
+        "value": 0
+      },
+      "shoot": {
+        "value": 8
+      },
+      "stealth": {
+        "value": 0
+      },
+      "datamine": {
+        "value": 0
+      },
+      "fix": {
+        "value": 0
+      },
+      "heal": {
+        "value": 8
+      },
+      "observe": {
+        "value": 0
+      },
+      "persuade": {
+        "value": 0
+      },
+      "street": {
+        "value": 0
+      },
+      "drive": {
+        "value": 8
+      }
+    },
+    "health": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "resolve": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "firewall": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "conditions": {
+      "wounded": false,
+      "fatigued": false,
+      "confused": false,
+      "unnerved": false
+    },
+    "initiativeBonus": 0,
+    "role": "Bodybagger",
+    "armor": 8,
+    "minor": true,
+    "description": "<p class=\"ts-stats\"><strong>Key skills:</strong> Drive 8, Heal 8, Shoot 8 · <strong>Attack:</strong> DMG 3 / CT 3 / ACC/REL D8</p><p class=\"ts-ref\"><em>Terminal State, p. 265</em></p>",
+    "notes": ""
+  },
+  "items": [
+    {
+      "name": "Ranged Attack",
+      "type": "weapon",
+      "img": "icons/svg/target.svg",
+      "effects": [],
+      "sort": 0,
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "system": {
+        "description": "",
+        "category": "ranged",
+        "type": "Ranged Attack",
+        "skill": "shoot",
+        "damage": 3,
+        "critThreshold": 3,
+        "accuracy": 8,
+        "accuracyMax": 8,
+        "ammo": 8,
+        "reloads": {
+          "value": 0,
+          "max": 0
+        },
+        "projectile": "",
+        "range": "Medium",
+        "size": "standard",
+        "grip": "",
+        "spec": "consumer",
+        "upgrades": "",
+        "features": "",
+        "equipped": true
+      },
+      "_id": "749e9dea3408dc07",
+      "_key": "!actors.items!afec86e7cae02d79.749e9dea3408dc07",
+      "folder": null
+    }
+  ],
+  "effects": [],
+  "folder": "00fa3378b9a147a5",
+  "sort": 1,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!actors!afec86e7cae02d79",
+  "prototypeToken": {
+    "name": "Bodybagger",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "resolve"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "_id": "a43e802e3adedbe6",
+  "name": "Pheromones",
+  "type": "augment",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+    "kind": "biomorphic",
+    "spec": "consumer",
+    "location": "arm",
+    "effects": "↑1 Step to PERSUADE where appropriate.",
+    "load": 1,
+    "shutdown": false,
+    "description": "<p class=\"ts-stats\"><strong>Location:</strong> A*/T · <strong>Cost:</strong> D10</p><p><em>↑1 Step to PERSUADE where appropriate.</em></p><p>You have been enhanced with the ability to produce and release a chemical substance into the air, affecting the behavior or physiology of other people. Effects include fear, awe, lust, confusion, calm, and euphoria (select one). You get a ↑1 Step to PERSUADE in situations where the effect of the PHEROMONES would be beneficial — for example, when calming a stressed comrade. When used against an adversary, you can inflict 1 point of stress per extra success. Pheromones can be combined with a VOICE AMPLIFIER when applicable.</p><p class=\"ts-ref\"><em>Terminal State, p. 80-81</em></p>"
+  },
+  "effects": [],
+  "folder": "ec4b8a0ca00e31bc",
+  "sort": 12,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D10",
+      "location": "A*/T"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!a43e802e3adedbe6"
+}

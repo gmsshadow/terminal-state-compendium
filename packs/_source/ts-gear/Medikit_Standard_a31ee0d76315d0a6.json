@@ -1,0 +1,37 @@
+{
+  "_id": "a31ee0d76315d0a6",
+  "name": "Medikit, Standard",
+  "type": "gear",
+  "img": "icons/svg/heal.svg",
+  "system": {
+    "effects": "↑1 Step to HEAL",
+    "spec": "consumer",
+    "weight": 1.0,
+    "quantity": 1,
+    "accuracy": 0,
+    "accuracyMax": 0,
+    "skill": "heal",
+    "equipped": true,
+    "description": "<p class=\"ts-stats\"><strong>Effect:</strong> ↑1 Step to HEAL · <strong>Weight:</strong> 1 · <strong>Cost:</strong> D8</p><p>Designed to provide essential first aid in urban and combat environments.</p><p class=\"ts-ref\"><em>Terminal State, p. 116</em></p>"
+  },
+  "effects": [],
+  "folder": "265f402fc8aa1b4f",
+  "sort": 10,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!a31ee0d76315d0a6"
+}

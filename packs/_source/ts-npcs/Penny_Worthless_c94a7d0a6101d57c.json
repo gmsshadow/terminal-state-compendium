@@ -1,0 +1,122 @@
+{
+  "_id": "c94a7d0a6101d57c",
+  "name": "Penny Worthless",
+  "type": "npc",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "attributes": {
+      "body": {
+        "max": 10
+      },
+      "flex": {
+        "max": 10
+      },
+      "tech": {
+        "max": 8
+      },
+      "cool": {
+        "max": 12
+      }
+    },
+    "skills": {
+      "endure": {
+        "value": 0
+      },
+      "force": {
+        "value": 0
+      },
+      "melee": {
+        "value": 0
+      },
+      "agility": {
+        "value": 10
+      },
+      "shoot": {
+        "value": 0
+      },
+      "stealth": {
+        "value": 0
+      },
+      "datamine": {
+        "value": 0
+      },
+      "fix": {
+        "value": 0
+      },
+      "heal": {
+        "value": 0
+      },
+      "observe": {
+        "value": 10
+      },
+      "persuade": {
+        "value": 12
+      },
+      "street": {
+        "value": 12
+      },
+      "drive": {
+        "value": 0
+      }
+    },
+    "health": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "resolve": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "firewall": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "conditions": {
+      "wounded": false,
+      "fatigued": false,
+      "confused": false,
+      "unnerved": false
+    },
+    "initiativeBonus": 0,
+    "role": "HUMAN / PUNK / INFLUENCER",
+    "armor": 10,
+    "minor": false,
+    "description": "<p class=\"ts-stats\"><strong>Type:</strong> HUMAN / PUNK / INFLUENCER · <strong>Talents:</strong> Fame, Swagger, Unflappable · <strong>Augments:</strong> Hidden Compartments, Vocal Amplifier · <strong>Rep / Cred / Lifestyle:</strong> D10 / D8 / D6</p><p>Penny Worthless is the saint of scorched billboards and broken barricades. A frontline agitator for Free-4-All, she embodies the collective’s ethos: \"burn the map, redraw the world, and don’t apologize for the smoke.\" Despite her volatility, she’s tactically brilliant and adept at turning a crowd’s fear into fury. She’s terrifying to corpsec forces because she’s ungovernable and unpredictable. She doesn't fight to win; she fights to make sure everyone watching realizes the system can bleed.</p><p class=\"ts-ref\"><em>Terminal State, p. 260-266</em></p>",
+    "notes": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "35a72f79542e85f1",
+  "sort": 13,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!actors!c94a7d0a6101d57c",
+  "prototypeToken": {
+    "name": "Penny Worthless",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "resolve"
+    }
+  }
+}

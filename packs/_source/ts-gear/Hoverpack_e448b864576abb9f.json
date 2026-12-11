@@ -1,0 +1,37 @@
+{
+  "_id": "e448b864576abb9f",
+  "name": "Hoverpack",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "effects": "↑1 Step to AGILITY in zero-G",
+    "spec": "consumer",
+    "weight": 2.0,
+    "quantity": 1,
+    "accuracy": 0,
+    "accuracyMax": 0,
+    "skill": "",
+    "equipped": true,
+    "description": "<p class=\"ts-stats\"><strong>Effect:</strong> ↑1 Step to AGILITY in zero-G · <strong>Weight:</strong> 2 · <strong>Cost:</strong> D8</p><p>A drone-like item worn as a backpack, enabling flight for one person. Most effective in zero-G but can be used in almost any environment (use delivery drone attributes). Must be recharged for a shift after D6 stretches of flight.</p><p class=\"ts-ref\"><em>Terminal State, p. 110-111</em></p>"
+  },
+  "effects": [],
+  "folder": "8625a60141659020",
+  "sort": 10,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!e448b864576abb9f"
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "ccd1646b6d75e273",
+  "name": "Pharmatoxicology",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "kind": "professional",
+    "boost": "1 Style",
+    "concept": "",
+    "description": "<p class=\"ts-stats\"><strong>Profession:</strong> Druggist · <strong>Summary:</strong> ↑1 Step on HEAL when making drugs &amp; toxins.</p><p>You have mastered the sciences of pharmacology and toxicology and receive a ↑1 Step to HEAL when concocting drugs and toxins of any kind. You can also use this talent to aid in the use and formulation of medicines and antidotes.</p><p class=\"ts-ref\"><em>Terminal State, p. 68-70</em></p>"
+  },
+  "effects": [],
+  "folder": "74312146319c123d",
+  "sort": 18,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "profession": "Druggist"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!ccd1646b6d75e273"
+}

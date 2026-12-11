@@ -1,0 +1,37 @@
+{
+  "_id": "dad00afe4acac285",
+  "name": "Bullet Time",
+  "type": "gear",
+  "img": "icons/svg/pill.svg",
+  "system": {
+    "effects": "+1 Firewall, ↑1 Step to DATA and PERSUADE",
+    "spec": "consumer",
+    "weight": 0.25,
+    "quantity": 1,
+    "accuracy": 0,
+    "accuracyMax": 0,
+    "skill": "",
+    "equipped": true,
+    "description": "<p class=\"ts-stats\"><strong>Effect:</strong> +1 Firewall, ↑1 Step to DATA and PERSUADE · <strong>Weight:</strong> 1/4 · <strong>Cost:</strong> D8</p><p>Bullet Time allows users to react faster, move quicker, and anticipate danger before it strikes. Type: Amps. Duration: Stretch. Amps allow users to move faster, dodge quicker, and strike before their opponents can react. Long-term use can leave you jittery or paranoid. Overdose: Confused → Hallucinogenic.</p><p class=\"ts-ref\"><em>Terminal State, p. 117</em></p>"
+  },
+  "effects": [],
+  "folder": "31175d40ecba71de",
+  "sort": 1,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!dad00afe4acac285"
+}

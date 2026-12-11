@@ -1,0 +1,32 @@
+{
+  "_id": "b17fdfdaae226c8f",
+  "name": "Self-Defense",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "kind": "professional",
+    "boost": "1 Style",
+    "concept": "",
+    "description": "<p class=\"ts-stats\"><strong>Profession:</strong> Spyder · <strong>Summary:</strong> You have improved defense abilities in close combat.</p><p>You are fast on your feet and hard to hit in close combat. You can defend for free once per round of combat. This doesn’t count toward your actions for the round. You also have a ↑1 Step on all defensive maneuvers.</p><p class=\"ts-ref\"><em>Terminal State, p. 68-70</em></p>"
+  },
+  "effects": [],
+  "folder": "74312146319c123d",
+  "sort": 20,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "profession": "Spyder"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!b17fdfdaae226c8f"
+}

@@ -1,0 +1,65 @@
+{
+  "_id": "84217fd80d74f252",
+  "name": "Sedan/Hatchback",
+  "type": "vehicle",
+  "img": "icons/svg/wingfoot.svg",
+  "system": {
+    "kind": "vehicle",
+    "type": "Sedan/Hatchback",
+    "maneuverability": 8,
+    "hull": {
+      "value": 4,
+      "max": 4
+    },
+    "armor": 8,
+    "ssp": 3,
+    "speed": 10,
+    "range": "10/5",
+    "fuel": 8,
+    "size": "Midsize",
+    "cc": 6,
+    "cargo": "Occupancy 4",
+    "upgrades": "",
+    "wrecked": false,
+    "description": "<p class=\"ts-stats\"><strong>Speed (on/off-road):</strong> 10/5 · <strong>Occupancy:</strong> 4 · <strong>Spec:</strong> C · <strong>Cost:</strong> D8</p><p>Sedans/Hatchbacks offer a balance of speed, durability, and cargo space, making them ideal for both mundane commutes and high-speed getaways.</p><p class=\"ts-ref\"><em>Terminal State, p. 104-106</em></p>"
+  },
+  "items": [],
+  "effects": [],
+  "folder": "8c9670581f35a945",
+  "sort": 5,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!actors!84217fd80d74f252",
+  "prototypeToken": {
+    "name": "Sedan/Hatchback",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/wingfoot.svg"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "hull"
+    },
+    "bar2": {
+      "attribute": null
+    }
+  }
+}

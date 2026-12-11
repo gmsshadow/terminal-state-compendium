@@ -1,0 +1,37 @@
+{
+  "_id": "2693c67ae1bc2237",
+  "name": "Savr Projectors",
+  "type": "augment",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+    "kind": "cosmetic",
+    "spec": "consumer",
+    "location": "torso",
+    "effects": "Projectors implanted in the body (usually the hands) that can create holographic images or augmented reality displays.",
+    "load": 0,
+    "shutdown": false,
+    "description": "<p class=\"ts-stats\"><strong>Location:</strong> T · <strong>Cost:</strong> D8 · <strong>AL:</strong> ¼ slot</p><p>Projectors implanted in the body (usually the hands) that can create holographic images or augmented reality displays.</p><p>Cosmetic augments have no in-game effect. They cost a quarter of an Augmentation Limit slot.</p><p class=\"ts-ref\"><em>Terminal State, p. 82</em></p>"
+  },
+  "effects": [],
+  "folder": "6bc5531b075c58d0",
+  "sort": 7,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8",
+      "location": "T",
+      "load": 0.25
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!2693c67ae1bc2237"
+}

@@ -1,0 +1,36 @@
+{
+  "_id": "26966f2b3c6d677d",
+  "name": "Extra Digits",
+  "type": "augment",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+    "kind": "cybernetic",
+    "spec": "consumer",
+    "location": "arm",
+    "effects": "You have extra cybernetic fingers that aid in fine motor skills.",
+    "load": 1,
+    "shutdown": false,
+    "description": "<p class=\"ts-stats\"><strong>Location:</strong> A* · <strong>Spec:</strong> C · <strong>Cost:</strong> D8</p><p><em>You have extra cybernetic fingers that aid in fine motor skills.</em></p><p>You get a ↑1 Step in situations where fine motor skills are paramount, such as using HEAL for surgery, fixing precision engineering with FIX, or reprogramming a datastation using DATA.</p><p class=\"ts-ref\"><em>Terminal State, p. 77-80</em></p>"
+  },
+  "effects": [],
+  "folder": "ee132e2bbce8c35a",
+  "sort": 8,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8",
+      "location": "A*"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!26966f2b3c6d677d"
+}

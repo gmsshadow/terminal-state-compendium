@@ -1,0 +1,37 @@
+{
+  "_id": "13c5dfe738f2df53",
+  "name": "Environment Scanner",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "effects": "↑1 Step to OBSERVE",
+    "spec": "consumer",
+    "weight": 1.0,
+    "quantity": 1,
+    "accuracy": 0,
+    "accuracyMax": 0,
+    "skill": "",
+    "equipped": true,
+    "description": "<p class=\"ts-stats\"><strong>Effect:</strong> ↑1 Step to OBSERVE · <strong>Weight:</strong> 1 · <strong>Cost:</strong> D8</p><p>↑1 Step to OBSERVE to spot environmental threats such as contaminants, viral threats, or radiation.</p><p class=\"ts-ref\"><em>Terminal State, p. 110-111</em></p>"
+  },
+  "effects": [],
+  "folder": "8625a60141659020",
+  "sort": 8,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!13c5dfe738f2df53"
+}

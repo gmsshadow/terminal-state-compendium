@@ -1,0 +1,28 @@
+{
+  "_id": "180359a53b713373",
+  "name": "Bullseye",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "kind": "concept",
+    "boost": "",
+    "concept": "active",
+    "description": "<p>You shoot like you&#x27;ve been doing it since birth, and maybe that&#x27;s not far from the truth. Hitting the target has always been easy for you. Now you use that talent as an ACTIVE. Anyone caught in your crosshairs had better beware.</p><p><strong>Concept:</strong> Active. PCs start with one of the three abilities below; the others can be bought with AP. Concept abilities can't be Boosted.</p><ul><li><strong>Target Practice:</strong> You have a ↑1 Step on all SHOOT rolls or any AGILITY rolls made using a thrown weapon.</li><li><strong>Hit the Mark:</strong> By taking a fast action to &quot;mark&quot; your target, you grant a ↑1 Step to all of your allies&#x27; next ranged attacks against the marked target. You can&#x27;t mark the same target more than once to gain an additional modifier.</li><li><strong>Trick Shot:</strong> By spending one Style, you deal an automatic critical injury when your attack hits, regardless of whether the attack penetrated cover or armor. Any other effects of the attack are resolved normally.</li></ul><p class=\"ts-ref\"><em>Terminal State, p. 66-67</em></p>"
+  },
+  "effects": [],
+  "folder": "478bb97324f3c818",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!180359a53b713373"
+}

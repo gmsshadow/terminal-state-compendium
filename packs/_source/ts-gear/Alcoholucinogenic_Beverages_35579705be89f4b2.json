@@ -1,0 +1,37 @@
+{
+  "_id": "35579705be89f4b2",
+  "name": "Alcoholucinogenic Beverages",
+  "type": "gear",
+  "img": "icons/svg/tankard.svg",
+  "system": {
+    "effects": "",
+    "spec": "consumer",
+    "weight": 1.0,
+    "quantity": 1,
+    "accuracy": 0,
+    "accuracyMax": 0,
+    "skill": "",
+    "equipped": true,
+    "description": "<p class=\"ts-stats\"><strong>Weight:</strong> 1 · <strong>Cost:</strong> D6-D10</p><p>From Kanopy's K-Brew (aka Kan-o-Pee) to Rift Valley Fossil Fuel, nearly every hyper-corp makes their own brand. 6 pack. Prices may vary. Mildly hallucinogenic. Addictive. Candy is dandy: Alcoholucinogenic beverages, Liquorish Gum, and Soygarettes are addictive but they also reduce stress by 1 point per dose. However, this recovery is psychosomatic and will manifest as damage once the intoxicating effects dissipate. Duration may vary but generally lasts D6 stretches.</p><p class=\"ts-ref\"><em>Terminal State, p. 114</em></p>"
+  },
+  "effects": [],
+  "folder": "5736272d42cc9b62",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D6-D10"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!35579705be89f4b2"
+}

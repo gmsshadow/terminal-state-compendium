@@ -1,0 +1,32 @@
+{
+  "_id": "e2a666f92de637f1",
+  "name": "Nervous tremors",
+  "type": "injury",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "kind": "mental",
+    "location": "",
+    "lethal": false,
+    "timeLimit": "",
+    "effect": "↓1 Step to SHOOT and HEAL",
+    "healing": "D6 days",
+    "permanent": false,
+    "description": "<p class=\"ts-stats\"><strong>D10:</strong> 1 · <strong>Recovery:</strong> D6 days</p><p>↓1 Step to SHOOT and HEAL</p><p class=\"ts-ref\"><em>Terminal State, p. 248</em></p>"
+  },
+  "effects": [],
+  "folder": "928b4b13bfe58ccc",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!e2a666f92de637f1"
+}

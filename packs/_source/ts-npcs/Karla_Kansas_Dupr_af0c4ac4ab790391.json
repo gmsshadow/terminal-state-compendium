@@ -1,0 +1,122 @@
+{
+  "_id": "af0c4ac4ab790391",
+  "name": "Karla Kansas-Dupré",
+  "type": "npc",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "attributes": {
+      "body": {
+        "max": 8
+      },
+      "flex": {
+        "max": 10
+      },
+      "tech": {
+        "max": 10
+      },
+      "cool": {
+        "max": 12
+      }
+    },
+    "skills": {
+      "endure": {
+        "value": 10
+      },
+      "force": {
+        "value": 0
+      },
+      "melee": {
+        "value": 0
+      },
+      "agility": {
+        "value": 0
+      },
+      "shoot": {
+        "value": 0
+      },
+      "stealth": {
+        "value": 0
+      },
+      "datamine": {
+        "value": 10
+      },
+      "fix": {
+        "value": 0
+      },
+      "heal": {
+        "value": 0
+      },
+      "observe": {
+        "value": 10
+      },
+      "persuade": {
+        "value": 12
+      },
+      "street": {
+        "value": 0
+      },
+      "drive": {
+        "value": 0
+      }
+    },
+    "health": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "resolve": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "firewall": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "conditions": {
+      "wounded": false,
+      "fatigued": false,
+      "confused": false,
+      "unnerved": false
+    },
+    "initiativeBonus": 0,
+    "role": "HUMAN / ELITE / NEGOTIATOR",
+    "armor": 10,
+    "minor": false,
+    "description": "<p class=\"ts-stats\"><strong>Type:</strong> HUMAN / ELITE / NEGOTIATOR · <strong>Talents:</strong> Interrogator, Network, Reputable · <strong>Augments:</strong> Beautification, Mental Block, Polygraph Unit · <strong>Rep / Cred / Lifestyle:</strong> D12 / D12 / D12</p><p>Karla Kansas-Dupré is the most powerful woman in the Hub — and quite possibly the most powerful person in the world, period. As CEO of Kanopy, she commands the largest hyper-corporation on the planet. As Chair of NORA, she oversees the terminals' security infrastructure, corporate regulatory authority, and global \"crisis-response\" apparatus. And as Director General of the Hub, she is the closest thing the arcoplex has to a head of state.</p><ul><li>Referee secret (Mommy Dearest): a fact known only to a select few, rockstar Anne R.K. is actually Annabelle Raven Kansas – daughter of Karla Kansas-Dupré, born prior to her mother's marriage to Francois Dupré. The identity of Anne's father has never been revealed.</li></ul><p class=\"ts-ref\"><em>Terminal State, p. 260-266</em></p>",
+    "notes": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "35a72f79542e85f1",
+  "sort": 10,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!actors!af0c4ac4ab790391",
+  "prototypeToken": {
+    "name": "Karla Kansas-Dupré",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "resolve"
+    }
+  }
+}

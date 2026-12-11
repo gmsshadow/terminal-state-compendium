@@ -1,0 +1,37 @@
+{
+  "_id": "db0d7a3d3af19521",
+  "name": "All-Nighter Prep Kit",
+  "type": "gear",
+  "img": "icons/svg/chest.svg",
+  "system": {
+    "effects": "",
+    "spec": "consumer",
+    "weight": 2.0,
+    "quantity": 1,
+    "accuracy": 0,
+    "accuracyMax": 0,
+    "skill": "",
+    "equipped": true,
+    "description": "<p class=\"ts-stats\"><strong>Weight:</strong> 2 · <strong>Cost:</strong> D8</p><p>Everything you need to power through stakeouts, high-stakes heists, and hackathons. Forego the required 1 shift of sleep once per session.</p><ul><li>Disposable Pistol (with 1 syringe round)</li><li>LuSiD (1 dose)</li><li>Enviro-hoodie (enviro-blanket sewn into a hoodie)</li><li>Chock-o-Latte™ (2 cans)</li><li>Ramen-a-Minute™ (1 bowl)</li></ul><p class=\"ts-ref\"><em>Terminal State, p. 113</em></p>"
+  },
+  "effects": [],
+  "folder": "5b5b5e6e1e07d475",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!db0d7a3d3af19521"
+}

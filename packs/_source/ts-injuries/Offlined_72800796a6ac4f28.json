@@ -1,0 +1,32 @@
+{
+  "_id": "72800796a6ac4f28",
+  "name": "Offlined",
+  "type": "injury",
+  "img": "icons/svg/hazard.svg",
+  "system": {
+    "kind": "fabricant",
+    "location": "",
+    "lethal": true,
+    "timeLimit": "",
+    "effect": "Signals no longer transfer. All functions cease. Fabricant is dead.",
+    "healing": "",
+    "permanent": false,
+    "description": "<p class=\"ts-stats\"><strong>D10:</strong> 11+ · <strong>Repair time:</strong> —</p><p>Signals no longer transfer. All functions cease. Fabricant is dead.</p><p class=\"ts-ref\"><em>Terminal State, p. 249</em></p>"
+  },
+  "effects": [],
+  "folder": "510f4b4b72c02843",
+  "sort": 6,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!72800796a6ac4f28"
+}

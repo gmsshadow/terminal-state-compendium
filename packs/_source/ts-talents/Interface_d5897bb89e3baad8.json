@@ -1,0 +1,28 @@
+{
+  "_id": "d5897bb89e3baad8",
+  "name": "Interface",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "kind": "concept",
+    "boost": "",
+    "concept": "hacker",
+    "description": "<p>As a HACKER, you can infiltrate a system, override its controls, and make it do your bidding. Whether that system is digital or neurological, the results are the same.</p><p><strong>Concept:</strong> Hacker. PCs start with one of the three abilities below; the others can be bought with AP. Concept abilities can't be Boosted.</p><ul><li><strong>Denial of Service:</strong> You add +2 to your Firewall.</li><li><strong>Mandatory Upgrade:</strong> You can overclock your rolls when using apps. You also add +1 to your Style at the beginning of each session (but can&#x27;t exceed the maximum).</li><li><strong>System Overload:</strong> You can elect to take a point of stress in exchange for 3 Style. You can use this ability to increase your Style beyond the normal maximum of 10.</li></ul><p class=\"ts-ref\"><em>Terminal State, p. 66-67</em></p>"
+  },
+  "effects": [],
+  "folder": "478bb97324f3c818",
+  "sort": 4,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!d5897bb89e3baad8"
+}

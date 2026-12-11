@@ -1,0 +1,28 @@
+{
+  "_id": "523c35dbb5b6a225",
+  "name": "Stalwart",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "kind": "concept",
+    "boost": "",
+    "concept": "errant",
+    "description": "<p>Surviving in this harsh world is not easy. As an ERRANT, you specialize in living off the grid. Considered off limits by most, you feel at home anywhere, from barren wastelands and titanic mountains, to dark alleys and abandoned high-rises.</p><p><strong>Concept:</strong> Errant. PCs start with one of the three abilities below; the others can be bought with AP. Concept abilities can't be Boosted.</p><ul><li><strong>Thick Skinned:</strong> Life has made you sturdier than most, allowing you to shake off damage that would hinder most people. You have a natural armor rating of D6.</li><li><strong>Tough as Nails:</strong> You have a ↑1 Step on all ENDURE and FORCE rolls.</li><li><strong>Pain Don&#x27;t Hurt:</strong> By spending one Style, you can get back up after having been Broken by damage or stress, with your Health or Resolve immediately restored to 1. Additional Style can&#x27;t be spent to restore more Health or Resolve. Alternatively, you may choose to spend one Style to ignore the effects of a critical injury when you suffer one.</li></ul><p class=\"ts-ref\"><em>Terminal State, p. 66-67</em></p>"
+  },
+  "effects": [],
+  "folder": "478bb97324f3c818",
+  "sort": 6,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!523c35dbb5b6a225"
+}

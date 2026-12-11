@@ -1,0 +1,32 @@
+{
+  "_id": "304820aa6208327c",
+  "name": "Phobia",
+  "type": "injury",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "kind": "mental",
+    "location": "",
+    "lethal": false,
+    "timeLimit": "",
+    "effect": "1 stress per round when within short range of the object of your phobia – the phobia should be related to the initial trauma",
+    "healing": "4D6 days",
+    "permanent": false,
+    "description": "<p class=\"ts-stats\"><strong>D10:</strong> 6 · <strong>Recovery:</strong> 4D6 days</p><p>1 stress per round when within short range of the object of your phobia – the phobia should be related to the initial trauma</p><p class=\"ts-ref\"><em>Terminal State, p. 248</em></p>"
+  },
+  "effects": [],
+  "folder": "928b4b13bfe58ccc",
+  "sort": 5,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!304820aa6208327c"
+}

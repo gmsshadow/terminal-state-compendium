@@ -1,0 +1,32 @@
+{
+  "_id": "2d4936704957c6b3",
+  "name": "Wealth & Privilege",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "kind": "professional",
+    "boost": "Can't be Boosted",
+    "concept": "",
+    "description": "<p class=\"ts-stats\"><strong>Profession:</strong> Facade · <strong>Summary:</strong> ↑1 Step to lifestyle or become a Neo debt free. Can&#x27;t be Boosted.</p><p>You have access to vast resources. Give yourself a ↑1 Step to your lifestyle or choose to become a Neo and do so without the starting debt. This talent can't be Boosted.</p><p class=\"ts-ref\"><em>Terminal State, p. 68-70</em></p>"
+  },
+  "effects": [],
+  "folder": "74312146319c123d",
+  "sort": 26,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "profession": "Facade"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!2d4936704957c6b3"
+}

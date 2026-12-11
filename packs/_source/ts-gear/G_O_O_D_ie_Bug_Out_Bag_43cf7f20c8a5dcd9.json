@@ -1,0 +1,37 @@
+{
+  "_id": "43cf7f20c8a5dcd9",
+  "name": "G.O.O.D.ie™ Bug Out Bag",
+  "type": "gear",
+  "img": "icons/svg/chest.svg",
+  "system": {
+    "effects": "",
+    "spec": "consumer",
+    "weight": 2.0,
+    "quantity": 1,
+    "accuracy": 0,
+    "accuracyMax": 0,
+    "skill": "",
+    "equipped": true,
+    "description": "<p class=\"ts-stats\"><strong>Weight:</strong> 2 · <strong>Cost:</strong> D8</p><p>Need to \"Get Out Of Dodge\" fast? Grab your bug out bag — your lifeline to survival. Decrease the surveillance level -1 when located in the Hub or other arcoplexes once per session.</p><ul><li>Modulation Mask</li><li>Exo-Bites® (2 bags, flavor of choice)</li><li>Duct Tape (1 roll)</li><li>Yogadapt™ Mat</li><li>Instafix (1 aerosol can)</li></ul><p class=\"ts-ref\"><em>Terminal State, p. 113</em></p>"
+  },
+  "effects": [],
+  "folder": "5b5b5e6e1e07d475",
+  "sort": 2,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!43cf7f20c8a5dcd9"
+}

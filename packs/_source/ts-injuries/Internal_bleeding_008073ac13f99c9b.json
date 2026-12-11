@@ -1,0 +1,32 @@
+{
+  "_id": "008073ac13f99c9b",
+  "name": "Internal bleeding",
+  "type": "injury",
+  "img": "icons/svg/blood.svg",
+  "system": {
+    "kind": "physical",
+    "location": "torso",
+    "lethal": true,
+    "timeLimit": "round",
+    "effect": "Prone and can only crawl",
+    "healing": "3D6 days",
+    "permanent": false,
+    "description": "<p class=\"ts-stats\"><strong>D10:</strong> P 10, S 10, B 10 · <strong>Fatal:</strong> Yes · <strong>Time limit:</strong> Round · <strong>Recovery:</strong> 3D6</p><p>Prone and can only crawl</p><p><strong>Time limit:</strong> a lethal injury needs an ENDURE roll each time the limit passes, or you die. A successful HEAL roll (taking the same time) raises the time limit one category; a treated shift-limit injury is no longer lethal.</p><p class=\"ts-ref\"><em>Terminal State, p. 246-248</em></p>"
+  },
+  "effects": [],
+  "folder": "b6aced59bdc763a6",
+  "sort": 8,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!008073ac13f99c9b"
+}

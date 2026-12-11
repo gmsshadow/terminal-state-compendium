@@ -1,0 +1,37 @@
+{
+  "_id": "03fefada1e384847",
+  "name": "Partial Armor",
+  "type": "armor",
+  "img": "icons/svg/shield.svg",
+  "system": {
+    "rating": 6,
+    "ratingMax": 6,
+    "spec": "street",
+    "shield": false,
+    "upgrades": "",
+    "weight": 1,
+    "equipped": true,
+    "description": "<p class=\"ts-stats\"><strong>AR:</strong> D6 · <strong>Upgrades:</strong> 0 · <strong>Spec:</strong> S · <strong>Cost:</strong> D6</p><p>Ordinary armor is designed to protect against common weapon types, and is based on flexible but tough weaves of ballistic-resistant or similar materials. The heavier types have extra plating and reinforcements in sensitive areas.</p><p class=\"ts-ref\"><em>Terminal State, p. 99</em></p>"
+  },
+  "effects": [],
+  "folder": "ed076247b77b5cc6",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D6",
+      "upgradeSlots": "0"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!03fefada1e384847"
+}

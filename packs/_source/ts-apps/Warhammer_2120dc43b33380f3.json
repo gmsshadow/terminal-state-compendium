@@ -1,0 +1,35 @@
+{
+  "_id": "2120dc43b33380f3",
+  "name": "Warhammer",
+  "type": "app",
+  "img": "icons/svg/lightning.svg",
+  "system": {
+    "bpl": 2,
+    "type": "Decoder",
+    "range": "Short",
+    "rt": "Round",
+    "lt": "Standard",
+    "skill": "datamine",
+    "description": "<p class=\"ts-stats\"><strong>Type:</strong> Decoder · <strong>BPL:</strong> 2 · <strong>Range:</strong> Short · <strong>RT:</strong> Round · <strong>LT:</strong> Standard · <strong>Cost:</strong> D10</p><p><em>Break down Firewalls at power level strength.</em></p><p>Some systems are built to withstand an army. Fortunately, you are armed for war. Each successful blow from a WARHAMMER weakens the opposing Firewall by the WARHAMMER’s power level. When spoofing, the WARHAMMER remains for an additional round for each extra success spent.</p><p class=\"ts-ref\"><em>Terminal State, p. 125-131</em></p>"
+  },
+  "effects": [],
+  "folder": "c3874ca89476b5a0",
+  "sort": 32,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D10"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!2120dc43b33380f3"
+}

@@ -1,0 +1,36 @@
+{
+  "_id": "9107121ec16895f8",
+  "name": "Gravitic Balance",
+  "type": "augment",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+    "kind": "biomorphic",
+    "spec": "consumer",
+    "location": "head",
+    "effects": "↑1 Step to AGILITY for balance and roll to avoid knockdown as free action.",
+    "load": 1,
+    "shutdown": false,
+    "description": "<p class=\"ts-stats\"><strong>Location:</strong> H/A*/L* · <strong>Cost:</strong> D10</p><p><em>↑1 Step to AGILITY for balance and roll to avoid knockdown as free action.</em></p><p>Biomorphic adjustments to the musculature of your arms and legs as well as your inner ear allow you to alter your center of gravity, giving you a ↑1 Step to AGILITY in any situation where balance is a factor. You may also make an AGILITY test as a free action to avoid being knocked prone. This augment can also be used to help you better adapt to some extreme conditions — such as zero-g.</p><p class=\"ts-ref\"><em>Terminal State, p. 80-81</em></p>"
+  },
+  "effects": [],
+  "folder": "ec4b8a0ca00e31bc",
+  "sort": 6,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D10",
+      "location": "H/A*/L*"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!9107121ec16895f8"
+}

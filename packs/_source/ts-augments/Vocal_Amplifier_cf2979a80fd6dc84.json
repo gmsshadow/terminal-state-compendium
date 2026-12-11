@@ -1,0 +1,36 @@
+{
+  "_id": "cf2979a80fd6dc84",
+  "name": "Vocal Amplifier",
+  "type": "augment",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+    "kind": "cybernetic",
+    "spec": "consumer",
+    "location": "head",
+    "effects": "↑1 Step to PERSUADE where appropriate.",
+    "load": 1,
+    "shutdown": false,
+    "description": "<p class=\"ts-stats\"><strong>Location:</strong> H · <strong>Spec:</strong> C · <strong>Cost:</strong> D8</p><p><em>↑1 Step to PERSUADE where appropriate.</em></p><p>A resonance chamber with built-in loudspeakers in your throat can amplify your voice. You get a ↑1 Step to PERSUADE in situations where a loud voice is a benefit, for example when intimidating someone, barking orders, or when the target is far away. Biomorphic option, COST: D10.</p><p class=\"ts-ref\"><em>Terminal State, p. 77-80</em></p>"
+  },
+  "effects": [],
+  "folder": "ee132e2bbce8c35a",
+  "sort": 25,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8",
+      "location": "H"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!cf2979a80fd6dc84"
+}

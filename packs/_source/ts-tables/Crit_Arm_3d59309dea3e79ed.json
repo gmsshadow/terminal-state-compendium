@@ -1,0 +1,434 @@
+{
+  "_id": "3d59309dea3e79ed",
+  "name": "Crit: Arm",
+  "img": "icons/svg/d10-grey.svg",
+  "description": "<p>Use the result for the attack's damage type. Drag the injury onto the character sheet.</p>",
+  "results": [
+    {
+      "_id": "d2fb649ba23a73a0",
+      "type": "document",
+      "name": "Piercing: Pierced or slashed forearm",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Piercing</strong> (not fatal): ↓1 Step to SHOOT and MELEE with two-handed weapons</p>",
+      "weight": 1,
+      "range": [
+        1,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!3d59309dea3e79ed.d2fb649ba23a73a0",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.b1b3ba307d8d3779"
+    },
+    {
+      "_id": "927537d3e0fa8e09",
+      "type": "document",
+      "name": "Slashing: Pierced or slashed forearm",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Slashing</strong> (not fatal): ↓1 Step to SHOOT and MELEE with two-handed weapons</p>",
+      "weight": 1,
+      "range": [
+        1,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!3d59309dea3e79ed.927537d3e0fa8e09",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.b1b3ba307d8d3779"
+    },
+    {
+      "_id": "412537b00aee5c3d",
+      "type": "document",
+      "name": "Blunt: Dislocated shoulder",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Blunt</strong> (not fatal): ↓1 Step to SHOOT and MELEE</p>",
+      "weight": 1,
+      "range": [
+        1,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!3d59309dea3e79ed.412537b00aee5c3d",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.bfd9ae1beeffa458"
+    },
+    {
+      "_id": "2c7bff90b30f040e",
+      "type": "document",
+      "name": "Slashing: Severed or crushed fingers",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Slashing</strong> (not fatal): ↓1 Step to AGILITY, SHOOT and MELEE</p>",
+      "weight": 1,
+      "range": [
+        3,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!3d59309dea3e79ed.2c7bff90b30f040e",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.16ba8420c0c9340e"
+    },
+    {
+      "_id": "4407aa347a1f847a",
+      "type": "document",
+      "name": "Blunt: Dislocated elbow",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Blunt</strong> (not fatal): Two-handed weapons can&#x27;t be used</p>",
+      "weight": 1,
+      "range": [
+        3,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!3d59309dea3e79ed.4407aa347a1f847a",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.3b753809c813c438"
+    },
+    {
+      "_id": "164fa8802b37d5ca",
+      "type": "document",
+      "name": "Piercing: Severed or crushed fingers",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Piercing</strong> (not fatal): ↓1 Step to AGILITY, SHOOT and MELEE</p>",
+      "weight": 1,
+      "range": [
+        4,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!3d59309dea3e79ed.164fa8802b37d5ca",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.16ba8420c0c9340e"
+    },
+    {
+      "_id": "36ee600aa8602d09",
+      "type": "document",
+      "name": "Slashing: Severed hand or crushed wrist",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Slashing</strong> (not fatal): Disarmed and ↓1 Step to AGILITY, SHOOT and MELEE</p>",
+      "weight": 1,
+      "range": [
+        5,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!3d59309dea3e79ed.36ee600aa8602d09",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.b6c19ef84ec04e3a"
+    },
+    {
+      "_id": "11a013350a5d99e0",
+      "type": "document",
+      "name": "Blunt: Broken forearm",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Blunt</strong> (not fatal): Two-handed weapons can&#x27;t be used</p>",
+      "weight": 1,
+      "range": [
+        5,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!3d59309dea3e79ed.11a013350a5d99e0",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.5d25d1d18ee06856"
+    },
+    {
+      "_id": "ae8bdc3ec9eaa839",
+      "type": "document",
+      "name": "Piercing: Bleeding shoulder",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Piercing</strong> (fatal, shift): ↓1 Step to SHOOT and MELEE with two-handed weapons</p>",
+      "weight": 1,
+      "range": [
+        7,
+        9
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!3d59309dea3e79ed.ae8bdc3ec9eaa839",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.64929c36036c795f"
+    },
+    {
+      "_id": "adffebbcc86c78f6",
+      "type": "document",
+      "name": "Slashing: Bleeding shoulder",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Slashing</strong> (fatal, shift): ↓1 Step to SHOOT and MELEE with two-handed weapons</p>",
+      "weight": 1,
+      "range": [
+        7,
+        8
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!3d59309dea3e79ed.adffebbcc86c78f6",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.64929c36036c795f"
+    },
+    {
+      "_id": "d5affdecd98a8dda",
+      "type": "document",
+      "name": "Blunt: Severed or crushed fingers",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Blunt</strong> (not fatal): ↓1 Step to AGILITY, SHOOT and MELEE</p>",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!3d59309dea3e79ed.d5affdecd98a8dda",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.16ba8420c0c9340e"
+    },
+    {
+      "_id": "29c111e55a631c9a",
+      "type": "document",
+      "name": "Blunt: Severed hand or crushed wrist",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Blunt</strong> (not fatal): Disarmed and ↓1 Step to AGILITY, SHOOT and MELEE</p>",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!3d59309dea3e79ed.29c111e55a631c9a",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.b6c19ef84ec04e3a"
+    },
+    {
+      "_id": "6bffc4ce2a1a83b5",
+      "type": "document",
+      "name": "Slashing: Arterial bleeding (Arm)",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Slashing</strong> (fatal, stretch): Stunned and ↓2 Step to SHOOT and MELEE with two-handed weapons</p>",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!3d59309dea3e79ed.6bffc4ce2a1a83b5",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.b9b4d54816cc7701"
+    },
+    {
+      "_id": "370c0013d2edbd23",
+      "type": "document",
+      "name": "Blunt: Shattered elbow",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Blunt</strong> (fatal, shift): Disarmed and two-handed weapons can&#x27;t be used</p>",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!3d59309dea3e79ed.370c0013d2edbd23",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.bfd40cd9df135ba8"
+    },
+    {
+      "_id": "5d12c30c7334f9aa",
+      "type": "document",
+      "name": "Piercing: Arterial bleeding (Arm)",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Piercing</strong> (fatal, stretch): Stunned and ↓2 Step to SHOOT and MELEE with two-handed weapons</p>",
+      "weight": 1,
+      "range": [
+        10,
+        99
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!3d59309dea3e79ed.5d12c30c7334f9aa",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.b9b4d54816cc7701"
+    },
+    {
+      "_id": "ddc378895f423736",
+      "type": "document",
+      "name": "Slashing: Severed or crushed arm",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Slashing</strong> (fatal, stretch): Disarmed, ↓2 Step to SHOOT and MELEE and two-handed weapons can&#x27;t be used</p>",
+      "weight": 1,
+      "range": [
+        10,
+        99
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!3d59309dea3e79ed.ddc378895f423736",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.a48e7c2eac31513b"
+    },
+    {
+      "_id": "252550af7d9d8ae7",
+      "type": "document",
+      "name": "Blunt: Severed or crushed arm",
+      "img": "icons/svg/blood.svg",
+      "description": "<p><strong>Blunt</strong> (fatal, stretch): Disarmed, ↓2 Step to SHOOT and MELEE and two-handed weapons can&#x27;t be used</p>",
+      "weight": 1,
+      "range": [
+        10,
+        99
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "terminal-state",
+        "systemVersion": "0.1.0",
+        "createdTime": 1765411200000,
+        "modifiedTime": 1765411200000,
+        "lastModifiedBy": "tscompendium0000"
+      },
+      "_key": "!tables.results!3d59309dea3e79ed.252550af7d9d8ae7",
+      "documentUuid": "Compendium.terminal-state-compendium.ts-injuries.Item.a48e7c2eac31513b"
+    }
+  ],
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "9d0907fc170f7c58",
+  "sort": 1,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!tables!3d59309dea3e79ed"
+}

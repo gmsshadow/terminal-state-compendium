@@ -1,0 +1,36 @@
+{
+  "_id": "016dbe31bf10d676",
+  "name": "Shocking Grasp",
+  "type": "augment",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+    "kind": "cybernetic",
+    "spec": "consumer",
+    "location": "arm",
+    "effects": "Deal stress rather than damage on unarmed attacks.",
+    "load": 1,
+    "shutdown": false,
+    "description": "<p class=\"ts-stats\"><strong>Location:</strong> A · <strong>Spec:</strong> C · <strong>Cost:</strong> D8</p><p><em>Deal stress rather than damage on unarmed attacks.</em></p><p>Your palms are fitted with conductive surfaces capable of transmitting powerful electrical shocks. After a successful unarmed attack, you can choose to inflict 2 points of stress instead of dealing damage. Each additional success inflicts 1 extra point of stress. Biomorphic option, COST: D10.</p><p class=\"ts-ref\"><em>Terminal State, p. 77-80</em></p>"
+  },
+  "effects": [],
+  "folder": "ee132e2bbce8c35a",
+  "sort": 22,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8",
+      "location": "A"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!016dbe31bf10d676"
+}

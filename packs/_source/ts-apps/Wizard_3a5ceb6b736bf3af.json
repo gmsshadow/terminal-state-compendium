@@ -1,0 +1,35 @@
+{
+  "_id": "3a5ceb6b736bf3af",
+  "name": "Wizard",
+  "type": "app",
+  "img": "icons/svg/lightning.svg",
+  "system": {
+    "bpl": 2,
+    "type": "Decoder",
+    "range": "Extreme",
+    "rt": "Varies",
+    "lt": "Hackathon",
+    "skill": "datamine",
+    "description": "<p class=\"ts-stats\"><strong>Type:</strong> Decoder · <strong>BPL:</strong> 2 · <strong>Range:</strong> Extreme · <strong>RT:</strong> Varies · <strong>LT:</strong> Hackathon · <strong>Cost:</strong> D10</p><p><em>Decipher and track the source of a hack at any range.</em></p><p>When MONITOR’s decipher subroutine fails to get the job done, the WIZARD can step in and save the day. Once a hack is detected, the WIZARD has no range restriction, going to any length to track down and determine the source. With stronger decryption capabilities, the WIZARD is your go-to app when it comes to cracking the code. If a VIRUS is detected by the WIZARD, it will not only identify the type of VIRUS but the power level of the VIRUS as well, giving the hacker a ↑2 Step when trying to eradicate the VIRUS.</p><p class=\"ts-ref\"><em>Terminal State, p. 125-131</em></p>"
+  },
+  "effects": [],
+  "folder": "c3874ca89476b5a0",
+  "sort": 33,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D10"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!3a5ceb6b736bf3af"
+}

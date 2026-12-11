@@ -1,0 +1,35 @@
+{
+  "_id": "157dfd033c850d85",
+  "name": "Scry",
+  "type": "app",
+  "img": "icons/svg/lightning.svg",
+  "system": {
+    "bpl": 1,
+    "type": "Decoder",
+    "range": "Long",
+    "rt": "Instant",
+    "lt": "Standard",
+    "skill": "datamine",
+    "description": "<p class=\"ts-stats\"><strong>Type:</strong> Decoder · <strong>BPL:</strong> 1 · <strong>Range:</strong> Long · <strong>RT:</strong> Instant · <strong>LT:</strong> Standard · <strong>Cost:</strong> D8</p><p><em>Actively finds apps, backups, viruses, or daemons (must specify) within range.</em></p><p>Like MONITOR, SCRY allows you to sense whenever someone uses apps or if an item has a VIRUS. However, SCRY must be actively initiated and is effective up to long range. Also, unlike MONITOR, if a VIRUS is detected, SCRY will identify the type of VIRUS, but not the power level of said VIRUS. This information does give the hacker a ↑1 Step when/if they attempt to eradicate the VIRUS.</p><p class=\"ts-ref\"><em>Terminal State, p. 125-131</em></p>"
+  },
+  "effects": [],
+  "folder": "c3874ca89476b5a0",
+  "sort": 23,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!157dfd033c850d85"
+}

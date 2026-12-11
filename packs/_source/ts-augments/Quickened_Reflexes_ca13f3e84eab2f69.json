@@ -1,0 +1,36 @@
+{
+  "_id": "ca13f3e84eab2f69",
+  "name": "Quickened Reflexes",
+  "type": "augment",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+    "kind": "biomorphic",
+    "spec": "consumer",
+    "location": "arm",
+    "effects": "↑1 Step to AGILITY and roll two dice for initiative and take the higher.",
+    "load": 1,
+    "shutdown": false,
+    "description": "<p class=\"ts-stats\"><strong>Location:</strong> A*/T/L* · <strong>Cost:</strong> D10</p><p><em>↑1 Step to AGILITY and roll two dice for initiative and take the higher.</em></p><p>Your nerves are modified, giving you superb body control. You get a ↑1 Step to AGILITY for acrobatic maneuvers (including dodge), and you get to roll two dice and pick the better result when determining your initiative score.</p><p class=\"ts-ref\"><em>Terminal State, p. 80-81</em></p>"
+  },
+  "effects": [],
+  "folder": "ec4b8a0ca00e31bc",
+  "sort": 13,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D10",
+      "location": "A*/T/L*"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!ca13f3e84eab2f69"
+}

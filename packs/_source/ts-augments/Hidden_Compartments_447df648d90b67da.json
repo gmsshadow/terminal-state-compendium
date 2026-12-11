@@ -1,0 +1,36 @@
+{
+  "_id": "447df648d90b67da",
+  "name": "Hidden Compartments",
+  "type": "augment",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+    "kind": "cybernetic",
+    "spec": "consumer",
+    "location": "head",
+    "effects": "You have secret compartments. +2 Carrying Capacity.",
+    "load": 1,
+    "shutdown": false,
+    "description": "<p class=\"ts-stats\"><strong>Location:</strong> H · <strong>Spec:</strong> C · <strong>Cost:</strong> D8</p><p><em>You have secret compartments. +2 Carrying Capacity.</em></p><p>You have HIDDEN COMPARTMENTS large enough to hold a light weapon, datatab, or similarly sized item. The compartments are hard to detect and can only be discovered by someone actively searching for them. The exact size must be approved by the Referee. +2 to Carrying Capacity. Can be purchased multiple times. Biomorphic option, COST: D10.</p><p class=\"ts-ref\"><em>Terminal State, p. 77-80</em></p>"
+  },
+  "effects": [],
+  "folder": "ee132e2bbce8c35a",
+  "sort": 12,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D8",
+      "location": "H"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!447df648d90b67da"
+}

@@ -1,0 +1,37 @@
+{
+  "_id": "7e8a2e7510a8d196",
+  "name": "MediLab or MediVan",
+  "type": "gear",
+  "img": "icons/svg/heal.svg",
+  "system": {
+    "effects": "↑3 Step to HEAL",
+    "spec": "consumer",
+    "weight": 0,
+    "quantity": 1,
+    "accuracy": 0,
+    "accuracyMax": 0,
+    "skill": "heal",
+    "equipped": true,
+    "description": "<p class=\"ts-stats\"><strong>Effect:</strong> ↑3 Step to HEAL · <strong>Weight:</strong> 0 · <strong>Cost:</strong> D12</p><p>MediLabs and MediVans require the DIAGNOSE talent to use.</p><p class=\"ts-ref\"><em>Terminal State, p. 116</em></p>"
+  },
+  "effects": [],
+  "folder": "265f402fc8aa1b4f",
+  "sort": 12,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "terminal-state-compendium": {
+      "cost": "D12"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!7e8a2e7510a8d196"
+}

@@ -1,0 +1,122 @@
+{
+  "_id": "caa51746a6cfcc2a",
+  "name": "Grell Hacker (Code Weaver)",
+  "type": "npc",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "attributes": {
+      "body": {
+        "max": 8
+      },
+      "flex": {
+        "max": 10
+      },
+      "tech": {
+        "max": 12
+      },
+      "cool": {
+        "max": 10
+      }
+    },
+    "skills": {
+      "endure": {
+        "value": 0
+      },
+      "force": {
+        "value": 0
+      },
+      "melee": {
+        "value": 0
+      },
+      "agility": {
+        "value": 10
+      },
+      "shoot": {
+        "value": 0
+      },
+      "stealth": {
+        "value": 0
+      },
+      "datamine": {
+        "value": 12
+      },
+      "fix": {
+        "value": 10
+      },
+      "heal": {
+        "value": 0
+      },
+      "observe": {
+        "value": 0
+      },
+      "persuade": {
+        "value": 0
+      },
+      "street": {
+        "value": 0
+      },
+      "drive": {
+        "value": 0
+      }
+    },
+    "health": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "resolve": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "firewall": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "conditions": {
+      "wounded": false,
+      "fatigued": false,
+      "confused": false,
+      "unnerved": false
+    },
+    "initiativeBonus": 0,
+    "role": "SIMIAN / APE / GIBBON",
+    "armor": 8,
+    "minor": false,
+    "description": "<p class=\"ts-stats\"><strong>Type:</strong> SIMIAN / APE / GIBBON · <strong>Talents:</strong> Fight or Flight, Polyglot, Researcher · <strong>Augments:</strong> Drone Controller · <strong>Mutation:</strong> Elongated Digits · <strong>Gear:</strong> Datatab (M), Neural Disruptor, Weave Beacon</p><p>Grells are bioengineered human-animal hybrids bred for war, exiled off-world after WW3 and now secretly moving through the DMZs and undercity. Their goal is reclamation, not conquest; their tactics are slow and deliberate.</p><ul><li>Grell talent, Fight or Flight: when Broken or Breached, a Grell may choose to continue fighting or flee. They receive a ↑1 Step to their key attribute each round. This modifier is cumulative and may result in an additional die (up to D12) being added to their rolls. However, each subsequent attack against the Grell that would inflict damage or stress instead causes a critical injury and each new Breach automatically triggers a Glitch.</li><li>Grell weapons: Concussion Pistol (DMG 3, CT 3, ACC D10, ammo D8, medium; target must make a FORCE roll or be knocked prone). Pulse Rifle (DMG 4, CT 2, ACC D10, ammo D8, long; damages Firewall on a critical hit). Plasma Cannon (DMG 6, CT 2, ACC D8, one-shot, long; leaves no ballistic forensic trace). Energy Blade (DMG 3, CT 2, ACC D10, engaged; ignores armor on a critical hit).</li></ul><p class=\"ts-ref\"><em>Terminal State, p. 266</em></p>",
+    "notes": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "e0fe99736ff97ccd",
+  "sort": 19,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!actors!caa51746a6cfcc2a",
+  "prototypeToken": {
+    "name": "Grell Hacker (Code Weaver)",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "resolve"
+    }
+  }
+}

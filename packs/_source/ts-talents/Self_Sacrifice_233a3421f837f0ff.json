@@ -1,0 +1,28 @@
+{
+  "_id": "233a3421f837f0ff",
+  "name": "Self-Sacrifice",
+  "type": "talent",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "kind": "general",
+    "boost": "1 Style",
+    "concept": "",
+    "description": "<p class=\"ts-stats\"><strong>Summary:</strong> Lose one point of Health to get one (extra) success on a skill roll.</p><p>Once per session, after rolling for a skill, you can choose to lose one point of Health to gain one extra success on that skill roll. You need to be able to explain how you are damaged in the situation.</p><p class=\"ts-ref\"><em>Terminal State, p. 71-73</em></p>"
+  },
+  "effects": [],
+  "folder": "eccfa5e6e4b30849",
+  "sort": 20,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!items!233a3421f837f0ff"
+}

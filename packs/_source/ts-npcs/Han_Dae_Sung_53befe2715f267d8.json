@@ -1,0 +1,122 @@
+{
+  "_id": "53befe2715f267d8",
+  "name": "Han Dae-Sung",
+  "type": "npc",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "attributes": {
+      "body": {
+        "max": 8
+      },
+      "flex": {
+        "max": 10
+      },
+      "tech": {
+        "max": 10
+      },
+      "cool": {
+        "max": 12
+      }
+    },
+    "skills": {
+      "endure": {
+        "value": 0
+      },
+      "force": {
+        "value": 0
+      },
+      "melee": {
+        "value": 0
+      },
+      "agility": {
+        "value": 0
+      },
+      "shoot": {
+        "value": 0
+      },
+      "stealth": {
+        "value": 0
+      },
+      "datamine": {
+        "value": 8
+      },
+      "fix": {
+        "value": 0
+      },
+      "heal": {
+        "value": 8
+      },
+      "observe": {
+        "value": 0
+      },
+      "persuade": {
+        "value": 12
+      },
+      "street": {
+        "value": 12
+      },
+      "drive": {
+        "value": 0
+      }
+    },
+    "health": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "resolve": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "firewall": {
+      "damage": 0,
+      "bonus": 0
+    },
+    "conditions": {
+      "wounded": false,
+      "fatigued": false,
+      "confused": false,
+      "unnerved": false
+    },
+    "initiativeBonus": 0,
+    "role": "HUMAN / CORP / FIXER",
+    "armor": 10,
+    "minor": false,
+    "description": "<p class=\"ts-stats\"><strong>Type:</strong> HUMAN / CORP / FIXER · <strong>Talents:</strong> Connected, Network, Seductive · <strong>Augments:</strong> Beautification, Hidden Compartments, Pheromones · <strong>Rep / Cred / Lifestyle:</strong> D12 / D12 / D12</p><p>A young executive who spends more time in luxury lounges, private skycicles, and invitation-only nightclubs than in board meetings, Han Dae-Sung is the kind of man who knows every bartender by name, has a tab everywhere, and treats every arcoplex like an extension of his penthouse. He’s rich, brilliant, and lives a life curated by assistants, PR handlers, and an algorithm that manages his schedule around hangovers and charity galas.</p><p class=\"ts-ref\"><em>Terminal State, p. 260-266</em></p>",
+    "notes": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "35a72f79542e85f1",
+  "sort": 7,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "terminal-state",
+    "systemVersion": "0.1.0",
+    "createdTime": 1765411200000,
+    "modifiedTime": 1765411200000,
+    "lastModifiedBy": "tscompendium0000"
+  },
+  "_key": "!actors!53befe2715f267d8",
+  "prototypeToken": {
+    "name": "Han Dae-Sung",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "resolve"
+    }
+  }
+}
